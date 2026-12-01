@@ -36,6 +36,12 @@ h3{font-size:21px;margin:0 0 6px}
 .hero .w{display:grid;gap:14px;align-items:center}
 @media (min-width:820px){.hero .w{grid-template-columns:1.1fr 1fr;grid-template-areas:"t1 pic" "t2 pic"}.hero .t1{grid-area:t1;align-self:end}.hero .t2{grid-area:t2;align-self:start}.hero .pic{grid-area:pic}}
 .hero h1{margin-bottom:0}
+.which{margin:14px 0 0}
+.which h2{font-size:20px;margin:0 0 8px}
+.which .doors{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.which .door{padding:10px 14px;border-radius:16px;box-shadow:4px 4px 0 var(--sand)}
+.which .door b{font-size:20px;margin:0}
+.which .door .eyebrow{font-size:14px}
 .lede{font-size:19px;margin:0 0 14px;max-width:44ch}
 figure{margin:0}
 .pic img{width:100%;height:auto;display:block;border-radius:22px;background:#fff}
@@ -77,6 +83,7 @@ ol.steps p{margin:0 0 10px}
 .donut svg{flex:none;width:132px;height:132px}
 .donut p{margin:0;font-size:15px}
 .donut b{font:700 26px var(--serif);display:block}
+.donut .small-note{font-size:14px;color:var(--muted);margin-top:6px}
 .msp{background:var(--coral-soft);border-radius:26px;padding:clamp(18px,4vw,34px)}
 .talk{list-style:none;margin:8px 0 14px;padding:0;display:grid;gap:12px}
 .talk li{position:relative;background:var(--card);border-radius:18px 18px 18px 4px;padding:10px 14px 10px 14px;margin-right:24px;box-shadow:0 1px 0 var(--line);font-size:16px}
@@ -104,13 +111,18 @@ footer a{color:var(--muted)}
 <aside aria-label="Independence notice"><div class="ind" role="note"><div class="w"><strong>{{NOTICE}}</strong> Only a certification body can award Cyber Essentials.</div></div></aside>
 <header class="top">
 <div class="w"><a class="brand" href="/"><svg width="30" height="34" viewBox="0 0 30 34" aria-hidden="true"><path d="M15 1 L28 6 V16 C28 25 22 30 15 33 C8 30 2 25 2 16 V6 Z" fill="var(--accent)"/><path d="M9 17 l4 4 l8 -9" fill="none" stroke="var(--accent-fg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>A field guide</a>{{CHOOSER}}</div>
-<nav class="main" aria-label="Main"><div class="w"><a href="/standard/">The standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">For consultants</a></div></nav>
+<nav class="main" aria-label="Main"><div class="w"><a href="/standard/">The standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Keep a private copy</a><a href="/consultants/">For consultants</a></div></nav>
 </header>
 <main id="main">
 <section class="hero"><div class="w">
 <div class="t1">
 <div class="eyebrow">UK Cyber Essentials, for small businesses</div>
 <h1>Five plain steps to a safer small business.</h1>
+<section class="which" aria-labelledby="which-h"><h2 id="which-h">Which are you?</h2>
+<div class="doors">
+<a class="door" href="/fork/"><span class="eyebrow">For your business</span> <b>We are doing it ourselves</b></a>
+<a class="door" href="/consultants/"><span class="eyebrow">For advisers</span> <b>I help many organisations</b></a>
+</div></section>
 </div>
 <figure class="pic"><img src="/assets/img/fg-hero.webp" width="1024" height="1024" alt="A flat illustration of a small office seen from above: three people at desks with laptops, a plant and a router, all inside a large pale shield."><figcaption>Image made by AI</figcaption></figure>
 <div class="t2">
@@ -132,7 +144,7 @@ footer a{color:var(--muted)}
 <section class="blk" style="padding-top:0"><div class="w">
 <div class="eyebrow">The five steps</div>
 <h2>What to do, in plain words</h2>
-<p>Under each step: how our made-up firm, Harbour Lane Studio (forty people, seven parts), is doing, from its data.</p>
+<p>Under each step: how our made-up firm, Harbour Lane Studio (forty people; 8 parts, 7 in scope and 1 excluded), is doing, from its data.</p>
 <ol class="steps">
 <li><figure class="pic"><img src="/assets/img/fg-firewalls.webp" width="1024" height="1024" alt="A flat illustration of a small office behind a brick wall with one neat gate, while a tangle of lines and shapes swirls outside." loading="lazy"><figcaption>Image made by AI</figcaption></figure>
 <div class="body"><h3>Put a gate on your connection</h3><p>A firewall decides what can reach you from the internet. Use the one in your router or on each laptop, change its default password, and close anything you do not need. <a href="/standard/firewalls.html">The detail</a>.</p><div class="ex" data-c="firewalls"></div></div></li>
@@ -175,10 +187,10 @@ footer a{color:var(--muted)}
 </div></section>
 
 <section class="blk" style="padding-top:0"><div class="w">
-<h2>Which are you?</h2>
+<h2>Which are you? The longer version</h2>
 <div class="doors">
-<a class="door" href="/fork/"><span class="eyebrow">For your business</span><b>I run a business and want to get there</b>Keep a private copy, list your parts, fix the weakest first. Nothing comes back to us.<span class="go">Start your own</span></a>
-<a class="door" href="/consultants/"><span class="eyebrow">For advisers</span><b>I help several businesses with this</b>With each business's say-so, see them together: who is ready, who is stuck, who is due.<span class="go">For consultants</span></a>
+<a class="door" href="/fork/"><span class="eyebrow">For your business</span> <b>We are doing it ourselves</b> Keep a private copy, list your parts, fix the weakest first. Nothing comes back to us. <span class="go">Keep a private copy</span></a>
+<a class="door" href="/consultants/"><span class="eyebrow">For advisers</span> <b>I help many organisations</b> With each business's say-so, see them together: who is ready, who is stuck, who is due. <span class="go">For consultants</span></a>
 </div>
 
 </div></section>
@@ -192,18 +204,19 @@ footer a{color:var(--muted)}
   CE.load(["/data/examples/harbour-lane/units.json","/data/examples/keystone-msp/units.json"]).then(function(r){
     var u=CE.index(r[0]);
     var parts=Object.keys(u).filter(function(k){return u[k].parent==="harbour-lane"&&u[k].kind!=="excluded";}).sort();
+    var allp=Object.keys(u).filter(function(k){return u[k].parent==="harbour-lane";}).length;
     var all=0, met=0;
     document.querySelectorAll(".ex[data-c]").forEach(function(el){
       var c=el.getAttribute("data-c"), done=0;
       var row=parts.map(function(k){var s=CE.rollup(u,k,false).controls[c];all++;if(s==="met"){done++;met++;}
         return '<span class="u '+s+'" title="'+esc(u[k].name+": "+WORD[s])+'" aria-hidden="true">'+GLYPH[s]+'</span>';}).join("");
       var miss=parts.filter(function(k){return CE.rollup(u,k,false).controls[c]!=="met";}).map(function(k){return u[k].name+" ("+WORD[CE.rollup(u,k,false).controls[c]]+")";});
-      el.innerHTML='<b>Example firm: '+done+' of '+parts.length+' parts done</b><div class="row" title="'+esc(miss.length?"Still to do: "+miss.join(", "):"Every part is done")+'">'+row+'</div><span class="vh">'+esc(miss.length?"Still to do: "+miss.join(", ")+".":"Every part is done.")+'</span>';
+      el.innerHTML='<b>Example firm: '+done+' of '+parts.length+' parts in scope done</b><div class="row" title="'+esc(miss.length?"Still to do: "+miss.join(", "):"Every part is done")+'">'+row+'</div><span class="vh">'+esc(miss.length?"Still to do: "+miss.join(", ")+".":"Every part is done.")+'</span>';
     });
     var pct=met/all, R=54, C=2*Math.PI*R;
     var org=CE.rollup(u,"harbour-lane",false);
     document.getElementById("donut").innerHTML='<svg viewBox="0 0 132 132" role="img" aria-label="'+met+' of '+all+' checks done"><circle cx="66" cy="66" r="'+R+'" fill="none" stroke="var(--soft)" stroke-width="18"/><circle cx="66" cy="66" r="'+R+'" fill="none" stroke="var(--accent)" stroke-width="18" stroke-dasharray="'+(C*pct)+' '+C+'" transform="rotate(-90 66 66)" stroke-linecap="round"/><text x="66" y="74" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="26" fill="var(--fg)">'+Math.round(pct*100)+'%</text></svg>'+
-      '<p><b>'+met+' of '+all+' checks done</b>Harbour Lane has '+parts.length+' parts, each with five protections. It is '+(org.ready?"ready to apply.":"<strong>not ready yet</strong>: its weakest parts decide.")+' Its guest Wi-Fi is kept apart and left out.</p>';
+      '<div><p><b>'+met+' of '+all+' checks done</b>Harbour Lane has '+allp+' parts: '+parts.length+' in scope, each with five protections, and '+(allp-parts.length)+' excluded (its guest Wi-Fi, kept apart and left out). It is '+(org.ready?"ready to apply (a finding, not a pass).":"<strong>not ready yet</strong>: its weakest parts decide.")+'</p><p class="small-note">What is counted: parts are the units under the firm, not the firm itself.</p></div>';
     var k=CE.index(r[1]);
     var clients=Object.keys(k).filter(function(x){var v=k[x].controls||{};return Object.keys(v).some(function(c){return v[c].inherits_from==="keystone/delivery";});});
     var given=clients.reduce(function(a,x){return a+Object.keys(k[x].controls).filter(function(c){return k[x].controls[c].inherits_from==="keystone/delivery";}).length;},0);

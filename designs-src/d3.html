@@ -80,6 +80,12 @@ select.dv{font:600 14px var(--mono);color:var(--fg);background:var(--card);borde
 .door code{font:600 14px var(--mono);color:var(--accent);display:block;margin-bottom:4px}
 .door b{font-size:19px;display:block;margin-bottom:4px}
 .hint{font-size:14px;color:var(--muted);padding:8px 16px 0;margin:0}
+.which{padding:10px 16px 4px}
+.which h2{font:600 14px var(--mono);margin:0 0 6px;color:var(--hdr-fg);background:none;border:0;padding:0}
+.which .doors{margin:0;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.which .door{padding:10px 12px}
+.which .door b{font-size:18px;margin:0}
+.scroll:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
 .wbh{font:600 14px var(--mono);margin:18px 16px 8px;color:var(--hdr-fg)}
 .wb{list-style:none;margin:0 16px;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
 .wb a{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--fg);font:600 14px var(--mono);background:var(--card)}
@@ -98,17 +104,26 @@ footer a{color:var(--muted)}
 <aside aria-label="Independence notice"><div class="ind" role="note"><strong>{{NOTICE}}</strong> Only a certification body can award Cyber Essentials.</div></aside>
 <header>
 <div class="titlebar"><a class="file" href="/"><i aria-hidden="true"></i><span><b>cyber-essentials.ledger</b><small>v3.3 · Danzell · as data, per unit</small></span></a>{{CHOOSER}}</div>
-<nav class="menu" aria-label="Main"><a href="/standard/">Standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">Consultants</a></nav>
+<nav class="menu" aria-label="Main"><a href="/standard/">Standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Keep a private copy</a><a href="/consultants/">Consultants</a></nav>
 </header>
 <section class="fx" aria-label="Formula bar"><span class="ref" id="ref">A1</span><span class="f" aria-hidden="true">fx</span><output id="formula" aria-live="polite">Choose any cell to see where its value comes from.</output></section>
 <nav class="tabs" aria-label="Sheets"><a href="#summary" class="on">Summary</a><a href="#units">Units</a><a href="#rollup">Roll-up</a><a href="#standard">Standard</a><a href="#links">Links</a></nav>
 <main id="main">
 
 <section class="sheet" id="summary" aria-labelledby="h1">
-<div class="scroll"><table class="g" id="g-sum">
+<div class="scroll" tabindex="0" role="region" aria-label="Summary sheet, title"><table class="g" id="g-sum">
 <thead><tr><th class="rn" aria-hidden="true"></th><th>A</th><th>B</th></tr></thead>
 <tbody>
-<tr><th class="rn" scope="row">1</th><td class="h1cell" colspan="2" data-f='="Cyber Essentials, as the spreadsheet it really is"'><h1 id="h1">Cyber Essentials is a spreadsheet. Here it is.</h1><p>Every unit of your organisation against five controls, rolled up by the weakest link. This independent tool keeps the rows as data, so you can see every formula. Choose a cell.</p></td></tr>
+<tr><th class="rn" scope="row">1</th><td class="h1cell" colspan="2" data-f='="Most of the work, as a spreadsheet"'><h1 id="h1">Most of the work is a spreadsheet. Here it is.</h1><p>Every unit of your organisation against five controls, rolled up by the weakest link. Choose a cell to see its formula.</p></td></tr>
+</tbody></table></div>
+<section class="which" aria-labelledby="which-h"><h2 id="which-h">Which are you?</h2>
+<div class="doors">
+<a class="door" href="/fork/"><code>Own organisation</code><b>We are doing it ourselves</b></a>
+<a class="door" href="/consultants/"><code>Many organisations</code><b>I help many organisations</b></a>
+</div></section>
+<div class="scroll" tabindex="0" role="region" aria-label="Summary sheet, rows 2 to 6"><table class="g" id="g-sum2">
+<thead><tr><th class="rn" aria-hidden="true"></th><th>A</th><th>B</th></tr></thead>
+<tbody>
 <tr><th class="rn" scope="row">2</th><td tabindex="0" data-f='="What"'>What</td><td class="txt" tabindex="0" data-f="NCSC Requirements for IT Infrastructure v3.3, effective 27 April 2026, question set Danzell">A UK government-backed scheme: five technical controls for the IT you use to run your business.</td></tr>
 <tr><th class="rn" scope="row">3</th><td tabindex="0" data-f='="CE"'>CE</td><td class="txt" tabindex="0" data-f='="verified self-assessment"'>A verified self-assessment of your declared scope, reviewed by a certification body.</td></tr>
 <tr><th class="rn" scope="row">4</th><td tabindex="0" data-f='="CE+"'>CE+</td><td class="txt" tabindex="0" data-f='=CE + TECHNICAL_AUDIT(same_scope, "test spec v3.2")'>The same scope, plus a hands-on technical audit by an assessor (CE+ test specification v3.2).</td></tr>
@@ -119,31 +134,33 @@ footer a{color:var(--muted)}
 </section>
 
 <section class="sheet" id="units" aria-labelledby="h-units">
-<h2 id="h-units"><b>Units</b> · every unit in both fictional examples</h2>
-<p class="hint">Sort by any column. A green corner means the value is inherited from another unit; the formula bar shows which.</p>
-<div class="scroll" style="--min:560px"><table class="g" id="g-units" style="--min:560px"><caption class="vh">Units against the five controls</caption><thead></thead><tbody><tr><td>Loading /data/examples/...</td></tr></tbody></table></div>
+<h2 id="h-units"><b>Units</b> · every part in both fictional examples</h2>
+<p class="hint">What is counted: one row per part, a unit under an organisation (not the organisation itself). 13 rows: Harbour Lane's 8 parts (7 in scope, 1 excluded), Keystone's 2 parts, and 1 environment for each of its 3 clients. Sort by any column. A green corner means the value is inherited from another unit; the formula bar shows which.</p>
+<p class="hint">Key: FW firewalls · SC secure configuration · SU security update management · UA user access control · MP malware protection.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Units sheet, scrolls sideways" style="--min:560px"><table class="g" id="g-units" style="--min:560px"><caption class="vh">Units against the five controls</caption><thead></thead><tbody><tr><td>Loading /data/examples/...</td></tr></tbody></table></div>
 </section>
 
 <section class="sheet" id="rollup" aria-labelledby="h-roll">
 <h2 id="h-roll"><b>Roll-up</b> · one row per organisation</h2>
-<p class="hint"><label for="view">Scenario cell B1, view: </label><select id="view" class="dv"><option value="cert">certificate</option><option value="estate">estate</option></select></p>
-<div class="scroll" style="--min:520px"><table class="g" id="g-roll" style="--min:520px"><caption class="vh">Roll-up of each organisation</caption><thead></thead><tbody></tbody></table></div>
+<p class="hint">Parts: units under each organisation, not counting the organisation itself. Harbour Lane: 8 parts (7 in scope, 1 excluded); Keystone: 2 parts, plus 3 clients. Same key as the Units sheet: FW, SC, SU, UA, MP are the five controls. Ready? is a finding, not a pass. Certificate view counts only units inside a certificate; estate view counts every unit that can reach the data.</p>
+<p class="hint"><label for="view">Which units count (cell B1): </label><select id="view" class="dv"><option value="cert">certificate view</option><option value="estate">estate view</option></select></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Roll-up sheet, scrolls sideways" style="--min:520px"><table class="g" id="g-roll" style="--min:520px"><caption class="vh">Roll-up of each organisation</caption><thead></thead><tbody></tbody></table></div>
 <div class="notes">
-<div class="note"><span class="who">Note on column D to H</span><h3>The fractal rule</h3>A parent takes the weakest status of the units it holds: not met, then unknown, then partial, then met. A forty-person firm is nine rows; a large company is the same shape, repeated. <a href="/fractal/">Fractal model</a>.</div>
+<div class="note"><span class="who">Note on columns C to G</span><h3>The fractal rule</h3>A parent takes the weakest status of the units it holds: not met, then unknown, then partial, then met. A forty-person firm is one organisation row plus 8 parts; a large company is the same shape, repeated. <a href="/fractal/">Fractal model</a>.</div>
 <div class="note"><span class="who">Note on row Keystone</span><h3>The MSP question</h3>Keystone's certificate covers its corporate IT. Its service-delivery estate, which patches and signs in to every client, sits in no certificate. Switch B1 to "estate" and watch the row change. <a href="/scope/">What the sources say, and what to ask</a>.</div>
 </div>
 </section>
 
 <section class="sheet" id="standard" aria-labelledby="h-std">
 <h2 id="h-std"><b>Standard</b> · requirements per control, counted from requirements.json</h2>
-<div class="scroll"><table class="g" id="g-std"><caption class="vh">Requirements per control</caption><thead><tr><th class="rn" aria-hidden="true"></th><th>A</th><th>B</th><th>C</th></tr><tr class="names"><th class="rn" aria-hidden="true">1</th><th scope="col">Control</th><th scope="col">Requirements</th><th scope="col">Data bar</th></tr></thead><tbody><tr><td colspan="4">Counting...</td></tr></tbody></table></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Standard sheet"><table class="g" id="g-std"><caption class="vh">Requirements per control</caption><thead><tr><th class="rn" aria-hidden="true"></th><th>A</th><th>B</th><th>C</th></tr><tr class="names"><th class="rn" aria-hidden="true">1</th><th scope="col">Control</th><th scope="col">Requirements</th><th scope="col">Data bar</th></tr></thead><tbody><tr><td colspan="4">Counting...</td></tr></tbody></table></div>
 </section>
 
 <section class="sheet" id="links" aria-labelledby="h-links">
 <h2 id="h-links"><b>Links</b> · two doors, then every sheet of the site</h2>
 <div class="doors" style="margin-top:14px">
-<a class="door" href="/fork/"><code>=HYPERLINK("/fork/")</code><b>Door 1: our own organisation</b>Fork the repository privately, put your units in the rows, roll up, fix the weakest first. Your data stays in your fork.</a>
-<a class="door" href="/consultants/"><code>=HYPERLINK("/consultants/")</code><b>Door 2: I help many organisations</b>Each client keeps their own fork. With consent, their roll-ups as rows of one portfolio: a portfolio is just more roots.</a>
+<a class="door" href="/fork/"><code>Door 1: own organisation</code><b>We are doing it ourselves</b>Keep a private copy, put your units in the rows, roll up, fix the weakest first. Your data stays in your copy.</a>
+<a class="door" href="/consultants/"><code>Door 2: many organisations</code><b>I help many organisations</b>Each client keeps their own private copy. With consent, their roll-ups as rows of one portfolio: a portfolio is just more organisations.</a>
 </div>
 <h3 class="wbh">Other workbooks in this site</h3>
 <ul class="wb">
@@ -151,7 +168,7 @@ footer a{color:var(--muted)}
 <li><a href="/scope/"><span class="ic" aria-hidden="true"></span>scope-and-msps<small>what a certificate covers, what to ask</small></a></li>
 <li><a href="/fractal/"><span class="ic" aria-hidden="true"></span>fractal-model<small>units, inheritance, roll-up</small></a></li>
 <li><a href="/tools/"><span class="ic" aria-hidden="true"></span>tools<small>readiness, evidence, renewals</small></a></li>
-<li><a href="/fork/"><span class="ic" aria-hidden="true"></span>start-your-own<small>fork it, keep it private</small></a></li>
+<li><a href="/fork/"><span class="ic" aria-hidden="true"></span>keep-a-private-copy<small>your own, kept private</small></a></li>
 <li><a href="/consultants/"><span class="ic" aria-hidden="true"></span>consultants<small>many clients, one view</small></a></li>
 <li><a href="/studio/"><span class="ic" aria-hidden="true"></span>film<small>the explainer</small></a></li>
 <li><a href="/admin/"><span class="ic" aria-hidden="true"></span>how-it-was-made<small>sources, decisions, spend</small></a></li>
@@ -169,7 +186,7 @@ footer a{color:var(--muted)}
   function word(s){return s?s.replace("-"," "):"n/a";}
   var ref=document.getElementById("ref"), out=document.getElementById("formula"), lastSel=null;
   function select(td){ if(lastSel) lastSel.classList.remove("sel"); lastSel=td; td.classList.add("sel");
-    ref.textContent=td.getAttribute("data-ref")||("ABCDEFGHI".charAt(td.cellIndex-1)+td.parentNode.rowIndex); out.textContent=td.getAttribute("data-f")||td.textContent; }
+    ref.textContent=td.getAttribute("data-ref")||("ABCDEFGHI".charAt(td.cellIndex-1)+((td.parentNode.querySelector("th.rn")||{}).textContent||td.parentNode.rowIndex)); out.textContent=td.getAttribute("data-f")||td.textContent; }
   document.addEventListener("click",function(e){var td=e.target.closest&&e.target.closest("td[data-f]"); if(td) select(td);});
   document.addEventListener("focusin",function(e){var td=e.target.closest&&e.target.closest("td[data-f]"); if(td) select(td);});
   // tabs highlight
@@ -213,11 +230,12 @@ footer a{color:var(--muted)}
     var ROOTS=[["harbour-lane",0],["keystone",1],["client-dental",1],["client-charity",1],["client-architects",1]];
     function drawRoll(estate){
       var t=document.getElementById("g-roll");
-      t.tHead.innerHTML='<tr><th class="rn" aria-hidden="true"></th>'+"ABCDEFGH".split("").map(function(l){return "<th>"+l+"</th>";}).join("")+'</tr><tr class="names"><th class="rn" aria-hidden="true">1</th><th scope="col">Organisation</th><th scope="col">Units</th>'+CE.CONTROLS.map(function(c){return '<th scope="col">'+SHORT[c]+"</th>";}).join("")+'<th scope="col">Ready?</th></tr>';
+      t.tHead.innerHTML='<tr><th class="rn" aria-hidden="true"></th>'+"ABCDEFGH".split("").map(function(l){return "<th>"+l+"</th>";}).join("")+'</tr><tr class="names"><th class="rn" aria-hidden="true">1</th><th scope="col">Organisation</th><th scope="col">Parts</th>'+CE.CONTROLS.map(function(c){return '<th scope="col">'+SHORT[c]+"</th>";}).join("")+'<th scope="col">Ready?</th></tr>';
       t.tBodies[0].innerHTML=ROOTS.map(function(p,i){var u=sets[p[1]], n=CE.rollup(u,p[0],estate), R=i+2;
-        var cnt=Object.keys(u).filter(function(k){return k.indexOf(p[0]+"/")===0;}).length;
+        var ks=Object.keys(u).filter(function(k){return k.indexOf(p[0]+"/")===0;}), cnt=ks.length, ex=ks.filter(function(k){return u[k].kind==="excluded";}).length;
+        var dsc=ex?(cnt-ex)+" in scope, "+ex+" excluded":"";
         var rng=estate?'FILTER(Units!D:H, B="'+p[0]+'")':'FILTER(Units!D:H, B="'+p[0]+'", C="in")';
-        return '<tr><th class="rn" scope="row">'+R+'</th><td class="stick" tabindex="0" data-ref="A'+R+'" data-f="'+esc(p[0])+'">'+esc(n.name.replace(" (fictional client)","").replace(" (fictional)",""))+'</td><td class="num" tabindex="0" data-ref="B'+R+'" data-f="=COUNTA(units under '+esc(p[0])+')">'+cnt+'</td>'+
+        return '<tr><th class="rn" scope="row">'+R+'</th><td class="stick" tabindex="0" data-ref="A'+R+'" data-f="'+esc(p[0])+'">'+esc(n.name.replace(" (fictional client)","").replace(" (fictional)",""))+'</td><td class="num" tabindex="0" data-ref="B'+R+'" data-f="=COUNTA(parts under '+esc(p[0])+')'+(dsc?'   ('+esc(dsc)+')':'')+'">'+cnt+'</td>'+
           CE.CONTROLS.map(function(c,j){var s=n.controls[c];return '<td tabindex="0" class="st '+(s||"na")+'" data-ref="'+"CDEFG"[j]+R+'" data-f="'+esc("=WEAKEST("+rng.replace("D:H",COLS[j]+":"+COLS[j])+")")+'">'+word(s)+'</td>';}).join("")+
           '<td tabindex="0" class="st '+(n.ready?"met":"not-met")+'" data-ref="H'+R+'" data-f="=AND(C'+R+':G'+R+'=&quot;met&quot;)   (a finding, not a pass)">'+(n.ready?"TRUE":"FALSE")+'</td></tr>';}).join("");
     }

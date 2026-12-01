@@ -2,8 +2,6 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta property="og:site_name" content="Cyber Essentials, as data">
-<meta property="og:locale" content="en_GB">
 <meta property="og:image:type" content="image/jpeg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cyber Essentials as data, for every unit</title>
@@ -11,6 +9,8 @@
 <link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/designs/1/">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Cyber Essentials, as data">
+<meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Cyber Essentials as data, for every unit">
 <meta property="og:description" content="An independent tool that turns UK Cyber Essentials into data and rolls every unit of an organisation up to one status board. See where an MSP&#x27;s certificate stops.">
 <meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/designs/1/">
@@ -89,7 +89,15 @@ header nav a:hover,header nav a:focus-visible{color:var(--fg);text-decoration:un
 .route td:last-child{font-family:var(--sans);font-size:15px}
 .ways a{font:600 14px var(--mono);color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:12px 14px;text-decoration:none;min-height:44px}
 .ways a:hover{background:var(--accent);color:var(--accent-fg)}
-.hero{padding:28px 0 8px}
+.hero{padding:20px 0 8px}
+.which{margin:0 0 16px}
+.which h2{font:700 14px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.which .modes{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.which .mode{padding:12px 14px;border-radius:12px}
+.which .mode strong{font-size:19px}
+.key{font:14px/1.5 var(--mono);color:var(--muted);margin:10px 0 0}
+.key b{color:var(--fg)}
+.counted{font-size:14px;color:var(--muted);margin:10px 0 0}
 .kicker{font:600 14px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
 h1{font-size:clamp(28px,5.2vw,52px);line-height:1.08;margin:8px 0 12px;letter-spacing:-.01em}
 .lede{color:var(--muted);font-size:18px;max-width:68ch;margin:0 0 18px}
@@ -108,8 +116,9 @@ section.band{padding:26px 0}
 @keyframes flip{0%{transform:scale(.98);border-color:var(--accent)}100%{transform:none}}
 .board h3{margin:0 0 2px;font-size:16px}
 .board .meta{font:14px var(--mono);color:var(--muted);margin-bottom:10px}
-.lamp{display:flex;align-items:center;gap:8px;font:700 14px var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
-.lamp::before{content:"";width:12px;height:12px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor}
+.lamp{display:flex;align-items:center;gap:8px;font:700 14px/1.35 var(--mono);margin-bottom:10px}
+.lamp small{display:block;font-weight:400;color:var(--muted)}
+.lamp::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor}
 .tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
 .tile{border-radius:8px;padding:8px 2px 6px;text-align:center;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c)}
 .tile b{display:block;font:700 15px var(--mono)}
@@ -216,12 +225,17 @@ footer a{color:var(--muted)}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <aside aria-label="Independence notice"><div class="ind" role="note"><div class="w"><b>NOTICE</b><span><strong>Independent tool. Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone.</strong> Only a certification body can award Cyber Essentials.</span></div></div></aside>
-<header class="top"><div class="w bar"><a class="brand" href="/">CE<i>/</i>UNITS</a><details class="pk"><summary>Choose a design</summary><div class="pk-panel"><ul><li><a class="pc" href="/designs/1/" aria-current="page"><img src="/assets/designs/d1.webp" width="390" height="844" alt="Design 1, Control room: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">1. Control room (live)</span><span class="pi">Dark first. Both examples as live status boards, the certificate and estate views one switch apart.</span></a></li><li><a class="pc" href="/designs/2/"><img src="/assets/designs/d2.webp" width="390" height="844" alt="Design 2, Blueprint: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">2. Blueprint</span><span class="pi">A technical drawing: the estate drawn from data, the certificate boundary dashed in.</span></a></li><li><a class="pc" href="/designs/3/"><img src="/assets/designs/d3.webp" width="390" height="844" alt="Design 3, Ledger: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">3. Ledger</span><span class="pi">The spreadsheet the exercise really is: units by five controls, sortable, formulas showing.</span></a></li><li><a class="pc" href="/designs/4/"><img src="/assets/designs/d4.webp" width="390" height="844" alt="Design 4, Field guide: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">4. Field guide</span><span class="pi">Friendly and illustrated, for a small business owner: five controls as five plain steps.</span></a></li><li><a class="pc" href="/designs/5/"><img src="/assets/designs/d5.webp" width="390" height="844" alt="Design 5, Brief: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">5. Brief</span><span class="pi">Plain and printable, one column, for people in a hurry. The whole thing on one page.</span></a></li></ul><a class="pall" href="/designs/">All five, side by side</a></div></details></div>
-<nav aria-label="Main"><div class="w"><a href="/standard/">Standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">Consultants</a></div></nav></header>
+<header class="top"><div class="w bar"><a class="brand" href="/">CE<i>/</i>UNITS</a><details class="pk"><summary>Choose a design</summary><div class="pk-panel"><ul><li><a class="pc" href="/designs/1/" aria-current="page"><img src="/assets/designs/d1.webp" width="390" height="844" alt="Design 1, Control room: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">1. Control room (live)</span><span class="pi">Dark first. Both examples as live status boards, the certificate and estate views one switch apart.</span></a></li><li><a class="pc" href="/designs/2/"><img src="/assets/designs/d2.webp" width="390" height="844" alt="Design 2, Blueprint: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">2. Blueprint</span><span class="pi">A technical drawing: the estate drawn from data, the certificate boundary dashed in.</span></a></li><li><a class="pc" href="/designs/3/"><img src="/assets/designs/d3.webp" width="390" height="844" alt="Design 3, Ledger: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">3. Ledger</span><span class="pi">Most of the work as a spreadsheet: units by five controls, sortable, formulas showing.</span></a></li><li><a class="pc" href="/designs/4/"><img src="/assets/designs/d4.webp" width="390" height="844" alt="Design 4, Field guide: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">4. Field guide</span><span class="pi">Friendly and illustrated, for a small business owner: five controls as five plain steps.</span></a></li><li><a class="pc" href="/designs/5/"><img src="/assets/designs/d5.webp" width="390" height="844" alt="Design 5, Brief: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">5. Brief</span><span class="pi">Plain and printable, one column, for people in a hurry. The whole thing on one page.</span></a></li></ul><a class="pall" href="/designs/">All five, side by side</a></div></details><script>document.addEventListener("keydown",function(e){if(e.key!=="Escape")return;document.querySelectorAll("details.pk[open]").forEach(function(d){d.open=false;var s=d.querySelector("summary");if(s)s.focus();});});</script></div>
+<nav aria-label="Main"><div class="w"><a href="/standard/">Standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Keep a private copy</a><a href="/consultants/">Consultants</a></div></nav></header>
 <main id="main">
 <section class="hero"><div class="w">
 <div class="kicker">UK Cyber Essentials v3.3 · question set Danzell · from 27 April 2026</div>
 <h1>Every unit you run, on one status board.</h1>
+<section class="which" aria-labelledby="which-h"><h2 id="which-h">Which are you?</h2>
+<div class="modes">
+<a class="mode" href="/fork/"><span class="led" aria-hidden="true"></span><span class="k">MODE 1 · OWN ORGANISATION</span><strong>We are doing it ourselves</strong><span class="d">Keep your own private copy, list your units, fix the weakest first.</span></a>
+<a class="mode" href="/consultants/"><span class="led" aria-hidden="true"></span><span class="k">MODE 2 · PORTFOLIO</span><strong>I help many organisations</strong><span class="d">Each client keeps its own copy; with consent, see them side by side.</span></a>
+</div></section>
 <p class="lede">Cyber Essentials, turned into data. Every team, site, shared service and client environment is a unit, and units roll up by the weakest link. Flip the switch: where does a certificate stop?</p>
 <nav class="ways" aria-label="About this site"><a href="/start/">Start here</a><a href="/agents/">Use with your AI</a><a href="/admin/">How it was made</a></nav>
 <div class="switch" role="group" aria-label="View">
@@ -230,6 +244,8 @@ footer a{color:var(--muted)}
 </div>
 <h2 class="vh">Status boards</h2>
 <div class="boards" id="boards" aria-live="polite"><p class="sub">Loading the two fictional examples...</p></div>
+<p class="key"><b>Key:</b> FW firewalls · SC secure configuration · SU security update management · UA user access control · MP malware protection. ✓ met · ◐ partial · ✕ not met · ? unknown · - not applicable.</p>
+<p class="counted">What is counted: a "part" is a unit under an organisation, not the organisation itself. Harbour Lane is 8 parts (7 in scope, 1 excluded); Keystone is 2 parts, plus 3 clients with 1 environment each. Numbers are computed from the example files.</p>
 <p class="delta" id="delta" role="status"></p>
 </div></section>
 
@@ -239,6 +255,7 @@ footer a{color:var(--muted)}
 <p class="sub">Every unit in both fictional examples against the five controls, in the current view. Hatched cells are inherited from a shared service or an MSP.</p>
 <table class="heat" id="heat"><caption class="vh" style="position:absolute;left:-9999px">Status of each unit for each control</caption></table>
 <div class="legend"><span><i style="--c:var(--met)"></i>met</span><span><i style="--c:var(--partial)"></i>partial</span><span><i style="--c:var(--notmet)"></i>not met</span><span><i style="--c:var(--unknown)"></i>unknown</span><span><i style="--c:var(--met);background-image:repeating-linear-gradient(135deg,transparent 0 4px,rgba(0,0,0,.3) 4px 6px)"></i>inherited</span></div>
+<p class="key">Columns: FW firewalls · SC secure configuration · SU security update management · UA user access control · MP malware protection. * outside any certificate.</p>
 </div>
 <div class="panel">
 <h3>Where controls come from</h3>
@@ -287,29 +304,21 @@ footer a{color:var(--muted)}
 </div>
 </div></section>
 
-<section class="band"><div class="w">
-<h2>Mode select</h2>
-<p class="sub">One site, the same data and tools. Pick the seat you are in.</p>
-<div class="modes">
-<a class="mode" href="/fork/"><span class="led" aria-hidden="true"></span><span class="k">MODE 1</span><strong>Own organisation</strong><span class="r" id="mode1">one root, many units</span><span class="d">Fork privately, draw your units, answer per unit, fix the weakest first.</span></a>
-<a class="mode" href="/consultants/"><span class="led" aria-hidden="true"></span><span class="k">MODE 2</span><strong>Portfolio</strong><span class="r" id="mode2">many roots, with consent</span><span class="d">Each client keeps its own fork; you see the roll-ups side by side.</span></a>
-</div>
-</div></section>
 
 <section class="band"><div class="w">
-<h2>Routing table</h2>
+<h2>Every page of the site</h2>
 <div class="route"><table>
 <caption class="vh">Pages of the site</caption>
-<thead><tr><th scope="col">Path</th><th scope="col">Destination</th></tr></thead>
+<thead><tr><th scope="col">Page</th><th scope="col">What is there</th></tr></thead>
 <tbody>
-<tr><td><a href="/standard/">/standard/</a></td><td>The standard as data: every requirement, scope rule and term</td></tr>
-<tr><td><a href="/scope/">/scope/</a></td><td>Scope, and the MSP question in full</td></tr>
-<tr><td><a href="/fractal/">/fractal/</a></td><td>The fractal model, both examples as trees</td></tr>
-<tr><td><a href="/tools/">/tools/</a></td><td>Readiness check, evidence, renewals, agent with consent</td></tr>
-<tr><td><a href="/fork/">/fork/</a></td><td>Start your own, private fork</td></tr>
-<tr><td><a href="/consultants/">/consultants/</a></td><td>For consultants and assessors</td></tr>
-<tr><td><a href="/studio/">/studio/</a></td><td>The explainer film</td></tr>
-<tr><td><a href="/admin/">/admin/</a></td><td>How it was made: sources, decisions, spend</td></tr>
+<tr><td><a href="/standard/">Standard</a></td><td>The standard as data: every requirement, scope rule and term</td></tr>
+<tr><td><a href="/scope/">Scope</a></td><td>Scope, and the MSP question in full</td></tr>
+<tr><td><a href="/fractal/">Fractal model</a></td><td>The fractal model, both examples as trees</td></tr>
+<tr><td><a href="/tools/">Tools</a></td><td>Readiness check, evidence, renewals, an AI agent that acts only with your consent</td></tr>
+<tr><td><a href="/fork/">Private copy</a></td><td>We are doing it ourselves: keep your own private copy</td></tr>
+<tr><td><a href="/consultants/">Consultants</a></td><td>I help many organisations: for consultants and assessors</td></tr>
+<tr><td><a href="/studio/">Film</a></td><td>The explainer film</td></tr>
+<tr><td><a href="/admin/">How it was made</a></td><td>How it was made: sources, decisions, spend</td></tr>
 </tbody></table></div>
 </div></section>
 </main>
@@ -321,13 +330,22 @@ footer a{color:var(--muted)}
   var ROOTS=[["harbour-lane",0],["keystone",1],["client-dental",1],["client-charity",1],["client-architects",1]];
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
   function cls(s){return s?"c-"+s:"c-na";}
+  // "8 parts (7 in scope, 1 excluded)": parts are the units under an organisation, not the organisation itself.
+  function parts(u,root){
+    var ks=Object.keys(u).filter(function(k){return k.indexOf(root+"/")===0;});
+    var ex=ks.filter(function(k){return u[k].kind==="excluded";}).length, out=ks.filter(function(k){return u[k].scope.status==="out-of-scope"&&u[k].kind!=="excluded";}).length;
+    var bits=[]; if(ex||out){bits.push((ks.length-ex-out)+" in scope");if(ex)bits.push(ex+" excluded");if(out)bits.push(out+" outside any certificate");}
+    var cl=u[root].kind==="organisation"&&ks.length===1&&u[ks[0]].kind==="client-environment";
+    if(cl) return "1 part: its client environment";
+    var others=CE.roots(u).filter(function(r){return r!==root;}).length;
+    return ks.length+" part"+(ks.length===1?"":"s")+(bits.length?" ("+bits.join(", ")+")":"")+(others?", plus "+others+" clients":"");
+  }
   CE.load(["/data/examples/harbour-lane/units.json","/data/examples/keystone-msp/units.json"]).then(function(r){
     var idx=[CE.index(r[0]),CE.index(r[1])], last=null;
     function boards(estate){
       return ROOTS.map(function(p){
         var u=idx[p[1]], n=CE.rollup(u,p[0],estate), all=Object.keys(u).filter(function(k){return k===p[0]||k.indexOf(p[0]+"/")===0;});
-        var ex=n.excluded.length, out=all.filter(function(k){return u[k].scope.status==="out-of-scope"&&u[k].kind!=="excluded";}).length;
-        return {id:p[0],n:n,meta:all.length+" units"+(ex?" · "+ex+" excluded":"")+(out?" · "+out+" outside certificate":"")};
+        return {id:p[0],n:n,meta:parts(u,p[0])};
       });
     }
     function draw(estate){
@@ -335,7 +353,7 @@ footer a{color:var(--muted)}
       document.getElementById("boards").innerHTML=b.map(function(x,i){
         var n=x.n, changed=prev&&JSON.stringify(prev[i].n.controls)!==JSON.stringify(n.controls);
         return '<article class="board'+(changed?" flip":"")+'"><h3>'+esc(n.name)+'</h3><div class="meta">'+esc(x.meta)+'</div>'+
-          '<div class="lamp '+(n.ready?"c-met":"c-not-met")+'">'+(n.ready?"ready to apply":"not ready yet")+'</div>'+
+          '<div class="lamp '+(n.ready?"c-met":"c-not-met")+'">'+(n.ready?"Ready to apply? Yes, by its own data <small>(a finding, not a pass)</small>":"Ready to apply? Not yet, by its own data <small>(a finding, not a pass)</small>")+'</div>'+
           '<div class="tiles">'+CE.CONTROLS.map(function(c){var s=n.controls[c];return '<div class="tile '+cls(s)+'" title="'+esc(CE.LABELS[c]+": "+(s||"n/a"))+'"><b>'+SHORT[c]+'</b><span aria-hidden="true">'+(WORD[s]||"-")+'</span><span class="vh">'+(s?s.replace("-"," "):"not applicable")+'</span></div>';}).join("")+'</div>'+
           (n.warnings.length?'<p class="warn">'+n.warnings.length+' warning'+(n.warnings.length>1?"s":"")+': '+esc(n.warnings[0])+'</p>':"")+'</article>';
       }).join("");
@@ -383,9 +401,6 @@ footer a{color:var(--muted)}
       var links=x.delivers_to.reduce(function(a,t){return a+CE.CONTROLS.filter(function(c){var v=(u[t].controls||{})[c];return v&&v.inherits_from===k;}).length;},0);
       al.push('<span class="sev">ALERT</span><h4>'+esc(x.name)+' is in no certificate</h4><ul><li>feeds '+links+' control links to '+x.delivers_to.length+' client units</li>'+bad.map(function(c){return "<li>"+esc(CE.LABELS[c].toLowerCase())+": "+n.controls[c].replace("-"," ")+"</li>";}).join("")+'</ul><p style="margin:0;font-size:15px">An MSP certificate may cover only corporate IT. The public sources do not settle this; ask for the scope text. <a href="/scope/">The MSP question in full</a>.</p>');});});
     document.getElementById("alert").innerHTML=al.join("")||'<p class="sub">No uncertified provider found.</p>';
-    var n1=Object.keys(idx[0]).length, n2=CE.roots(idx[1]).length;
-    document.getElementById("mode1").textContent="example: 1 root, "+n1+" units";
-    document.getElementById("mode2").textContent="example: "+n2+" roots in one view";
     document.getElementById("v-cert").onclick=function(){draw(false);};
     document.getElementById("v-estate").onclick=function(){draw(true);};
     draw(false);

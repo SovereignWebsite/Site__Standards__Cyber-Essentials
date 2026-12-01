@@ -2,8 +2,6 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta property="og:site_name" content="Cyber Essentials, as data">
-<meta property="og:locale" content="en_GB">
 <meta property="og:image:type" content="image/jpeg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brief: Cyber Essentials on one page</title>
@@ -11,6 +9,8 @@
 <link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/designs/5/">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Cyber Essentials, as data">
+<meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Brief: Cyber Essentials on one page">
 <meta property="og:description" content="Cyber Essentials on one printable page: the five controls, CE and CE+, the fractal model, the MSP question and where to go next. Independent, not certification.">
 <meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/designs/5/">
@@ -63,6 +63,8 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 .ok{font-weight:700}.no{font-weight:700;color:var(--bad)}
 .small{font:14px/1.5 var(--sans);color:var(--muted)}
 .doors{display:grid;gap:10px;margin:10px 0}
+.which h2{margin:14px 0 8px;border-top:0;padding-top:0}
+@media (min-width:560px){.which .doors{grid-template-columns:1fr 1fr}}
 .doors a{display:block;border:2px solid var(--rule);padding:12px 14px;text-decoration:none;color:var(--fg)}
 .doors a b{display:block;font:700 17px var(--sans);margin-bottom:2px}
 .doors a:hover{background:var(--warn-bg)}
@@ -104,11 +106,16 @@ footer a{color:var(--muted)}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <aside aria-label="Independence notice"><div class="col"><div class="ind" role="note"><strong>Independent tool. Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone.</strong> Only a certification body can award Cyber Essentials.</div></div></aside>
-<header class="top"><div class="col"><a class="brand" href="/">Cyber Essentials, as data</a><details class="pk"><summary>Choose a design</summary><div class="pk-panel"><ul><li><a class="pc" href="/designs/1/"><img src="/assets/designs/d1.webp" width="390" height="844" alt="Design 1, Control room: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">1. Control room (live)</span><span class="pi">Dark first. Both examples as live status boards, the certificate and estate views one switch apart.</span></a></li><li><a class="pc" href="/designs/2/"><img src="/assets/designs/d2.webp" width="390" height="844" alt="Design 2, Blueprint: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">2. Blueprint</span><span class="pi">A technical drawing: the estate drawn from data, the certificate boundary dashed in.</span></a></li><li><a class="pc" href="/designs/3/"><img src="/assets/designs/d3.webp" width="390" height="844" alt="Design 3, Ledger: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">3. Ledger</span><span class="pi">The spreadsheet the exercise really is: units by five controls, sortable, formulas showing.</span></a></li><li><a class="pc" href="/designs/4/"><img src="/assets/designs/d4.webp" width="390" height="844" alt="Design 4, Field guide: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">4. Field guide</span><span class="pi">Friendly and illustrated, for a small business owner: five controls as five plain steps.</span></a></li><li><a class="pc" href="/designs/5/" aria-current="page"><img src="/assets/designs/d5.webp" width="390" height="844" alt="Design 5, Brief: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">5. Brief</span><span class="pi">Plain and printable, one column, for people in a hurry. The whole thing on one page.</span></a></li></ul><a class="pall" href="/designs/">All five, side by side</a></div></details></div></header>
+<header class="top"><div class="col"><a class="brand" href="/">Cyber Essentials, as data</a><details class="pk"><summary>Choose a design</summary><div class="pk-panel"><ul><li><a class="pc" href="/designs/1/"><img src="/assets/designs/d1.webp" width="390" height="844" alt="Design 1, Control room: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">1. Control room (live)</span><span class="pi">Dark first. Both examples as live status boards, the certificate and estate views one switch apart.</span></a></li><li><a class="pc" href="/designs/2/"><img src="/assets/designs/d2.webp" width="390" height="844" alt="Design 2, Blueprint: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">2. Blueprint</span><span class="pi">A technical drawing: the estate drawn from data, the certificate boundary dashed in.</span></a></li><li><a class="pc" href="/designs/3/"><img src="/assets/designs/d3.webp" width="390" height="844" alt="Design 3, Ledger: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">3. Ledger</span><span class="pi">Most of the work as a spreadsheet: units by five controls, sortable, formulas showing.</span></a></li><li><a class="pc" href="/designs/4/"><img src="/assets/designs/d4.webp" width="390" height="844" alt="Design 4, Field guide: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">4. Field guide</span><span class="pi">Friendly and illustrated, for a small business owner: five controls as five plain steps.</span></a></li><li><a class="pc" href="/designs/5/" aria-current="page"><img src="/assets/designs/d5.webp" width="390" height="844" alt="Design 5, Brief: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">5. Brief</span><span class="pi">Plain and printable, one column, for people in a hurry. The whole thing on one page.</span></a></li></ul><a class="pall" href="/designs/">All five, side by side</a></div></details><script>document.addEventListener("keydown",function(e){if(e.key!=="Escape")return;document.querySelectorAll("details.pk[open]").forEach(function(d){d.open=false;var s=d.querySelector("summary");if(s)s.focus();});});</script></div></header>
 <main id="main" class="col">
 <h1>Cyber Essentials, on one page</h1>
 <p class="dateline">A brief for people in a hurry. Five minutes to read. Facts as read on 1 December 2026.</p>
 <nav class="links" aria-label="About this site"><a href="/start/">Start here</a><a href="/agents/">Use with your AI</a><a href="/admin/">How it was made</a></nav>
+<section class="which" aria-labelledby="which-h"><h2 id="which-h">Which are you?</h2>
+<div class="doors">
+<a href="/fork/"><b>We are doing it ourselves</b>Keep a private copy for your own organisation.</a>
+<a href="/consultants/"><b>I help many organisations</b>For consultants and assessors, with each client's consent.</a>
+</div></section>
 
 <div class="bluf">
 <p><b>In short.</b> Cyber Essentials is a UK government-backed scheme with five technical controls. CE is a verified self-assessment; CE+ adds a hands-on audit. A certificate lasts 12 months.</p>
@@ -137,8 +144,8 @@ footer a{color:var(--muted)}
 
 <h2>2. The fractal model</h2>
 <p>An organisation is made of units: teams, sites, shared services, client environments, and for an MSP, its corporate IT and its service-delivery estate. Each unit holds its own scope and evidence. A parent takes the weakest status of what it holds. Two fictional examples, computed from their data:</p>
-<div style="overflow-x:auto"><table id="roll"><caption class="small" style="text-align:left;caption-side:bottom">"Ready" is a finding about the example's own data, not a pass. Certificate view counts only units inside a certificate; estate view counts every unit that can reach the data.</caption>
-<thead><tr><th scope="col">Organisation</th><th scope="col">Units</th><th scope="col">Certificate view</th><th scope="col">Estate view</th></tr></thead>
+<div style="overflow-x:auto"><table id="roll"><caption class="small" style="text-align:left;caption-side:bottom">"Ready" is a finding about the example's own data, not a pass. Certificate view counts only units inside a certificate; estate view counts every unit that can reach the data. Parts: the units under each organisation, not the organisation itself. Harbour Lane: 8 parts (7 in scope, 1 excluded); Keystone: 2 parts, plus 3 clients.</caption>
+<thead><tr><th scope="col">Organisation</th><th scope="col">Parts</th><th scope="col">Certificate view</th><th scope="col">Estate view</th></tr></thead>
 <tbody><tr><td colspan="4">Loading the examples...</td></tr></tbody></table></div>
 <p><a href="/fractal/">The fractal model, with both examples drawn as trees</a>.</p>
 
@@ -153,8 +160,8 @@ footer a{color:var(--muted)}
 <p><a href="/scope/">What the sources say, and the full list of questions</a>.</p>
 
 <h2>4. Where to go</h2>
-<p><b>Doing it for your own organisation?</b> Fork the repository privately, draw your units, answer per unit, roll up and fix the weakest first: <a href="/fork/">start your own</a>.</p>
-<p><b>Helping many organisations?</b> Each client keeps its own fork; with consent you see their roll-ups side by side: <a href="/consultants/">for consultants</a>.</p>
+<p><b>Doing it for your own organisation?</b> Keep your own private copy, draw your units, answer per unit, roll up and fix the weakest first: <a href="/fork/">we are doing it ourselves</a>.</p>
+<p><b>Helping many organisations?</b> Each client keeps its own private copy; with consent you see their roll-ups side by side: <a href="/consultants/">I help many organisations</a>.</p>
 <ul>
 <li><a href="/standard/">The standard, as data</a>: every requirement, scope rule and term, with its source.</li>
 <li><a href="/tools/">Tools</a>: readiness check, evidence tracker, renewal reminders.</li>
@@ -173,8 +180,9 @@ footer a{color:var(--muted)}
     function cell(n){var gaps=CE.CONTROLS.filter(function(c){return n.controls[c]!=="met";}).map(function(c){return CE.LABELS[c].toLowerCase()+" "+String(n.controls[c]).replace("-"," ");});
       return n.ready?'<span class="ok">Ready</span>':'<span class="no">Not ready</span><br><span class="small">'+esc(gaps.join("; "))+'</span>';}
     document.querySelector("#roll tbody").innerHTML=ROOTS.map(function(p){var u=sets[p[1]], c=CE.rollup(u,p[0],false), e=CE.rollup(u,p[0],true);
-      var cnt=Object.keys(u).filter(function(k){return k.indexOf(p[0]+"/")===0;}).length;
-      return "<tr><td>"+esc(c.name.replace(" (fictional client)","").replace(" (fictional)",""))+"</td><td class=\"n\">"+cnt+"</td><td>"+cell(c)+"</td><td>"+cell(e)+"</td></tr>";}).join("");
+      var ks=Object.keys(u).filter(function(k){return k.indexOf(p[0]+"/")===0;}), ex=ks.filter(function(k){return u[k].kind==="excluded";}).length;
+      var cnt=ks.length+(ex?" ("+(ks.length-ex)+" in scope, "+ex+" excluded)":"");
+      return "<tr><td>"+esc(c.name.replace(" (fictional client)","").replace(" (fictional)",""))+"</td><td>"+cnt+"</td><td>"+cell(c)+"</td><td>"+cell(e)+"</td></tr>";}).join("");
   });
 })();
 </script>

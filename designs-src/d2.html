@@ -31,6 +31,12 @@ header.tb{border-bottom:2px solid var(--ink);padding-bottom:6px;position:relativ
 header.tb nav{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:0 16px;font:14px var(--mono);white-space:nowrap;scrollbar-width:none}
 header.tb nav a{text-decoration:none;color:var(--muted);padding:8px 0;display:inline-block} header.tb nav a:hover{color:var(--ink);text-decoration:underline}
 .dwg{font:14px var(--mono);color:var(--muted);margin:14px 0 0}
+.which{margin:4px 0 0}
+.which h2{font-size:17px;margin:0 0 6px}
+.which .doors{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px;margin-top:0}
+.which .door{padding:10px 12px}
+.which .door b{font-size:18px;margin:0}
+.key{font:14px/1.5 var(--mono);color:var(--muted);margin:6px 0 0}
 .ways{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
 .ways a{font:600 14px var(--mono);text-transform:uppercase;letter-spacing:.06em;border:1.5px solid var(--ink);padding:12px 12px;text-decoration:none;color:var(--ink);background:var(--paper);min-height:44px}
 .ways a:hover{background:var(--ink);color:var(--paper)}
@@ -95,29 +101,35 @@ section{margin-top:34px}
 <div class="sheet"><div class="inner">
 <header class="tb">
 <div class="tbrow"><a class="brand" href="/">CE / as data</a>{{CHOOSER}}</div>
-<nav aria-label="Main"><a href="/standard/">Standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">Consultants</a></nav>
+<nav aria-label="Main"><a href="/standard/">Standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Keep a private copy</a><a href="/consultants/">Consultants</a></nav>
 </header>
 <main id="main">
-<p class="dwg">DWG CE-000 · REV 3.3 · QUESTION SET DANZELL · SHEET 1 OF 1</p>
+<p class="dwg">Drawn by this independent tool, not an official document. Standard v3.3, question set Danzell.</p>
 <h1>The estate,<br>drawn to scope.</h1>
-<p class="lede">Cyber Essentials sets five controls. This tool draws your organisation as units, dashes in each certificate's boundary, and carries every status up the lines.</p>
+<section class="which" aria-labelledby="which-h" style="margin-top:0"><h2 id="which-h">Which are you?</h2>
+<div class="doors">
+<a class="door" href="/fork/"><small>Own organisation</small><b>We are doing it ourselves</b></a>
+<a class="door" href="/consultants/"><small>Consultant or assessor</small><b>I help many organisations</b></a>
+</div></section>
+<p class="lede" style="margin-top:14px">Cyber Essentials sets five controls. This tool draws your organisation as units, dashes in each certificate's boundary, and carries every status up the lines.</p>
 
 <section style="margin-top:10px">
-<h2><span class="no">A</span>An MSP and three clients</h2>
-<p class="note">Keystone Managed IT Ltd (fictional): certified corporate IT, uncertified delivery estate, three clients.</p>
+<h2><span class="no">A</span>An MSP: 2 parts, plus 3 clients</h2>
+<p class="note">Keystone Managed IT Ltd (fictional): 2 parts, certified corporate IT and an uncertified service-delivery estate (its remote admin tools, called RMM: remote monitoring and management, and backup), plus 3 clients with 1 environment each.</p>
 <div class="view" role="group" aria-label="Boundary"><button type="button" id="b-cert" aria-pressed="true">Certificate boundary</button><button type="button" id="b-estate" aria-pressed="false">Estate boundary</button></div>
 <div class="view motion"><button type="button" id="b-motion" aria-pressed="false">Pause the moving lines</button></div>
 <figure class="drawing" id="fig-a"><div id="svg-a" aria-live="polite"><p class="note" style="padding:12px">Drawing from /data/examples/keystone-msp/units.json...</p></div>
-<figcaption><span><b>KEYSTONE</b><i id="a-state">certificate view</i></span><span><b>SCALE</b>1 box : 1 unit</span><span><b>SOURCE</b>keystone-msp/units.json</span><span><b>DRAWN</b>as code, not AI-made</span></figcaption></figure>
+<figcaption><span><b>KEYSTONE</b><i id="a-state">certificate view</i></span><span><b>SCALE</b>1 box : 1 part</span><span><b>SOURCE</b>keystone-msp/units.json</span><span><b>DRAWN</b>as code, not AI-made</span></figcaption></figure>
+<p class="key">Each box: five squares for firewalls, secure configuration, security updates, user access control and malware protection. <span class="sym f"></span>met <span class="sym h"></span>partial <span class="sym x"></span>not met <span class="sym q"></span>unknown. Red dotted ring: a finding to fix.</p>
 </section>
 
 <nav class="ways" aria-label="About this site"><a href="/start/">Start here</a><a href="/agents/">Use with your AI</a><a href="/admin/">How it was made</a></nav>
 <section>
-<h2><span class="no">B</span>A firm of nine units</h2>
-<p class="note">Harbour Lane Studio Ltd (fictional), about forty people. A shared IT platform hands controls to six units; line weight is the number of controls it provides. Guest Wi-Fi sits behind its own separation line.</p>
+<h2><span class="no">B</span>A firm of 8 parts (7 in scope, 1 excluded)</h2>
+<p class="note">Harbour Lane Studio Ltd (fictional), about forty people. A shared IT platform hands controls to the six other parts in scope; line weight is the number of controls it provides. Guest Wi-Fi sits behind its own separation line.</p>
 <figure class="drawing"><div id="svg-b"></div>
 <figcaption><span><b>HARBOUR LANE</b>whole organisation, less guest Wi-Fi</span><span><b>CERTIFICATE</b>CE, to 10 Feb 2027</span><span><b>SOURCE</b>harbour-lane/units.json</span><span><b>DRAWN</b>as code, not AI-made</span></figcaption></figure>
-<p class="note"><span class="sym f"></span>met <span class="sym h"></span>partial <span class="sym x"></span>not met <span class="sym q"></span>unknown · order in each box: firewalls, secure configuration, updates, access, malware · red dotted ring: a finding to fix</p>
+<p class="key">Same key as drawing A. What is counted: a part is a unit under an organisation, not the organisation itself. Line weight: how many of the five controls the platform provides.</p>
 </section>
 
 <div class="two">
@@ -134,14 +146,14 @@ section{margin-top:34px}
 </section>
 <section style="margin-top:0">
 <h2><span class="no">2</span>Schedule of controls</h2>
-<table class="tbl"><thead><tr><th>Ref</th><th>Control</th><th>Reqs</th><th>Units short*</th></tr></thead><tbody id="sched">
+<table class="tbl"><thead><tr><th>Ref</th><th>Control</th><th>Reqs</th><th>Parts short*</th></tr></thead><tbody id="sched">
 <tr><td>C1</td><td><a href="/standard/firewalls.html">Firewalls</a></td><td class="n">10</td><td class="n">-</td></tr>
 <tr><td>C2</td><td><a href="/standard/secure-configuration.html">Secure configuration</a></td><td class="n">13</td><td class="n">-</td></tr>
 <tr><td>C3</td><td><a href="/standard/security-update-management.html">Security update management</a></td><td class="n">9</td><td class="n">-</td></tr>
 <tr><td>C4</td><td><a href="/standard/user-access-control.html">User access control</a></td><td class="n">24</td><td class="n">-</td></tr>
 <tr><td>C5</td><td><a href="/standard/malware-protection.html">Malware protection</a></td><td class="n">9</td><td class="n">-</td></tr>
 </tbody></table>
-<p class="note">Reqs: requirements in v3.3. *Units in both examples not yet at "met" for that control, in the estate view, counted from the data.</p>
+<p class="note">Reqs: requirements in v3.3. *Parts in both examples not yet at "met" for that control, in the estate view, out of all parts that count (the excluded guest Wi-Fi does not), counted from the data.</p>
 <h2 style="margin-top:20px"><span class="no">3</span>The MSP question</h2>
 <p>Does an MSP's CE+ certificate cover the estate it uses to serve you, or only its staff laptops? Drawing A shows the answer can be "only corporate IT". The sources do not settle it for MSPs; ask for the scope text. <a href="/scope/">What the sources say and what to ask</a>.</p>
 </section>
@@ -150,8 +162,8 @@ section{margin-top:34px}
 <section>
 <h2><span class="no">4</span>Two ways in</h2>
 <div class="doors">
-<a class="door" href="/fork/"><small>Entry 1 · organisation</small><b>Draw your own estate</b>Fork privately, draw your units, set scope, answer per unit, roll up. Your data stays with you.</a>
-<a class="door" href="/consultants/"><small>Entry 2 · consultant or assessor</small><b>Read many drawings at once</b>With each client's consent, their roll-ups side by side: who is ready, who is stuck, who is due.</a>
+<a class="door" href="/fork/"><small>Entry 1 · own organisation</small><b>We are doing it ourselves</b>Keep a private copy, draw your units, set scope, answer per unit, roll up. Your data stays with you.</a>
+<a class="door" href="/consultants/"><small>Entry 2 · consultant or assessor</small><b>I help many organisations</b>With each client's consent, their roll-ups side by side: who is ready, who is stuck, who is due.</a>
 </div>
 </section>
 
@@ -162,14 +174,15 @@ section{margin-top:34px}
 <a href="/scope/"><code>S-02</code><span>Scope and MSPs<small>where the boundary runs</small></span></a>
 <a href="/fractal/"><code>S-03</code><span>Fractal model<small>units, inheritance, roll-up</small></span></a>
 <a href="/tools/"><code>S-04</code><span>Tools<small>readiness, evidence, renewals</small></span></a>
-<a href="/fork/"><code>S-05</code><span>Start your own<small>fork, keep it private</small></span></a>
-<a href="/consultants/"><code>S-06</code><span>For consultants<small>a portfolio of roots</small></span></a>
+<a href="/fork/"><code>S-05</code><span>Keep a private copy<small>your own, kept private</small></span></a>
+<a href="/consultants/"><code>S-06</code><span>For consultants<small>many organisations, one view</small></span></a>
 <a href="/studio/"><code>S-07</code><span>Film<small>the explainer</small></span></a>
 <a href="/admin/"><code>S-08</code><span>How it was made<small>sources, decisions, spend</small></span></a>
 </div>
 </section>
 
 <div class="titleblock">
+<div><b>DRAWN BY</b>This independent tool. Not an official document.</div>
 <div><b>PROJECT</b>Cyber Essentials as data</div>
 <div><b>STANDARD</b>NCSC v3.3 · Danzell · CE+ spec v3.2</div>
 <div><b>STATUS</b>Independent tool. Not certification.</div>
@@ -215,7 +228,7 @@ section{margin-top:34px}
     s+='<rect x="'+(cx-4)+'" y="46" width="'+(bw+8)+'" height="140" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="10 5"/>';
     s+='<text x="'+cx+'" y="68" font-size="14">CE+ BOUNDARY</text>';
     s+=box(corp,cx,90,bw,"Corporate IT","staff, tenant",{heavy:1});
-    s+=box(del,dx,90,bw,"Delivery estate","RMM, backup",{dash:1});
+    s+=box(del,dx,90,bw,"Delivery estate","remote admin",{dash:1});
     s+='<text x="'+dx+'" y="206" font-size="14" style="fill:var(--red)">NO CERTIFICATE</text>';
     s+='<g class="estate-ring" style="opacity:'+(estate?1:0)+'"><path d="M'+(dx-6)+' 40 H'+(W-P/2)+' V'+(H-4)+' H'+(P/2)+' V246 H'+(dx-6)+' Z" fill="none" stroke="var(--red)" stroke-width="2.5" stroke-dasharray="3 5"/><text x="'+(W-P-4)+'" y="'+(H-14)+'" font-size="14" text-anchor="end" style="fill:var(--red)">CAN REACH CLIENT DATA</text></g>';
     var cw=(W-2*P-16)/3, y=392, fx=dx+bw/2, L="", B="";
@@ -258,7 +271,7 @@ section{margin-top:34px}
     var hl=CE.index(r[0]), ks=CE.index(r[1]), estate=false, ea=document.getElementById("svg-a"), eb=document.getElementById("svg-b");
     function a(){ea.innerHTML=drawA(ks,estate,width(ea));
       document.getElementById("b-cert").setAttribute("aria-pressed",String(!estate));document.getElementById("b-estate").setAttribute("aria-pressed",String(estate));
-      var k=CE.rollup(ks,"keystone",estate);document.getElementById("a-state").textContent=(estate?"estate view: ":"certificate view: ")+(k.ready?"ready to apply":"not ready");}
+      var k=CE.rollup(ks,"keystone",estate);document.getElementById("a-state").textContent=(estate?"estate view: ":"certificate view: ")+(k.ready?"ready to apply (a finding, not a pass)":"not ready");}
     function b(){eb.innerHTML=drawB(hl,width(eb));}
     document.getElementById("b-cert").onclick=function(){estate=false;a();};document.getElementById("b-estate").onclick=function(){estate=true;a();};
     a(); b();

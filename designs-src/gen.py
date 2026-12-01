@@ -17,9 +17,9 @@ DESIGNS = [
     (2, "Blueprint", "A technical drawing: the estate drawn from data, the certificate boundary dashed in.",
      "Blueprint: the Cyber Essentials estate, drawn",
      "Cyber Essentials as a technical drawing: units, shared services and an MSP's delivery estate drawn from data, with the certificate boundary dashed in."),
-    (3, "Ledger", "The spreadsheet the exercise really is: units by five controls, sortable, formulas showing.",
+    (3, "Ledger", "Most of the work as a spreadsheet: units by five controls, sortable, formulas showing.",
      "Ledger: Cyber Essentials as a spreadsheet",
-     "The Cyber Essentials exercise as the spreadsheet it really is: every unit against five controls, rolled up by weakest link, with each formula shown."),
+     "Most of the Cyber Essentials work, as a spreadsheet: every unit against five controls, rolled up by weakest link, with each formula shown."),
     (4, "Field guide", "Friendly and illustrated, for a small business owner: five controls as five plain steps.",
      "Field guide: Cyber Essentials in five plain steps",
      "A friendly guide to UK Cyber Essentials for small businesses: five controls as five steps, what the certificate means, and what to ask your IT provider."),
@@ -54,6 +54,11 @@ CHOOSER_CSS = """
 """
 
 
+# Esc closes the open "Choose a design" panel and puts focus back on its summary.
+ESC_JS = ('<script>document.addEventListener("keydown",function(e){if(e.key!=="Escape")return;'
+          'document.querySelectorAll("details.pk[open]").forEach(function(d){d.open=false;var s=d.querySelector("summary");if(s)s.focus();});});</script>')
+
+
 def chooser(current):
     cards = []
     for n, name, idea, *_ in DESIGNS:
@@ -62,7 +67,7 @@ def chooser(current):
         cards.append('<li><a class="pc" href="/designs/%d/"%s><img src="/assets/designs/d%d.webp" width="390" height="844" alt="Design %d, %s: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">%d. %s%s</span><span class="pi">%s</span></a></li>'
                      % (n, cur, n, n, name, n, name, live, html.escape(idea)))
     return ('<details class="pk"><summary>Choose a design</summary><div class="pk-panel"><ul>%s</ul>'
-            '<a class="pall" href="/designs/">All five, side by side</a></div></details>') % "".join(cards)
+            '<a class="pall" href="/designs/">All five, side by side</a></div></details>' + ESC_JS) % "".join(cards)
 
 
 def head(title, desc, path):
@@ -78,6 +83,8 @@ def head(title, desc, path):
 <link rel="canonical" href="{url}">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Cyber Essentials, as data">
+<meta property="og:locale" content="en_GB">
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{d}">
 <meta property="og:url" content="{url}">
@@ -143,7 +150,7 @@ footer a{color:var(--muted)}
 <p class="ways"><a href="/start/">Start here</a><a href="/agents/">Use with your AI</a><a href="/admin/">How it was made</a></p>
 <ul class="dz">""" + cards + """</ul>
 </main>
-<footer><div class="w"><p><strong>""" + NOTICE + """</strong></p><p><a href="/start/">Start here</a> · <a href="/agents/">Use with your AI</a> · <a href="/admin/">How it was made</a> · <a href="/standard/">The standard</a> · <a href="/scope/">Scope and MSPs</a> · <a href="/fractal/">Fractal model</a> · <a href="/tools/">Tools</a> · <a href="/fork/">Start your own</a> · <a href="/consultants/">For consultants</a> · <a href="/studio/">Film</a>. No cookies, no tracking, no requests to other hosts.</p></div></footer>
+<footer><div class="w"><p><strong>""" + NOTICE + """</strong></p><p><a href="/start/">Start here</a> · <a href="/agents/">Use with your AI</a> · <a href="/admin/">How it was made</a> · <a href="/standard/">The standard</a> · <a href="/scope/">Scope and MSPs</a> · <a href="/fractal/">Fractal model</a> · <a href="/tools/">Tools</a> · <a href="/fork/">We are doing it ourselves</a> · <a href="/consultants/">I help many organisations</a> · <a href="/studio/">Film</a>. No cookies, no tracking, no requests to other hosts.</p></div></footer>
 </body>
 </html>
 """
