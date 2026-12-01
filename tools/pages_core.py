@@ -81,12 +81,12 @@ document.addEventListener("DOMContentLoaded", function () {
 """, M)
 
 write("tools/index.html", "Tools",
-      "Readiness check, evidence tracker, renewal reminders and the agent-with-consent protocol. All run on your own device or in your own fork.",
+      "Readiness check, evidence tracker, renewal reminders and the agent-with-consent protocol. All run on your own device or in your own private copy.",
       """
 <h1>Tools for getting there, and staying there</h1>
-<p class="lede">Cyber Essentials is a year-round habit with a yearly certificate. These tools run in your browser or in your own fork. Nothing you enter is sent to us or anyone else.</p>
+<p class="lede">Cyber Essentials is a year-round habit with a yearly certificate. These tools run in your browser or in your own private copy. Nothing you enter is sent to us or anyone else.</p>
 <div class="grid">
-<a class="card" href="/tools/readiness.html"><h2 class="ch">Readiness check</h2><p>Every official question, linked to the requirement it comes from. Answer for one unit; download your answers as a file for your fork.</p></a>
+<a class="card" href="/tools/readiness.html"><h2 class="ch">Readiness check</h2><p>Every official question, linked to the requirement it comes from. Answer for one unit; download your answers as a file for your private copy.</p></a>
 <a class="card" href="/tools/evidence.html"><h2 class="ch">Evidence tracker</h2><p>Open a units file (yours, or an example). See every evidence item, what it proves, who verified it, and when it needs review.</p></a>
 <a class="card" href="/tools/renewals.html"><h2 class="ch">Renewal reminders</h2><p>Certificate expiry and evidence review dates, as a list and as a calendar file with 30-day alarms.</p></a>
 <a class="card" href="/tools/agent.html"><h2 class="ch">Agent with consent</h2><p>How an AI agent may verify and fill your data: only under a consent record you wrote, read-only on live systems, never a pass.</p></a>
@@ -192,7 +192,7 @@ write("tools/agent.html", "Agent with consent",
       "How an AI agent may verify and fill your Cyber Essentials data: only under a consent record you wrote, read-only on live systems, never a pass.",
       """
 <h1>An agent may help, on your terms</h1>
-<p class="lede">Most of Cyber Essentials is keeping a spreadsheet true: which devices, which accounts, which updates, which evidence. An agent is good at that. It works only inside your own fork or vault, and only under a consent record you wrote.</p>
+<p class="lede">Most of Cyber Essentials is keeping a spreadsheet true: which devices, which accounts, which updates, which evidence. An agent is good at that. It works only inside your own private copy or vault, and only under a consent record you wrote.</p>
 <figure class="card">
 <svg viewBox="0 0 720 170" role="img" aria-labelledby="ag-t" style="width:100%"><title id="ag-t">Flow: the owner writes a consent record; the agent reads exports, writes evidence and proposes a change; the owner reviews and merges</title>
 <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
@@ -210,10 +210,10 @@ write("tools/agent.html", "Agent with consent",
 <li>No consent record, no access. The record names the unit, what may be read, what may be written, and an end date.</li>
 <li>Read-only on live systems. The agent reads exports you give it, or read-only scopes you set up.</li>
 <li>Every evidence entry it writes says <code>verified_by: agent-with-consent</code> and names the consent record. The validator fails any that do not.</li>
-<li>It proposes status changes as a commit or pull request in your fork. You merge them.</li>
+<li>It proposes status changes as a commit or pull request in your private copy. You merge them.</li>
 <li>It never reports a pass. It reports which requirement a piece of evidence points at, and what is still unanswered.</li>
 <li>Its commits carry <code>Agent:</code> and <code>Claude-Session:</code> trailers.</li>
-<li>Nothing from your fork comes back to us.</li>
+<li>Nothing from your private copy comes back to us.</li>
 </ol>
 <h2>A consent record</h2>
 <pre class="card mono" style="overflow-x:auto">{
@@ -222,12 +222,12 @@ write("tools/agent.html", "Agent with consent",
   "unit": "harbour-lane/it-platform",
   "may_read": ["device management update report (export only)"],
   "may_write": ["controls.security-update-management.evidence"],
-  "may_not": ["change any setting in a live system", "send data outside the fork",
+  "may_not": ["change any setting in a live system", "send data outside the private copy",
               "mark a control met without the owner's review"],
   "valid_from": "2026-11-01", "valid_until": "2027-02-01", "revoked": false
 }</pre>
 <h2>A prompt you can give your own agent</h2>
-<pre class="card mono" style="white-space:pre-wrap">Work only in this repository (my fork). Read data/consent/consent-hl-001.json first and do nothing it does not allow.
+<pre class="card mono" style="white-space:pre-wrap">Work only in this repository (my private copy). Read data/consent/consent-hl-001.json first and do nothing it does not allow.
 Read the update report I have put in evidence-inbox/. For unit harbour-lane/it-platform, add one evidence entry under
 security-update-management with verified_by "agent-with-consent" and consent_ref "consent-hl-001". List any device that
 has a high or critical update older than 14 days as a finding. Do not change the status. Run tools/ce.py validate and
@@ -235,12 +235,12 @@ open a pull request for me to review.</pre>
 """)
 
 write("fork/index.html", "Start your own",
-      "Fork the repository and start your own path to Cyber Essentials. Your data stays in your fork or your vault, never in ours.",
+      "Keep a private copy of the tool and start your own path to Cyber Essentials. Your data stays in your copy or your vault, never in ours.",
       """
 <h1>Start your own path to Cyber Essentials</h1>
-<p class="lede">This repository holds the standard as data, the tools and two fictional examples. Your data goes in <b>your</b> fork, or in your own vault. It never comes back here.</p>
+<p class="lede">This repository holds the standard as data, the tools and two fictional examples. Your data goes in <b>your</b> private copy, or in your own vault. It never comes back here.</p>
 <ol class="card" style="padding-left:34px">
-<li><b>Fork</b> the repository on GitHub into your own account, and make the fork <b>private</b>.</li>
+<li><b>Keep a private copy.</b> On GitHub, copy the repository into your own account (GitHub calls this a fork) and make your copy <b>private</b>.</li>
 <li><b>Draw your units.</b> Copy <code>data/examples/harbour-lane/units/</code> to <code>data/units/</code>. Rename and reshape: one file per team, site, shared service or client environment. Give each an owner <b>role</b>, not a person's name.</li>
 <li><b>Set the scope.</b> For each unit: in scope, a separated sub-set, or out of scope with its separation stated. Every cloud service that holds your data is in scope.</li>
 <li><b>Answer the questions</b> per unit with the <a href="/tools/readiness.html">readiness check</a>, and save the answers into the unit.</li>
@@ -251,19 +251,19 @@ write("fork/index.html", "Start your own",
 </ol>
 <h2>What lives where</h2>
 <div class="tablewrap"><table>
-<tr><th>Here (public, shared)</th><th>Your fork or vault (private, yours)</th></tr>
+<tr><th>Here (public, shared)</th><th>Your private copy or vault (yours)</th></tr>
 <tr><td>The standard as data (requirements, questions, CE+ tests, scoping rules)</td><td>Your units, scope, answers and statuses</td></tr>
 <tr><td>Tools, schema, validator</td><td>Your evidence (or pointers to it) and consent records</td></tr>
 <tr><td>Fictional worked examples</td><td>Your certificates and dates</td></tr>
 </table></div>
-<p>When the standard changes (a new question set, usually each April), pull the update from this repository into your fork. The question ids stay stable, so your answers show which questions are new or changed.</p>
+<p>When the standard changes (a new question set, usually each April), pull the update from this repository into your private copy. The question ids stay stable, so your answers show which questions are new or changed.</p>
 """)
 
 write("consultants/index.html", "For consultants and assessors",
-      "One view across many organisations: each client is its own fork or vault, and you see their roll-ups side by side, with their consent.",
+      "One view across many organisations: each client keeps its own private copy or vault, and you see their roll-ups side by side, with their consent.",
       """
 <h1>For consultants and assessors helping many organisations</h1>
-<p class="lede">Each client keeps their own fork or vault. With their consent you see their roll-ups side by side: who is ready, who is stuck on which control, and whose certificate is due. The fractal model is the same at every size, so a portfolio is just more roots.</p>
+<p class="lede">Each client keeps their own private copy or vault. With their consent you see their roll-ups side by side: who is ready, who is stuck on which control, and whose certificate is due. The fractal model is the same at every size, so a portfolio is just more roots.</p>
 <div class="warn">An assessor working for a certification body follows that body's own process. This page is for preparation and follow-up, not for the assessment itself.</div>
 <h2>A portfolio, from the fictional examples</h2>
 <div id="pf" class="tablewrap"></div>
@@ -271,8 +271,8 @@ write("consultants/index.html", "For consultants and assessors",
 <div id="pt"></div>
 <h2>How to run it</h2>
 <ol>
-<li>Each client forks this repository privately, and adds you as a reader (or shares a read key to a vault).</li>
-<li>You keep a list of the forks in your own repository: <code>portfolio.json</code>.</li>
+<li>Each client keeps a private copy of this repository, and adds you as a reader (or shares a read key to a vault).</li>
+<li>You keep a list of the copies in your own repository: <code>portfolio.json</code>.</li>
 <li>A script (or an agent under each client's consent record) pulls each <code>data/units/</code> and runs the roll-up.</li>
 <li>You see readiness, gaps and renewals across every client. You never hold their evidence, only the pointers.</li>
 </ol>
@@ -294,10 +294,10 @@ document.addEventListener("DOMContentLoaded", function () {
 print("core pages written")
 
 write("tools/readiness.html", "Readiness check",
-      "Every Cyber Essentials question by number, linked to the NCSC requirement it evidences. Answer for one unit and keep the answers in your own fork.",
+      "Every Cyber Essentials question by number, linked to the NCSC requirement it evidences. Answer for one unit and keep the answers in your own private copy.",
       """
 <h1>Readiness check</h1>
-<p class="lede">All 106 questions of the current set (Danzell, for Requirements v3.3), one unit at a time. Each one shows our own one-line topic and the NCSC requirement text it evidences. IASME's own wording is not reproduced here: <a href="https://iasme.co.uk/cyber-essentials/free-download-of-self-assessment-questions/">download the booklet from IASME</a>, then import it into your fork with <code>tools/import_questions.py</code>.</p>
+<p class="lede">All 106 questions of the current set (Danzell, for Requirements v3.3), one unit at a time. Each one shows our own one-line topic and the NCSC requirement text it evidences. IASME's own wording is not reproduced here: <a href="https://iasme.co.uk/cyber-essentials/free-download-of-self-assessment-questions/">download the booklet from IASME</a>, then import it into your private copy with <code>tools/import_questions.py</code>.</p>
 <div class="card" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
 <label>Unit id <input id="unit" value="my-org/my-team" style="font:inherit;padding:4px 6px"></label>
 <button type="button" id="save">Download answers (.json)</button>
@@ -392,8 +392,8 @@ write("start/index.html", "Start here",
       f"""
 <h1>Start here</h1>
 <div class="grid">
-<a class="card" href="/fork/"><h2 class="ch">I want my organisation to get Cyber Essentials</h2><p>Fork the tool, draw your units, answer the questions, keep your data in your own fork.</p></a>
-<a class="card" href="/consultants/"><h2 class="ch">I help many organisations</h2><p>One portfolio view across every client's fork, with their consent.</p></a>
+<a class="card" href="/fork/"><h2 class="ch">I want my organisation to get Cyber Essentials</h2><p>Keep a private copy, draw your units, answer the questions. Your data stays in your copy.</p></a>
+<a class="card" href="/consultants/"><h2 class="ch">I help many organisations</h2><p>One portfolio view across every client's private copy, with their consent.</p></a>
 <a class="card" href="/scope/"><h2 class="ch">I buy from an MSP</h2><p>What its certificate covers, and the nine questions to ask.</p></a>
 <a class="card" href="/studio/"><h2 class="ch">I have two minutes</h2><p>The explainer film.</p></a>
 </div>
@@ -427,7 +427,7 @@ write("agents/index.html", "Agents",
 <li><a href="/data/standard/ceplus.json">/data/standard/ceplus.json</a>, <a href="/data/research/scoping.json">scoping.json</a>, <a href="/data/research/sources.json">sources.json</a>.</li>
 <li><a href="/data/model/unit.schema.json">/data/model/unit.schema.json</a> and the examples in /data/examples/.</li>
 </ul>
-<p><b>The rule for agents:</b> an agent may report which requirement a claim or a piece of evidence points at, and what is still unanswered. It may not report that an organisation passes. It works on an organisation's data only in that organisation's own fork, under a consent record: see <a href="/tools/agent.html">Agent with consent</a>.</p>
+<p><b>The rule for agents:</b> an agent may report which requirement a claim or a piece of evidence points at, and what is still unanswered. It may not report that an organisation passes. It works on an organisation's data only in that organisation's own private copy, under a consent record: see <a href="/tools/agent.html">Agent with consent</a>.</p>
 """)
 (SITE_ROOT := __import__("page").SITE)
 (SITE_ROOT / "llms.txt").write_text("""# Cyber Essentials, unit by unit
@@ -453,5 +453,5 @@ The standard as linked data, a fractal model of organisations as units that roll
 - [Agent with consent](https://cyber-essentials.standards.sovereignweb.site/tools/agent.html)
 
 ## Rule for agents
-Report which requirement a claim points at and what is unanswered. Never report a pass. Work on an organisation's data only in its own fork, under its consent record.
+Report which requirement a claim points at and what is unanswered. Never report a pass. Work on an organisation's data only in its own private copy, under its consent record.
 """)

@@ -30,15 +30,15 @@ write("admin/index.html", "How it was made",
       "The agents, the sources, the decisions and the costs behind this independent Cyber Essentials tool.",
 f"""<h1>How it was made</h1>
 <p class="lede">An Agile Cell of AI agents built this on {E(agents['started'])}, at Dinis Cruz's word. One lead session ran the work and its sub-agents inside the same session. Everything below is generated from the repository's <code>docs/</code> folder.</p>
-<figure class="card"><svg viewBox="0 0 720 190" role="img" aria-labelledby="hw-t" style="width:100%"><title id="hw-t">Pipeline: public sources become data, data becomes pages and tools, owners fork it</title>
+<figure class="card"><svg viewBox="0 0 720 190" role="img" aria-labelledby="hw-t" style="width:100%"><title id="hw-t">Pipeline: public sources become data, data becomes pages and tools, owners keep a private copy</title>
 <defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
 <g font-size="13" text-anchor="middle" fill="var(--fg)">
 <rect x="10" y="50" width="150" height="80" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="2"/><text x="85" y="84">NCSC, IASME,</text><text x="85" y="102">GOV.UK (public)</text>
 <rect x="195" y="50" width="150" height="80" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="2"/><text x="270" y="84">data/standard</text><text x="270" y="102">data/research</text>
 <rect x="380" y="50" width="150" height="80" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="2"/><text x="455" y="84">pages, tools,</text><text x="455" y="102">film (generated)</text>
-<rect x="565" y="50" width="150" height="80" rx="10" fill="var(--card)" stroke="var(--fg)" stroke-width="2"/><text x="640" y="84">your fork:</text><text x="640" y="102">units + evidence</text></g>
+<rect x="565" y="50" width="150" height="80" rx="10" fill="var(--card)" stroke="var(--fg)" stroke-width="2"/><text x="640" y="84">your copy:</text><text x="640" y="102">units + evidence</text></g>
 <g stroke="var(--muted)" stroke-width="2"><path d="M160 90H193" marker-end="url(#a3)"/><path d="M345 90H378" marker-end="url(#a3)"/><path d="M530 90H563" marker-end="url(#a3)"/></g>
-<text x="360" y="170" text-anchor="middle" font-size="12" fill="var(--muted)">sub-agents read and converted · the lead built the model and tools · nothing flows back from a fork</text></svg></figure>
+<text x="360" y="170" text-anchor="middle" font-size="12" fill="var(--muted)">sub-agents read and converted · the lead built the model and tools · nothing flows back from a private copy</text></svg></figure>
 <h2>The agents</h2><div class="tablewrap"><table><thead><tr><th>Agent</th><th>Kind</th><th>What it did</th></tr></thead><tbody>{rows}</tbody></table></div>
 <h3>Asked of other agents</h3><ul>{asked}</ul>
 <h2>Sources</h2><p>Every public item read, with its URL and the date: <a href="/admin/sources.html">Sources</a>. The standard's own documents carry SHA-256 hashes in <a href="/data/standard/requirements.json">requirements.json</a> and <a href="/data/standard/ceplus.json">ceplus.json</a>.</p>

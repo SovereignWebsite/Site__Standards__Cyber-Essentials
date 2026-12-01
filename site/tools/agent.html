@@ -34,7 +34,7 @@
 <main><div class="wrap">
 
 <h1>An agent may help, on your terms</h1>
-<p class="lede">Most of Cyber Essentials is keeping a spreadsheet true: which devices, which accounts, which updates, which evidence. An agent is good at that. It works only inside your own fork or vault, and only under a consent record you wrote.</p>
+<p class="lede">Most of Cyber Essentials is keeping a spreadsheet true: which devices, which accounts, which updates, which evidence. An agent is good at that. It works only inside your own private copy or vault, and only under a consent record you wrote.</p>
 <figure class="card">
 <svg viewBox="0 0 720 170" role="img" aria-labelledby="ag-t" style="width:100%"><title id="ag-t">Flow: the owner writes a consent record; the agent reads exports, writes evidence and proposes a change; the owner reviews and merges</title>
 <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
@@ -52,10 +52,10 @@
 <li>No consent record, no access. The record names the unit, what may be read, what may be written, and an end date.</li>
 <li>Read-only on live systems. The agent reads exports you give it, or read-only scopes you set up.</li>
 <li>Every evidence entry it writes says <code>verified_by: agent-with-consent</code> and names the consent record. The validator fails any that do not.</li>
-<li>It proposes status changes as a commit or pull request in your fork. You merge them.</li>
+<li>It proposes status changes as a commit or pull request in your private copy. You merge them.</li>
 <li>It never reports a pass. It reports which requirement a piece of evidence points at, and what is still unanswered.</li>
 <li>Its commits carry <code>Agent:</code> and <code>Claude-Session:</code> trailers.</li>
-<li>Nothing from your fork comes back to us.</li>
+<li>Nothing from your private copy comes back to us.</li>
 </ol>
 <h2>A consent record</h2>
 <pre class="card mono" style="overflow-x:auto">{
@@ -64,12 +64,12 @@
   "unit": "harbour-lane/it-platform",
   "may_read": ["device management update report (export only)"],
   "may_write": ["controls.security-update-management.evidence"],
-  "may_not": ["change any setting in a live system", "send data outside the fork",
+  "may_not": ["change any setting in a live system", "send data outside the private copy",
               "mark a control met without the owner's review"],
   "valid_from": "2026-11-01", "valid_until": "2027-02-01", "revoked": false
 }</pre>
 <h2>A prompt you can give your own agent</h2>
-<pre class="card mono" style="white-space:pre-wrap">Work only in this repository (my fork). Read data/consent/consent-hl-001.json first and do nothing it does not allow.
+<pre class="card mono" style="white-space:pre-wrap">Work only in this repository (my private copy). Read data/consent/consent-hl-001.json first and do nothing it does not allow.
 Read the update report I have put in evidence-inbox/. For unit harbour-lane/it-platform, add one evidence entry under
 security-update-management with verified_by "agent-with-consent" and consent_ref "consent-hl-001". List any device that
 has a high or critical update older than 14 days as a finding. Do not change the status. Run tools/ce.py validate and

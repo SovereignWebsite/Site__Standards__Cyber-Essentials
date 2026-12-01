@@ -21,4 +21,4 @@ The standard as linked data, a fractal model of organisations as units that roll
 - [Agent with consent](https://cyber-essentials.standards.sovereignweb.site/tools/agent.html)
 
 ## Rule for agents
-Report which requirement a claim points at and what is unanswered. Never report a pass. Work on an organisation's data only in its own fork, under its consent record.
+Report which requirement a claim points at and what is unanswered. Never report a pass. Work on an organisation's data only in its own private copy, under its consent record.
