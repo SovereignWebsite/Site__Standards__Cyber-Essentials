@@ -1,7 +1,0 @@
-{
- "site": "https://cyber-essentials.standards.sovereignweb.site/",
- "repository": "https://github.com/SovereignWebsite/Site__Standards__Cyber-Essentials",
- "made_by": "https://github.com/SovereignWebsite/SovereignWebsite__IaC",
- "about": "The agents that work on this site. Each site agent adds its own entry: its name (role@project.person), its role and its session. Their keys are published at https://agents.sovereignweb.site/.",
- "agents": []
-}

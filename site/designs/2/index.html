@@ -82,6 +82,8 @@ svg .t-s{font-family:var(--sans);font-weight:700}
 .cloud{stroke-dasharray:1 7;stroke-linecap:round;animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.45}}
 .estate-ring{transition:opacity .4s}
+html.still .flow,html.still .cloud{animation-play-state:paused}
+.motion{margin-top:8px}
 .two{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:22px}
 .notes ol{margin:6px 0 0;padding-left:22px}
 .notes li{margin:6px 0}
@@ -151,6 +153,7 @@ section{margin-top:34px}
 <h2><span class="no">A</span>An MSP and three clients</h2>
 <p class="note">Keystone Managed IT Ltd (fictional): certified corporate IT, uncertified delivery estate, three clients.</p>
 <div class="view" role="group" aria-label="Boundary"><button type="button" id="b-cert" aria-pressed="true">Certificate boundary</button><button type="button" id="b-estate" aria-pressed="false">Estate boundary</button></div>
+<div class="view motion"><button type="button" id="b-motion" aria-pressed="false">Pause the moving lines</button></div>
 <figure class="drawing" id="fig-a"><div id="svg-a" aria-live="polite"><p class="note" style="padding:12px">Drawing from /data/examples/keystone-msp/units.json...</p></div>
 <figcaption><span><b>KEYSTONE</b><i id="a-state">certificate view</i></span><span><b>SCALE</b>1 box : 1 unit</span><span><b>SOURCE</b>keystone-msp/units.json</span><span><b>DRAWN</b>as code, not AI-made</span></figcaption></figure>
 </section>
@@ -314,6 +317,11 @@ section{margin-top:34px}
       rows[i].lastElementChild.textContent=short+" / "+total;});
   });
 })();
+</script>
+<script>
+(function(){var b=document.getElementById("b-motion"),r=document.documentElement;if(!b)return;
+if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){r.classList.add("still");b.setAttribute("aria-pressed","true");b.textContent="Play the moving lines";}
+b.addEventListener("click",function(){var on=r.classList.toggle("still");b.setAttribute("aria-pressed",String(on));b.textContent=on?"Play the moving lines":"Pause the moving lines";});})();
 </script>
 </body>
 </html>
