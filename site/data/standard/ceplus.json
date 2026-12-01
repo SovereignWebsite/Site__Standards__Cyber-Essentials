@@ -1,0 +1,343 @@
+{
+  "contract_version": "cyber-essentials.cell/ceplus/v1",
+  "document": {
+    "title": "Cyber Essentials Plus Test Specification v3.2",
+    "version": "3.2",
+    "published": "2025-04-28",
+    "url": "https://www.ncsc.gov.uk/sites/default/files/2026-05/cyber-essentials-plus-test-specification-v3-2%20english.pdf",
+    "read_on": "2026-12-01",
+    "sha256": "2adf2703dec3b581e13e39c6a1de230bb1bce6d85f1158bb1eb53108e28596e8",
+    "licence": "UK Crown Copyright. Text content licensed for re-use under the Open Government Licence v3.0; photographs and infographics may include third-party material and are not available for re-use.",
+    "notes": "Document renamed from 'Cyber Essentials Plus: Illustrative Test Specification' to 'Cyber Essentials Plus Test Specification' in v3.2. Cover says April 2025; NCSC resources page says 28 April 2025. PDF file re-uploaded May 2026 (ModDate 2026-05-29). It is still the current CE+ specification alongside Requirements for IT Infrastructure v3.3 (effective 27 April 2026); no v3.3 CE+ specification is published. Locators use the printed page numbers (PDF page = printed page + 1)."
+  },
+  "sources": [
+    {
+      "id": "ncsc-ceplus-test-spec-v3-2",
+      "title": "Cyber Essentials Plus Test Specification v3.2 (NCSC, 28 April 2025)",
+      "url": "https://www.ncsc.gov.uk/sites/default/files/2026-05/cyber-essentials-plus-test-specification-v3-2%20english.pdf",
+      "read_on": "2026-12-01"
+    },
+    {
+      "id": "ncsc-ceplus-test-spec-v3-2-cy",
+      "title": "Cyber Essentials Plus: Manyleb Prawf f3.2 (Welsh translation)",
+      "url": "https://www.ncsc.gov.uk/sites/default/files/2026-05/Plus%20test%20translation%20update.pdf",
+      "read_on": "2026-12-01",
+      "sha256": "b251ab7fe1011994b78656e7e7e38276fdd121fcd8561f264de8993b6974dbae"
+    },
+    {
+      "id": "ncsc-ce-resources",
+      "title": "Cyber Essentials: Help & resources (NCSC)",
+      "url": "https://www.ncsc.gov.uk/cyberessentials/resources",
+      "read_on": "2026-12-01"
+    },
+    {
+      "id": "ncsc-ce-overview",
+      "title": "Cyber Essentials overview (NCSC)",
+      "url": "https://www.ncsc.gov.uk/cyberessentials/overview",
+      "read_on": "2026-12-01"
+    },
+    {
+      "id": "iasme-ce",
+      "title": "IASME Cyber Essentials pages (not readable: HTTP 403 to automated clients on 2026-12-01)",
+      "url": "https://iasme.co.uk/cyber-essentials/",
+      "read_on": "2026-12-01",
+      "status": "not-read"
+    }
+  ],
+  "process": [
+    {
+      "id": "ceplus/process-audience",
+      "title": "Audience",
+      "text": "This document is mostly aimed at personnel who actually conduct Cyber Essentials Plus assessments on behalf of Certification Bodies (the 'Assessor', or 'you'). It may also be of interest to the organisation seeking Cyber Essentials Plus certification (the 'Applicant') \u2014 staff involved in the process may wish to understand the test criteria that make up the assessment.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.3, Audience"
+    },
+    {
+      "id": "ceplus/process-purpose",
+      "title": "Purpose",
+      "text": "The purpose of this test specification is to facilitate independent testing to check the Applicant's compliance with the technical requirements of the Cyber Essentials scheme, and to: ensure this has indeed resulted in adequate defences against the threats in scope; detail the required tests, and the criteria for 'pass' or 'fail' in assessment for certification. You must agree the boundary of scope with the Applicant before testing begins. Refer to Requirements for IT Infrastructure (Cyber Essentials scheme). This test specification exists to help the Cyber Essentials Delivery Partner develop their own test specifications for their Certification Bodies to carry out Cyber Essentials Plus assessments. The purpose of this specification is to encourage a consistent approach, since Applicants should be able to expect the same certification outcome, no matter which Certification Body they ultimately use.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "pp.3-4, Purpose"
+    },
+    {
+      "id": "ceplus/process-before-you-begin",
+      "title": "Before you begin",
+      "text": "Before you start testing, you must ensure you have: obtained the appropriate written permission from the Applicant; verified that the scope of the Cyber Essentials Plus assessment matches the scope described by the valid Cyber Essentials self-assessment certificate; verified by technical means that the scope of the Cyber Essentials Plus assessment matches the networks and systems being assessed; verified by technical means that when the Cyber Essentials self-assessment scope is not 'Whole Organisation', any sub-sets have been segregated effectively; identified the samples to be tested, and when this testing will occur (see sample testing section); the correct template for the report you will compile for the Applicant \u2014 the format of this report is set by the Delivery Partner. Any issues arising from the above must be resolved before Cyber Essentials Plus testing can commence. All evidence resulting from the verifications above is to be retained by the Certifying Body for at least the lifetime of the certificate.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.4, Before you begin"
+    },
+    {
+      "id": "ceplus/process-general-prerequisites",
+      "title": "General prerequisites for testing",
+      "text": "You will need the following prerequisites for tests 2 to 7: to be able to send arbitrary emails to an account operated by the Applicant \u2014 that is, you need an external email system that performs no filtering and is not deny listed; test files, hosted on an external website owned by the Certification Body (see Appendix B: Types of test file) \u2014 you may need to have the Applicant arrange access to this site, perhaps adding it to their allow list; users with appropriate credentials to perform the tests; working email clients (and associated email addresses) and web browsers on a sample of the end user devices in scope.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.5, General prerequisites for testing",
+      "note": "The text says 'tests 2 to 7' although v3.2 has only five test cases; apparently a legacy reference from earlier versions."
+    },
+    {
+      "id": "ceplus/process-test-results",
+      "title": "Success criteria: test results",
+      "text": "You must mark the outcome of each test case and sub-test with one of the following results. Pass: Before you mark a test case with a Pass result, you must ensure that every subtest in that test case also resulted in Pass \u2014 unless a special exception is stated in this test specification. Similarly, before you mark the overall assessment with a Pass result (which would lead to Cyber Essentials Plus certification), you must ensure that every test case resulted in Pass. Fail: If any sub-test within this test specification results in Fail then you must also mark the parent test case \u2014 and the overall assessment \u2014 Fail. To be clear: Any single Fail means a Fail for the assessment as a whole \u2014 unless a special exception is stated in this test specification. In any case, you should remain diligent and complete the assessment in full, to give the Applicant a complete appraisal.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "pp.5-6, Success criteria"
+    },
+    {
+      "id": "ceplus/process-advisory-notes",
+      "title": "Advisory notes",
+      "text": "You may include an Advisory Note with any result. Use these to inform the Applicant about relevant improvements they could easily make to improve cyber security, and to explain the rationale for particular test decisions.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.6, Advisory notes"
+    },
+    {
+      "id": "ceplus/process-conclude",
+      "title": "Conclude the assessment",
+      "text": "Once all tests above have been completed, compile your report. It may be that you cannot conclude on the appointed day, perhaps because of some particular technical difficulties with testing. In this case, consult with the Delivery Partner \u2014 at their discretion, you may defer tests and arrange to complete them at a later date. Note for Delivery Partner: We recommend that you do not allow tests to be deferred for more than one month.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.19, Conclude the assessment"
+    },
+    {
+      "id": "ceplus/process-overall-result",
+      "title": "Overall pass, minor-issue exception and fail",
+      "text": "If you determine a Pass result for all test cases then the Applicant passes the overall assessment and you may proceed to award a Cyber Essentials Plus certificate. If you determine a Fail result for any test cases, but these failures result from only a small number of minor issues then consult with the Delivery Partner. At their discretion, the Applicant may still pass the overall assessment and then you may proceed to award a Cyber Essentials Plus certificate. Note for Delivery Partner: We expect this exception to cover situations where: 1. Only marginal deviation from the standard is found, in less than 5% of performed tests. 2. The evidence does not indicate a wider failure of the Applicant's cyber security processes. Otherwise, the Applicant fails the overall assessment and you will not award a certificate.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.19, Conclude the assessment"
+    },
+    {
+      "id": "ceplus/process-vulnerability-scanning",
+      "title": "Appendix A: Vulnerability scanning",
+      "text": "The most common Internet services are also the most likely to be probed by low-skilled Internet-based attackers. So, the aim of vulnerability scanning for Cyber Essentials Plus is to find and review the security of all such services in use by the Applicant. Use the vulnerability scanning tool(s) that the Delivery Partner has approved for use in Cyber Essentials Plus tests. For information on good practices with such tools see PCI Approved Scanning Vendors Program Guide. Scan all IP addresses associated with the Applicant. Rather than scanning all ports associated with all IP addresses, you may scan a more limited range specified by the Delivery Partner. Note for Delivery Partner: We suggest you provide a list of TCP and UDP ports that the Assessor should scan. For a good starting point, see nmap.org's Well Known Port List: nmap services.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.20, Appendix A"
+    },
+    {
+      "id": "ceplus/process-test-files",
+      "title": "Appendix B: Types of test file",
+      "text": "The Delivery Partner is responsible for providing a comprehensive set of test files to your Certification Body. Your Certification Body is responsible for defining and hosting a sub-set for you to test with, appropriate to the particular Applicant. For test result criteria, we distinguish between two broad groups of test files: malware test files \u2014 anti-malware should detect these and block the user from accessing them; executable test files \u2014 the user should at least see a warning and a prompt that allows them to decide whether or not to proceed. Note for Delivery Partner: You must provide the Certification Body with a set of test files that are representative of all the file types that Applicants are likely to encounter, in advance. ... The full set of representative test files you provide must include: container formats (such as .zip and .gz) which the Applicant's environment is able to process; a range of file types that are executable by default on common platforms \u2014 both native binaries and scripting languages; files of types which users might regularly receive \u2014 such as documents and spreadsheets \u2014 but which contain inert malware samples. Also note that: executable test files should launch obvious behaviour (such as launching a web browser to a known page, or creating an onscreen dialog) so that the Assessor can detect execution quickly and easily; malware samples should be specific inert files that are known to be flagged by the majority of common antivirus solutions.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "pp.21-22, Appendix B"
+    },
+    {
+      "id": "ceplus/process-same-controls",
+      "title": "Relationship to Cyber Essentials",
+      "text": "Both Cyber Essentials and Cyber Essentials Plus assess the same five key technical controls, but Cyber Essentials Plus goes a step further by independently testing your systems to verify that those controls are working in practice.",
+      "source": "ncsc-ce-overview",
+      "locator": "Overview page, 'How do they compare?'"
+    },
+    {
+      "id": "ceplus/process-timing-after-ce",
+      "title": "Timing relative to Cyber Essentials",
+      "text": "CE+ assessments must be carried out within three months of the organisation achieving Cyber Essentials self-assessment. ... The CE+ process must be completed within 90 days from the date of the VSA. This timeline cannot be extended. ... After the first scan of Sample 1, there is a 30-day remediation window.",
+      "source": "https://ce-knowledge-hub.iasme.co.uk/space/CKHR/4243128688.md",
+      "locator": "not located in a document read",
+      "status": "verified",
+      "note": "Verified from the IASME CE Knowledge Hub, read 2026-12-01."
+    },
+    {
+      "id": "ceplus/process-remote-or-onsite",
+      "title": "Remote or on-site (unverified)",
+      "text": "The NCSC specification does not mandate on-site attendance; its tests are written as the Assessor observing a user (for example 'Observe the user...', and TC4 allows sharing an incognito browser session from the Assessor's device). IASME's FAQ is reported to say audits can be run remotely or in person.",
+      "source": "iasme-ce",
+      "locator": "TC3/TC4/TC5 wording; IASME FAQ not read",
+      "status": "unverified"
+    }
+  ],
+  "sampling": [
+    {
+      "id": "ceplus/sampling-scope",
+      "text": "The remaining tests apply to all computing devices within the boundary of scope. This includes: end user devices (EUDs) that can connect to organisational data or services; all internally hosted servers; all types of cloud service (IaaS, Paas, or SaaS).",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.9, Sample testing"
+    },
+    {
+      "id": "ceplus/sampling-representative",
+      "text": "On all but the smallest networks it will be impractical to test every device that is within the agreed boundary of scope. Instead, test a representative sample \u2014 but take steps to ensure you can be confident that your sample of devices (including servers, EUDs) is actually representative.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.9, Sample testing"
+    },
+    {
+      "id": "ceplus/sampling-standard-builds",
+      "text": "Many organisations use standardised configurations for their servers and EUDs. In such cases, much of the organisation's equipment can be covered by a small number of representative samples.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.9, Sample testing"
+    },
+    {
+      "id": "ceplus/sampling-confidence",
+      "text": "We recommend that you aim to satisfy yourself that, in total, your testing is representative of all the devices in scope. The actual number of representative devices you will need to test to achieve this level of confidence will depend on the amount of variation that exists as a result of the Applicant's particular provisioning processes, and their effectiveness.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.9, Sample testing"
+    },
+    {
+      "id": "ceplus/sampling-size-method",
+      "text": "The Assessor must verify that the sample size has been calculated correctly using the method described by the Delivery Partner. Evidence of how the sample size was calculated must be retained by the Certifying Body for at least the lifetime of the certificate.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.9, Sample testing"
+    },
+    {
+      "id": "ceplus/sampling-cloud-users",
+      "text": "All cloud services must be tested using a representative sample of user accounts. This must consist of at least one normal user and one administrative user for every cloud service used. The same users can be used across multiple cloud services.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.9, Sample testing"
+    },
+    {
+      "id": "ceplus/sampling-identified-before",
+      "text": "Before testing the Assessor must have identified the samples to be tested, and when this testing will occur.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.4, Before you begin"
+    },
+    {
+      "id": "ceplus/sampling-delivery-partner-method",
+      "text": "The detailed sample-size calculation (per build or device type) is defined by the Delivery Partner (IASME), not by the NCSC specification. Third-party summaries mention a selection no more than 72 hours before testing and a second sample after remediation; these could not be verified because IASME's pages were not readable.",
+      "source": "iasme-ce",
+      "status": "unverified"
+    }
+  ],
+  "tests": [
+    {
+      "id": "ceplus/tc-01",
+      "number": "TC1",
+      "title": "Remote vulnerability assessment",
+      "applies_to": "All IP addresses in use by the Applicant, including IaaS; not sampled.",
+      "purpose": "To test whether an Internet-based opportunist attacker can hack into the Applicant's system with typical low-skill methods.",
+      "prerequisites": [
+        "a vulnerability scanning tool that has been approved by the Delivery Partner \u2014 see Appendix A: Vulnerability scanning",
+        "to have identified the IP addresses to be scanned",
+        "Where dynamic IP addresses are in use for an Internet connection, the scope may be defined in terms of appropriate DNS entries. Take care with such addresses to ensure services like carrier-grade NAT do not inadvertently send assessment traffic to the wrong destination."
+      ],
+      "steps": [
+        "Sub-test 1.1, step 1: Identify all of the IP addresses currently in use by the Applicant. This must include IaaS where used.",
+        "Sub-test 1.1, step 2: Scan all identified IP addresses, on the recommended set of TCP and UDP ports (see Appendix A: Vulnerability scanning).",
+        "Sub-test 1.1, step 3: For each Internet-accessible service you discover use the flow diagram and notes below to determine whether to record a Pass or Fail result for the service."
+      ],
+      "decision_flow": [
+        "1. Does this service include vulnerabilities that score 7.0 or more (High risk)? Yes: Fail. No: go to 2.",
+        "2. Does this service give access only to information that is both public and read only? Yes: Pass. No: go to 3.",
+        "3. Do users need to authenticate to access this service? No: Fail. Yes: go to 4.",
+        "4. Is authentication based on two or more factors? Yes: Pass. No: go to 5.",
+        "5. Have default passwords for this service been changed? No: Fail. Yes: go to 6.",
+        "6. Does this service throttle login attempts (to defend against brute force password guessing)? Yes: Pass. No: go to 7.",
+        "7. Does this service lock users out after (at most) 10 failed login attempts? Yes: Pass. No: Fail."
+      ],
+      "pass_criteria": [
+        "Each discovered Internet-accessible service is assessed with Figure 1 (Sub-test flow diagram for assessing services accessible through the firewall).",
+        "If you determine a Pass result for every service tested under Sub-test 1.1, then record a Pass result for this test case. Otherwise, record a Fail result."
+      ],
+      "controls": [
+        "firewalls",
+        "secure-configuration",
+        "security-update-management",
+        "user-access-control"
+      ],
+      "controls_note": "Mapping is editorial; the specification does not name controls. Internet-exposed services relate to firewalls; default passwords and brute-force protection to secure configuration; high-risk vulnerabilities to security update management; multi-factor authentication to user access control.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "pp.7-8, Test case 1 and Figure 1 (flow diagram transcribed from image)"
+    },
+    {
+      "id": "ceplus/tc-02",
+      "number": "TC2",
+      "title": "Check patching, by authenticated vulnerability scan of devices",
+      "applies_to": "Perform this test on sampled EUD, servers and IaaS instances.",
+      "purpose": "To identify missing vulnerability fixes within the defined CE+ test scope that could be exploited within the bounds of the CE threat model. Vulnerability fixes include patches, updates, registry fixes, configuration changes, scripts or any other mechanism prescribed by the vendor to fix a known vulnerability.",
+      "prerequisites": [
+        "In addition to the general prerequisites testing, you will need: a vulnerability scanning tool that has been approved by the Delivery Partner \u2014 see Appendix A: Vulnerability scanning"
+      ],
+      "steps": [
+        "Sub-test 2.1: For each device to be tested, scan with the approved vulnerability scanning tool.",
+        "Using the output of the scan, identify vulnerabilities that meet any of the three following criteria: Described by the vendor as 'critical' or 'high risk'; Has a CVSS v3 base score of 7 or above; There are no details of the level of vulnerabilities the update fixes provided by the vendor."
+      ],
+      "pass_criteria": [
+        "If there are any vulnerabilities which meet the above criteria, and the vendor has provided a vulnerability fix which has been available for more than 14 days, record a Fail result for the sub-test. Otherwise, record a Pass result.",
+        "The idea here is to assess each vulnerability in context and try to determine if an internet-based attacker really could exploit it and harm the Applicant.",
+        "Virtual patching is not an acceptable mitigation to the security vulnerabilities of legacy unsupported operating systems long term and so will not be recognised as a mechanism for compliance with Cyber Essential requirements.",
+        "If you determine a Pass result for all sub-tests, then record a Pass result for this test case. Otherwise, record a Fail result."
+      ],
+      "controls": [
+        "security-update-management"
+      ],
+      "controls_note": "Editorial mapping. Fixes may include configuration changes, so secure configuration can also be touched.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "pp.10-11, Test case 2"
+    },
+    {
+      "id": "ceplus/tc-03",
+      "number": "TC3",
+      "title": "Check malware protection",
+      "applies_to": "Perform this test on sampled EUD, servers that provide a user-interactive desktop and IaaS instances.",
+      "purpose": "To check that all the devices in scope benefit from at least a basic level of malware protection.",
+      "prerequisites": [
+        "Identify what type of malware protection each device in the sample set uses (anti-malware software or application allow listing).",
+        "See the general prerequisites for testing, and especially note Appendix B: Types of test file."
+      ],
+      "steps": [
+        "Selecting appropriate sub-tests: Perform the following sub-tests as appropriate for the form of malware protection in use.",
+        "Sub-test 3.1 (for devices that use anti-malware software): For each device in the sample set, check that the anti-malware software is installed and running. Depending on the software being used, the assessor will determine whether to test the requirement using test files as described in sub-tests 3.1.1 and 3.1.2 or through manual checks as described in sub-test 3.1.3.",
+        "Sub-test 3.1.1 (Check effectiveness of defences against malware delivered by email). Perform this test on any sampled device or service where a user can receive email. For each user environment in the sample set: 1. Establish a baseline by sending a simple email from your remote test account, with no attachments. Observe the user to verify that this email arrives successfully at the test destination. 2. Determine what types of file you should test for and ready your test emails. You'll need one email for every type of file to be tested, given that you'll attach one test file to each email. 3. Attempt to send each test email from your remote test account to the test destination. Observe the user attempting to open each attached test file. Note the result.",
+        "Sub-test 3.1.2 (Check effectiveness of defences against malware delivered by browser). Perform this test on any sampled device or service where a user can browse the web. The applicant should configure the web content filter to provide an amount of filtering for the approved external website that is representative of the filtering performed with most other allowed sites (that is, those that are not specifically deny listed). 1. Determine the appropriate test files for the Operating System that you are testing. 2. Observe the user access the internet, if they are prevented from accessing the internet record a Pass for this sub-test. 3. Observe the user attempting to download approved test files, if the user is prevented from downloading the approved test files, record a Pass. 4. If the test files are blocked on access record a Pass.",
+        "Sub-test 3.1.3 (Manual Checks for devices that use anti-malware software). The following manual checks must take place on all sampled EUD, servers that provide a user-interactive desktop and IaaS instances that use anti-malware software, and the tests files did not prove that the software was configured correctly: the anti-malware software is installed and operational through investigation of logs; and the anti-malware software is updated in accordance with the vendors configuration instructions.",
+        "Sub-test 3.2 (for devices that use certificate-based application allow listing). For each device in the sample set, check that: the list of trusted root certificates is the standard set as provided by the operating system manufacturer, or a subset thereof; additional trusted root certificates are added only with the Applicant's explicit agreement; an unsigned executable, and an executable signed with a certificate that does not chain to a trusted certificate, will not execute on the device; operating system policy settings are appropriate to ensure code signing applies to all executable file formats, as applicable to the device."
+      ],
+      "pass_criteria": [
+        "3.1.1: If any of the malware test files arrive successfully and the user is not blocked from accessing them then record a fail. If any of the executable test files arrive successfully and can be executed without a prompt that requires additional user interaction then record a fail. Otherwise, record a Pass result for this sub-test.",
+        "3.1.2: If any of the malware test files download successfully and the user is not blocked from accessing them record a fail. If any of the executable test files download successfully and can be executed without a prompt that requires additional user interaction record a fail.",
+        "3.1.3: If both checks are carried out and confirm the anti-malware software is installed and configured correctly record a Pass for this sub-test, if not record a fail.",
+        "3.2: If all of these are true, record a Pass result for this sub-test. Otherwise, record a Fail result.",
+        "Test case: If you record a fail for sub-test 3.1 or 3.2 where devices use the corresponding method of anti-malware protection record a fail for this test case, otherwise record a Pass."
+      ],
+      "controls": [
+        "malware-protection"
+      ],
+      "controls_note": "Editorial mapping. The executable-file prompt check also relates to secure configuration (auto-run / execution controls).",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "pp.12-15, Test case 3"
+    },
+    {
+      "id": "ceplus/tc-04",
+      "number": "TC4",
+      "title": "Check multi-factor authentication configuration",
+      "applies_to": "Perform this test on all cloud services.",
+      "purpose": "To test cloud services declared in scope have been configured for multi-factor authentication (MFA).",
+      "prerequisites": [
+        "Users of sampled devices to attempt to log into the organisations cloud services using their organisation issued accounts.",
+        "All cloud services to be tested for User and Administrator Access. Where multiple cloud services share an authentication service this test only needs to be performed once for each authentication service."
+      ],
+      "steps": [
+        "Test case 4.1, step 1: Assessor to observe users accessing cloud services using their organisation issued accounts on an untrusted device or from an incognito browser session.",
+        "Step 2: If test 1 is not possible, the assessor should share an incognito browser session from their device and then observe the user accessing the cloud services.",
+        "Step 3: Repeat the test for each authentication service in use."
+      ],
+      "pass_criteria": [
+        "If the test results in the user or administrator being prompted for a form of MFA before access is granted, then award a Pass. Otherwise, record a Fail.",
+        "If you determine a Pass result for all sub-tests, then record a Pass result for this test case. Otherwise, record a Fail result."
+      ],
+      "controls": [
+        "user-access-control"
+      ],
+      "controls_note": "Editorial mapping: MFA for cloud services sits in the user access control requirements.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "pp.16-17, Test case 4"
+    },
+    {
+      "id": "ceplus/tc-05",
+      "number": "TC5",
+      "title": "Check account separation",
+      "applies_to": "Perform this test on any sampled EUD, servers that provide a user-interactive desktop and cloud environments where administrative processes can run.",
+      "purpose": "To test user accounts don't have administrator privileges assigned.",
+      "prerequisites": [
+        "When logged in with a standard user account, they attempt to run a defined administrative process. All sampled devices need to be tested."
+      ],
+      "steps": [
+        "Test case 5.1, step 1: Observe a user attempting to run an administration process for the particular sampled operating systems with the current logged in account.",
+        "Step 2: Repeat the test on every sampled device in the audit."
+      ],
+      "pass_criteria": [
+        "If the test results in the user being prompted for an additional login and the process does not run using the user account details, then award a Pass. Otherwise, award a Fail.",
+        "If you determine a Pass result for all sub-tests across all sampled devices, then record a Pass result for this test case. Otherwise, record a Fail result."
+      ],
+      "controls": [
+        "user-access-control"
+      ],
+      "controls_note": "Editorial mapping: separation of administrative and standard accounts is a user access control requirement.",
+      "source": "ncsc-ceplus-test-spec-v3-2",
+      "locator": "p.18, Test case 5"
+    }
+  ]
+}

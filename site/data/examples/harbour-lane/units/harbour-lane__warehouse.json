@@ -1,0 +1,59 @@
+{
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "harbour-lane/warehouse",
+  "name": "Warehouse and fulfilment",
+  "kind": "site",
+  "parent": "harbour-lane",
+  "owner_role": "Warehouse supervisor",
+  "scope": {
+    "status": "in-scope",
+    "certificate_scope": "cert-hl-whole",
+    "boundary": "Warehouse and fulfilment: its people, devices and the cloud services it chose.",
+    "assets": {
+      "end_user_devices": [
+        {
+          "kind": "shared tablet",
+          "os": "Android 15",
+          "count": 4,
+          "licensed_and_supported": true,
+          "managed_by": "harbour-lane/it-platform"
+        },
+        {
+          "kind": "label printer",
+          "os": "vendor firmware",
+          "count": 2,
+          "licensed_and_supported": true,
+          "managed_by": null
+        }
+      ],
+      "cloud_services": []
+    },
+    "home_workers": 0,
+    "byod": false
+  },
+  "controls": {
+    "firewalls": {
+      "status": "met",
+      "inherits_from": "harbour-lane/it-platform"
+    },
+    "secure-configuration": {
+      "status": "partial",
+      "findings": [
+        "Label printers still have their default admin password. Change it, and record the change."
+      ]
+    },
+    "security-update-management": {
+      "status": "met",
+      "inherits_from": "harbour-lane/it-platform"
+    },
+    "user-access-control": {
+      "status": "met",
+      "inherits_from": "harbour-lane/it-platform"
+    },
+    "malware-protection": {
+      "status": "met",
+      "inherits_from": "harbour-lane/it-platform"
+    }
+  },
+  "synthetic": true
+}

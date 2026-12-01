@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta property="og:site_name" content="Cyber Essentials, as data">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For consultants and assessors</title>
+<meta name="description" content="One view across many organisations: each client is its own fork or vault, and you see their roll-ups side by side, with their consent.">
+<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/consultants/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="For consultants and assessors">
+<meta property="og:description" content="One view across many organisations: each client is its own fork or vault, and you see their roll-ups side by side, with their consent.">
+<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/consultants/">
+<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:alt" content="Cyber Essentials, unit by unit: an independent, forkable tool">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="For consultants and assessors">
+<meta name="twitter:description" content="One view across many organisations: each client is its own fork or vault, and you see their roll-ups side by side, with their consent.">
+<meta name="twitter:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/base.css">
+<script src="/assets/ce-model.js"></script><script src="/assets/fractal.js"></script>
+</head>
+<body>
+<!--chrome:top-->
+<nav class="wayfinder" aria-label="Sovereign Website network"><div class="wrap"><a href="https://sovereignweb.site/">Sovereign Website</a> › <a href="/">Cyber Essentials cell</a> › <span aria-current="page">consultants</span><span class="wf-r"><a href="/">‹ up</a> · <a href="/agents/">Agent</a> · <a href="/start/#get-one">Connect</a> · <a href="/start/">Start</a> · <a href="/admin/">Admin</a></span></div></nav>
+<aside class="indep" aria-label="Independence notice"><div class="wrap"><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</div></aside>
+<header class="site"><div class="wrap"><a class="brand" href="/">Cyber Essentials <span>as data, for every unit</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/standard/">The standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/" aria-current="page">For consultants</a><a href="/studio/">Film</a><a href="/admin/">How it was made</a><a href="/start/">Start</a></nav></div></header>
+<!--/chrome:top-->
+<main><div class="wrap">
+
+<h1>For consultants and assessors helping many organisations</h1>
+<p class="lede">Each client keeps their own fork or vault. With their consent you see their roll-ups side by side: who is ready, who is stuck on which control, and whose certificate is due. The fractal model is the same at every size, so a portfolio is just more roots.</p>
+<div class="warn">An assessor working for a certification body follows that body's own process. This page is for preparation and follow-up, not for the assessment itself.</div>
+<h2>A portfolio, from the fictional examples</h2>
+<div id="pf" class="tablewrap"></div>
+<h2>The same portfolio as trees</h2>
+<div id="pt"></div>
+<h2>How to run it</h2>
+<ol>
+<li>Each client forks this repository privately, and adds you as a reader (or shares a read key to a vault).</li>
+<li>You keep a list of the forks in your own repository: <code>portfolio.json</code>.</li>
+<li>A script (or an agent under each client's consent record) pulls each <code>data/units/</code> and runs the roll-up.</li>
+<li>You see readiness, gaps and renewals across every client. You never hold their evidence, only the pointers.</li>
+</ol>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  CE.load(["/data/examples/harbour-lane/units.json", "/data/examples/keystone-msp/units.json"]).then(function (r) {
+    var all = r[0].concat(r[1]), units = CE.index(all);
+    var rows = CE.roots(units).map(function (id) {
+      var n = CE.rollup(units, id, true);
+      var cells = CE.CONTROLS.map(function (c) { var s = n.controls[c] || "not-applicable"; return '<td><span class="pill s-' + s + '">' + s.replace("-", " ") + "</span></td>"; }).join("");
+      return "<tr><td><b>" + n.name + "</b><br><span class=\"src\">" + id + "</span></td>" + cells + "<td>" + n.warnings.length + "</td></tr>";
+    }).join("");
+    document.getElementById("pf").innerHTML = "<table><thead><tr><th>Organisation</th>" + CE.CONTROLS.map(function (c) { return "<th>" + CE.LABELS[c] + "</th>"; }).join("") + "<th>Warnings</th></tr></thead><tbody>" + rows + "</tbody></table>";
+    Fractal.render(document.getElementById("pt"), all, { estate: true });
+  });
+});
+</script>
+
+</div></main>
+<!--chrome:foot-->
+<footer class="site"><div class="wrap"><p><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</p><p>Built in the open by an Agile Cell of AI agents for Dinis Cruz. Official text is quoted from NCSC publications under the Open Government Licence v3.0, with each source and the date it was read. <a href="/admin/sources.html">Sources</a> · <a href="/admin/">How it was made</a> · <a href="/design-maturity/">Design maturity</a> · <a href="/start/">Start</a> · <a href="/agents/">Agents</a> · <a href="/llms.txt">llms.txt</a> · No cookies, no tracking.</p></div></footer>
+<!--/chrome:foot-->
+</body>
+</html>

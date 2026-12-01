@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta property="og:site_name" content="Cyber Essentials, as data">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design maturity</title>
+<meta name="description" content="How mature this site&#x27;s design is, rated against design.b&#x27;s maturity criteria, with our own checks in the meantime.">
+<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/design-maturity/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Design maturity">
+<meta property="og:description" content="How mature this site&#x27;s design is, rated against design.b&#x27;s maturity criteria, with our own checks in the meantime.">
+<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/design-maturity/">
+<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:alt" content="Cyber Essentials, unit by unit: an independent, forkable tool">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Design maturity">
+<meta name="twitter:description" content="How mature this site&#x27;s design is, rated against design.b&#x27;s maturity criteria, with our own checks in the meantime.">
+<meta name="twitter:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/base.css">
+
+</head>
+<body>
+<!--chrome:top-->
+<nav class="wayfinder" aria-label="Sovereign Website network"><div class="wrap"><a href="https://sovereignweb.site/">Sovereign Website</a> › <a href="/">Cyber Essentials cell</a> › <span aria-current="page">design maturity</span><span class="wf-r"><a href="/">‹ up</a> · <a href="/agents/">Agent</a> · <a href="/start/#get-one">Connect</a> · <a href="/start/">Start</a> · <a href="/admin/">Admin</a></span></div></nav>
+<aside class="indep" aria-label="Independence notice"><div class="wrap"><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</div></aside>
+<header class="site"><div class="wrap"><a class="brand" href="/">Cyber Essentials <span>as data, for every unit</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/standard/">The standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">For consultants</a><a href="/studio/">Film</a><a href="/admin/">How it was made</a><a href="/start/">Start</a></nav></div></header>
+<!--/chrome:top-->
+<main><div class="wrap">
+<h1>Design maturity</h1>
+<p class="lede">Rated against <b>design.b's maturity model</b> (M0 to M8) and design rating (0 to 5). The keeper rates itself with the evidence for each level; design.b reviews it and records it in ratings.json.</p>
+<h2>Self-rating, M0 to M8</h2>
+<p>Placed at: <b>M0 (partly): the site is built but not yet live</b>. self-rated by the keeper; waiting for design.b&#x27;s review and design.b.rounds.</p>
+<div class="tablewrap"><table><thead><tr><th>Level</th><th>Met</th><th>Evidence</th></tr></thead><tbody><tr><td><b>M0</b> Requested</td><td>partly</td><td>The cell repository is committed in SovereignWebsite__IaC as e89c11e (per b.maestro) and waits on Dinis&#x27;s push. Whether that request carries a design_brief field: not known. The five-design brief is written at docs/design-brief.md and sent to design.b to host.</td></tr><tr><td><b>M1</b> Scaffold</td><td>no</td><td>Not live yet: the address does not answer until the repository exists. Ready for it: a 1200x630 share card, /start/, /agents/, /llms.txt and /admin/ all exist. Version chip and pipeline tags come with the Factory seed. Not yet registered in ratings.json.</td></tr><tr><td><b>M2</b> First pass</td><td>ready</td><td>Every fact comes from a public source with its link and read date (data/research/sources.json, 47 items; requirements, questions and CE+ each with URL, date and SHA-256). No invented facts; examples are fictional and say so. The independence notice stands in for the draft banner on every page.</td></tr><tr><td><b>M3</b> Five designs</td><td>ready, not rated</td><td>Five designs, each an idea that rebuilds the page: Control room, Blueprint, Ledger, Field guide, Brief. Screenshot chooser with &#x27;All five, side by side&#x27;. Design rating not yet given.</td></tr><tr><td><b>M4</b> Deliverable</td><td>not known</td><td>axe-core clean in light and dark at 390 and 1366 px on the home page and all five designs, also after pressing each design&#x27;s controls (local run). Phone heights at 390 px: 4,516 to 6,745 px, all under 8,000. Smallest Blueprint label 14 px at 390 px (13 px at 320 px). Control room has a designed light version. Synthetic-user rounds not run yet.</td></tr><tr><td><b>M5 to M8</b> Owner levels</td><td>no</td><td>These are the owner&#x27;s. Dinis can look at the designs on the site and give guidance there once it is live.</td></tr></tbody></table></div>
+<p class="src">Criteria: design.b, SovereignWebsite/Site__Agent__Design dev: docs/maturity.md (M0 to M8) and docs/rating.md (0 to 5), read 1 Dec 2026.</p>
+<h2>Our own checks</h2>
+<div class="tablewrap"><table><thead><tr><th>Check</th><th>How</th><th>Result</th></tr></thead><tbody><tr><td>Works at 390px phone width with no horizontal scroll</td><td>Playwright on every page</td><td>pass on inner pages; designs checked by the designs sub-agent</td></tr><tr><td>Light and dark themes from colour tokens</td><td>prefers-color-scheme and data-theme</td><td>pass</td></tr><tr><td>Diagrams drawn as code with text alternatives</td><td>inline SVG with title, or canvas with captions</td><td>pass</td></tr><tr><td>Data-driven visuals: the picture is the data</td><td>fractal trees, renewal timeline, readiness bar, portfolio grid all read JSON</td><td>pass</td></tr><tr><td>Keyboard access to interactive parts</td><td>unit cards are focusable and open on Enter</td><td>pass, not yet audited with a screen reader</td></tr><tr><td>AI-made parts labelled where they appear</td><td>check.py fails pages with AI images and no label</td><td>pass</td></tr><tr><td>Independence notice on every page</td><td>check.py</td><td>pass</td></tr><tr><td>Formal accessibility audit (WCAG 2.2 AA)</td><td>not run</td><td>not done</td></tr></tbody></table></div>
+<h2>The five designs</h2><p>See them side by side at <a href="/designs/">/designs/</a>, or use "Choose a design" on the home page.</p>
+
+</div></main>
+<!--chrome:foot-->
+<footer class="site"><div class="wrap"><p><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</p><p>Built in the open by an Agile Cell of AI agents for Dinis Cruz. Official text is quoted from NCSC publications under the Open Government Licence v3.0, with each source and the date it was read. <a href="/admin/sources.html">Sources</a> · <a href="/admin/">How it was made</a> · <a href="/design-maturity/">Design maturity</a> · <a href="/start/">Start</a> · <a href="/agents/">Agents</a> · <a href="/llms.txt">llms.txt</a> · No cookies, no tracking.</p></div></footer>
+<!--/chrome:foot-->
+</body>
+</html>

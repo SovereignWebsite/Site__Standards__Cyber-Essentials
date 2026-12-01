@@ -1,0 +1,15 @@
+{
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "keystone",
+  "name": "Keystone Managed IT Ltd (fictional)",
+  "kind": "organisation",
+  "parent": null,
+  "owner_role": "Managing director",
+  "scope": {
+    "status": "in-scope",
+    "certificate_scope": null,
+    "boundary": "Two scopes kept apart: corporate IT (certified) and the service-delivery estate (not in that certificate)."
+  },
+  "controls": {},
+  "synthetic": true
+}

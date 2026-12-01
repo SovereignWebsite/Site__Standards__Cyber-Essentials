@@ -1,0 +1,15 @@
+{
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "client-architects",
+  "name": "An architects' firm (fictional client)",
+  "kind": "organisation",
+  "parent": null,
+  "owner_role": "Partner",
+  "scope": {
+    "status": "in-scope",
+    "certificate_scope": "cert-client-architects",
+    "boundary": "Whole organisation."
+  },
+  "controls": {},
+  "synthetic": true
+}

@@ -1,0 +1,1406 @@
+{
+ "contract_version": "cyber-essentials.cell/links/v1",
+ "note": "Editorial links between question ids (qs/), CE+ test cases (ceplus/) and NCSC requirement nodes (ce-req/). No IASME text.",
+ "edges": [
+  {
+   "from": "qs/A1.11",
+   "to": "ce-req/intro-responsibility",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.1",
+   "to": "ce-req/scope-overview-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.1",
+   "to": "ce-req/scope-overview-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.1",
+   "to": "ce-req/scope-overview-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.2",
+   "to": "ce-req/scope-overview-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.2",
+   "to": "ce-req/scope-overview-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.2.1",
+   "to": "ce-req/scope-overview-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.2.1",
+   "to": "ce-req/scope-overview-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.2.2",
+   "to": "ce-req/scope-overview-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.3",
+   "to": "ce-req/scope-overview-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.3.1",
+   "to": "ce-req/scope-overview-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.3.1",
+   "to": "ce-req/scope-overview-05-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.3.2",
+   "to": "ce-req/scope-overview-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.3.2",
+   "to": "ce-req/scope-overview-05-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.4",
+   "to": "ce-req/scope-overview-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.4",
+   "to": "ce-req/scope-overview-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.4",
+   "to": "ce-req/scope-wireless",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.4",
+   "to": "ce-req/scope-wireless-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.4.1",
+   "to": "ce-req/scope-home-working-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.4.2",
+   "to": "ce-req/scope-home-working-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.4.2",
+   "to": "ce-req/scope-home-working-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.4.2",
+   "to": "ce-req/scope-home-working-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.4.2",
+   "to": "ce-req/scope-home-working-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.5",
+   "to": "ce-req/scope-overview-05-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.5",
+   "to": "ce-req/scope-home-working-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.5",
+   "to": "ce-req/ctl-firewalls-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.5.1",
+   "to": "ce-req/scope-overview-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.6",
+   "to": "ce-req/scope-overview-06",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.6",
+   "to": "ce-req/scope-byod-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.6",
+   "to": "ce-req/scope-third-party-devices-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.6",
+   "to": "ce-req/scope-third-party-devices-table-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.6.1",
+   "to": "ce-req/scope-overview-06",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.7",
+   "to": "ce-req/scope-overview-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.8",
+   "to": "ce-req/scope-byod-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.8",
+   "to": "ce-req/scope-byod-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.8",
+   "to": "ce-req/scope-overview-06",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.9",
+   "to": "ce-req/scope-overview-07",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.9",
+   "to": "ce-req/scope-cloud-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.9",
+   "to": "ce-req/scope-cloud-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.9",
+   "to": "ce-req/scope-cloud-iaas",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.9",
+   "to": "ce-req/scope-cloud-paas",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.9",
+   "to": "ce-req/scope-cloud-saas",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.9",
+   "to": "ce-req/scope-cloud-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.10",
+   "to": "ce-req/intro-responsibility",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A2.10",
+   "to": "ce-req/scope-third-party-accounts-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.1",
+   "to": "ce-req/ctl-firewalls-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.1.1",
+   "to": "ce-req/ctl-firewalls-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.1.1",
+   "to": "ce-req/ctl-firewalls-req-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.1.1",
+   "to": "ce-req/scope-home-working-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.1.2",
+   "to": "ce-req/ctl-firewalls-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.2",
+   "to": "ce-req/ctl-firewalls-req-02-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.2.1",
+   "to": "ce-req/ctl-firewalls-req-02-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.3",
+   "to": "ce-req/ctl-firewalls-req-02-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.3",
+   "to": "ce-req/ctl-user-access-control-req-06",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.3",
+   "to": "ce-req/ctl-user-access-control-req-06-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.3",
+   "to": "ce-req/ctl-user-access-control-req-06-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.3",
+   "to": "ce-req/ctl-user-access-control-req-06-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.4",
+   "to": "ce-req/ctl-user-access-control-req-08",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.4",
+   "to": "ce-req/ctl-firewalls-req-02-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.5",
+   "to": "ce-req/ctl-firewalls-req-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.5",
+   "to": "ce-req/ctl-firewalls-req-02-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.5",
+   "to": "ce-req/ctl-firewalls-req-02-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.6",
+   "to": "ce-req/ctl-firewalls-req-02-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.6",
+   "to": "ce-req/ctl-firewalls-req-02-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.7",
+   "to": "ce-req/ctl-firewalls-req-02-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.8",
+   "to": "ce-req/ctl-firewalls-req-02-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.9",
+   "to": "ce-req/ctl-firewalls-req-02-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.10",
+   "to": "ce-req/ctl-firewalls-req-02-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.11",
+   "to": "ce-req/ctl-firewalls-req-02-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.11",
+   "to": "ce-req/ctl-firewalls-req-02-02-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A4.11",
+   "to": "ce-req/ctl-firewalls-req-02-02-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.1",
+   "to": "ce-req/ctl-secure-configuration-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.1",
+   "to": "ce-req/ctl-secure-configuration-req-01-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.2",
+   "to": "ce-req/ctl-secure-configuration-req-01-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.2",
+   "to": "ce-req/ctl-user-access-control-req-01-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.3",
+   "to": "ce-req/ctl-secure-configuration-req-01-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.4",
+   "to": "ce-req/ctl-secure-configuration-req-01-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.5",
+   "to": "ce-req/ctl-secure-configuration-req-01-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.5",
+   "to": "ce-req/ctl-user-access-control-req-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.5",
+   "to": "ce-req/ctl-user-access-control-req-06",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.6",
+   "to": "ce-req/ctl-user-access-control-req-08",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.7",
+   "to": "ce-req/ctl-user-access-control-req-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.7",
+   "to": "ce-req/ctl-user-access-control-req-05-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.7",
+   "to": "ce-req/ctl-user-access-control-req-05-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.8",
+   "to": "ce-req/ctl-secure-configuration-req-01-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.9",
+   "to": "ce-req/ctl-secure-configuration-req-01-06",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.9",
+   "to": "ce-req/ctl-secure-configuration-req-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.10",
+   "to": "ce-req/ctl-secure-configuration-req-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.10",
+   "to": "ce-req/ctl-secure-configuration-req-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.10",
+   "to": "ce-req/ctl-secure-configuration-req-03-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.10",
+   "to": "ce-req/ctl-secure-configuration-req-03-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.10",
+   "to": "ce-req/ctl-secure-configuration-req-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A5.10",
+   "to": "ce-req/ctl-secure-configuration-req-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.1",
+   "to": "ce-req/ctl-security-update-mgmt-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.1",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.2",
+   "to": "ce-req/ctl-security-update-mgmt-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.2",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.2.1",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.2.2",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.2.2",
+   "to": "ce-req/ctl-malware-protection-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.2.3",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.2.4",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.3",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.3.1",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.3.1",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.4",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.4",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.4",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.4",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.4",
+   "to": "ce-req/ctl-security-update-mgmt-req-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.4.1",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.4.2",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.4.2",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.5",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.5",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.5",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.5",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.5",
+   "to": "ce-req/ctl-security-update-mgmt-req-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.5.1",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.5.2",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.6",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.7",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A6.7",
+   "to": "ce-req/scope-overview-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.1",
+   "to": "ce-req/ctl-user-access-control-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.1",
+   "to": "ce-req/ctl-user-access-control-req-01-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.2",
+   "to": "ce-req/ctl-user-access-control-req-01-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.3",
+   "to": "ce-req/ctl-user-access-control-req-01-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.4",
+   "to": "ce-req/ctl-user-access-control-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.4",
+   "to": "ce-req/ctl-user-access-control-req-01-06",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.5",
+   "to": "ce-req/ctl-user-access-control-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.5",
+   "to": "ce-req/ctl-user-access-control-req-01-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.6",
+   "to": "ce-req/ctl-user-access-control-req-01-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.7",
+   "to": "ce-req/ctl-user-access-control-req-01-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.8",
+   "to": "ce-req/ctl-user-access-control-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.8",
+   "to": "ce-req/ctl-user-access-control-req-01-06",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.9",
+   "to": "ce-req/ctl-user-access-control-req-01-06",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.10",
+   "to": "ce-req/ctl-user-access-control-req-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.10",
+   "to": "ce-req/ctl-user-access-control-req-05-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.10",
+   "to": "ce-req/ctl-user-access-control-req-05-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.10",
+   "to": "ce-req/ctl-user-access-control-req-05-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.11",
+   "to": "ce-req/ctl-user-access-control-req-06",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.11",
+   "to": "ce-req/ctl-user-access-control-req-06-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.11",
+   "to": "ce-req/ctl-user-access-control-req-06-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.11",
+   "to": "ce-req/ctl-user-access-control-req-06-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.11",
+   "to": "ce-req/ctl-user-access-control-req-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.12",
+   "to": "ce-req/ctl-user-access-control-req-07",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.12",
+   "to": "ce-req/ctl-user-access-control-req-07-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.12",
+   "to": "ce-req/ctl-user-access-control-req-07-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.12",
+   "to": "ce-req/ctl-user-access-control-req-07-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.12",
+   "to": "ce-req/ctl-user-access-control-req-07-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.12",
+   "to": "ce-req/ctl-user-access-control-req-07-05",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.13",
+   "to": "ce-req/ctl-user-access-control-req-08",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.14",
+   "to": "ce-req/ctl-user-access-control-req-01-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.15",
+   "to": "ce-req/ctl-user-access-control-req-01-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.16",
+   "to": "ce-req/ctl-user-access-control-req-01-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.16",
+   "to": "ce-req/ctl-user-access-control-req-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.17",
+   "to": "ce-req/ctl-user-access-control-req-01-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A7.17",
+   "to": "ce-req/ctl-user-access-control-req-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.1",
+   "to": "ce-req/ctl-malware-protection-req-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.1",
+   "to": "ce-req/ctl-malware-protection-req-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.1",
+   "to": "ce-req/ctl-malware-protection-req-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.2",
+   "to": "ce-req/ctl-malware-protection-req-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.2",
+   "to": "ce-req/ctl-malware-protection-req-02-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.2",
+   "to": "ce-req/ctl-malware-protection-req-02-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.2",
+   "to": "ce-req/ctl-malware-protection-req-02-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.3",
+   "to": "ce-req/ctl-malware-protection-req-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.3",
+   "to": "ce-req/ctl-malware-protection-req-02-04",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.4",
+   "to": "ce-req/ctl-malware-protection-req-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.4",
+   "to": "ce-req/ctl-malware-protection-req-03-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.5",
+   "to": "ce-req/ctl-malware-protection-req-03",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.5",
+   "to": "ce-req/ctl-malware-protection-req-03-01",
+   "relation": "evidences"
+  },
+  {
+   "from": "qs/A8.5",
+   "to": "ce-req/ctl-malware-protection-req-03-02",
+   "relation": "evidences"
+  },
+  {
+   "from": "ceplus/tc-01",
+   "to": "ce-req/ctl-firewalls-req-01",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-01",
+   "to": "ce-req/ctl-firewalls-req-02-01",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-01",
+   "to": "ce-req/ctl-firewalls-req-02-02",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-01",
+   "to": "ce-req/ctl-firewalls-req-02-03",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-01",
+   "to": "ce-req/ctl-firewalls-req-02-04",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-01",
+   "to": "ce-req/ctl-secure-configuration-req-01-02",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-01",
+   "to": "ce-req/ctl-secure-configuration-req-01-05",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-01",
+   "to": "ce-req/ctl-user-access-control-req-02",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-01",
+   "to": "ce-req/ctl-user-access-control-req-05",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-01",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-02",
+   "to": "ce-req/ctl-security-update-mgmt-req-01",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-02",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-02",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-02",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-02",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-02",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-01",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-02",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-02",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-02",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-03",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-02",
+   "to": "ce-req/ctl-security-update-mgmt-req-02",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-03",
+   "to": "ce-req/ctl-malware-protection-req-01",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-03",
+   "to": "ce-req/ctl-malware-protection-req-02",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-03",
+   "to": "ce-req/ctl-malware-protection-req-02-01",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-03",
+   "to": "ce-req/ctl-malware-protection-req-02-02",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-03",
+   "to": "ce-req/ctl-malware-protection-req-02-03",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-03",
+   "to": "ce-req/ctl-malware-protection-req-02-04",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-03",
+   "to": "ce-req/ctl-malware-protection-req-03",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-03",
+   "to": "ce-req/ctl-malware-protection-req-03-01",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-03",
+   "to": "ce-req/ctl-malware-protection-req-03-02",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-03",
+   "to": "ce-req/ctl-secure-configuration-req-01-04",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-04",
+   "to": "ce-req/ctl-user-access-control-req-01-04",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-04",
+   "to": "ce-req/ctl-user-access-control-req-02",
+   "relation": "tests"
+  },
+  {
+   "from": "ceplus/tc-05",
+   "to": "ce-req/ctl-user-access-control-req-01-05",
+   "relation": "tests"
+  },
+  {
+   "from": "ce-req/intro-responsibility",
+   "to": "ce-req/term-applicant",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-overview-01",
+   "to": "ce-req/term-sub-set",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-overview-01",
+   "to": "ce-req/term-scope",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-overview-02",
+   "to": "ce-req/term-sub-set",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-overview-05",
+   "to": "ce-req/term-devices",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-overview-05",
+   "to": "ce-req/term-software",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-overview-05",
+   "to": "ce-req/term-scope",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-overview-05-02",
+   "to": "ce-req/term-devices",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-overview-05-03",
+   "to": "ce-req/term-devices",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-home-working-01",
+   "to": "ce-req/term-devices",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-home-working-03",
+   "to": "ce-req/term-software-firewall",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-home-working-04",
+   "to": "ce-req/term-corporate-vpn",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-01",
+   "to": "ce-req/term-devices",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-01",
+   "to": "ce-req/term-scope",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-01",
+   "to": "ce-req/term-boundary-firewall",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-01",
+   "to": "ce-req/term-software-firewall",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-overview-06",
+   "to": "ce-req/term-devices",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-overview-06",
+   "to": "ce-req/term-scope",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-byod-01",
+   "to": "ce-req/term-organisational-data",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-byod-01",
+   "to": "ce-req/term-organisational-service",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-byod-01",
+   "to": "ce-req/term-devices",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-01",
+   "to": "ce-req/term-devices",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-01",
+   "to": "ce-req/term-scope",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-byod-02",
+   "to": "ce-req/term-mfa",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-overview-07",
+   "to": "ce-req/term-cloud-service",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-overview-07",
+   "to": "ce-req/term-scope",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-cloud-01",
+   "to": "ce-req/term-cloud-service",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-cloud-02",
+   "to": "ce-req/term-applicant",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-cloud-02",
+   "to": "ce-req/term-cloud-service",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-cloud-iaas",
+   "to": "ce-req/term-iaas",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-cloud-paas",
+   "to": "ce-req/term-paas",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-cloud-saas",
+   "to": "ce-req/term-saas",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/scope-cloud-03",
+   "to": "ce-req/term-cloud-service",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-03",
+   "to": "ce-req/term-software-firewall",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-03",
+   "to": "ce-req/term-devices",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02-01",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02-01",
+   "to": "ce-req/term-password-based-authentication",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-06",
+   "to": "ce-req/term-password-based-authentication",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-06-01",
+   "to": "ce-req/term-mfa",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-08",
+   "to": "ce-req/term-password-based-authentication",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02-02-01",
+   "to": "ce-req/term-mfa",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02-02-02",
+   "to": "ce-req/term-password-based-authentication",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01-03",
+   "to": "ce-req/term-software",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01-01",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01-02",
+   "to": "ce-req/term-password-based-authentication",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01-05",
+   "to": "ce-req/term-organisational-data",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01-05",
+   "to": "ce-req/term-organisational-service",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-02",
+   "to": "ce-req/term-mfa",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-02",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-05",
+   "to": "ce-req/term-password-based-authentication",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01-06",
+   "to": "ce-req/term-device-unlocking",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-02",
+   "to": "ce-req/term-devices",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-02",
+   "to": "ce-req/term-device-unlocking",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-03",
+   "to": "ce-req/term-device-unlocking",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-05",
+   "to": "ce-req/term-device-unlocking",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01",
+   "to": "ce-req/term-software",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01",
+   "to": "ce-req/term-scope",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "to": "ce-req/term-licensed-and-supported",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "to": "ce-req/term-software",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-01",
+   "to": "ce-req/term-devices",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-01",
+   "to": "ce-req/term-scope",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-01",
+   "to": "ce-req/term-malware",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-02",
+   "to": "ce-req/term-sub-set",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "to": "ce-req/term-vulnerability-fixes",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04-01",
+   "to": "ce-req/term-vulnerabilities",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04-02",
+   "to": "ce-req/term-vulnerabilities",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04-03",
+   "to": "ce-req/term-vulnerabilities",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01",
+   "to": "ce-req/term-organisational-data",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01",
+   "to": "ce-req/term-organisational-service",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01-05",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-05-01",
+   "to": "ce-req/term-mfa",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-03",
+   "to": "ce-req/term-mfa",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-07",
+   "to": "ce-req/term-password-based-authentication",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01-04",
+   "to": "ce-req/term-mfa",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01-04",
+   "to": "ce-req/term-cloud-service",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-03",
+   "to": "ce-req/term-software",
+   "relation": "uses_term"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-02-02",
+   "to": "ce-req/term-malware",
+   "relation": "uses_term"
+  }
+ ]
+}

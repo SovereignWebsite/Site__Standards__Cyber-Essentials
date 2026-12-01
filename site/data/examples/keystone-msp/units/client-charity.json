@@ -1,0 +1,15 @@
+{
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "client-charity",
+  "name": "A small charity (fictional client)",
+  "kind": "organisation",
+  "parent": null,
+  "owner_role": "Chair of trustees",
+  "scope": {
+    "status": "in-scope",
+    "certificate_scope": "cert-client-charity",
+    "boundary": "Whole organisation."
+  },
+  "controls": {},
+  "synthetic": true
+}

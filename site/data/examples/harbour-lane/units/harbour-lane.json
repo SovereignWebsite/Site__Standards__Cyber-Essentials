@@ -1,0 +1,28 @@
+{
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "harbour-lane",
+  "name": "Harbour Lane Studio Ltd (fictional)",
+  "kind": "organisation",
+  "parent": null,
+  "owner_role": "Managing director",
+  "scope": {
+    "status": "in-scope",
+    "certificate_scope": "cert-hl-whole",
+    "boundary": "The whole organisation except the guest Wi-Fi, which is separated and excluded.",
+    "accounts": {
+      "users": 40,
+      "administrators": 3
+    }
+  },
+  "controls": {},
+  "synthetic": true,
+  "certification": {
+    "ce": {
+      "id": "cert-hl-whole",
+      "certificate_number": null,
+      "scope_statement": "Whole organisation excluding guest wireless network",
+      "issued_on": "2026-02-10",
+      "expires_on": "2027-02-10"
+    }
+  }
+}

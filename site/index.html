@@ -2,106 +2,395 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cyber Essentials, as data</title>
-<meta name="description" content="The UK Cyber Essentials scheme as data, with tools for end users and consultants and five designs, worked fractally and forkable. Not an official IASME or NCSC site.">
-<meta property="og:type" content="website">
 <meta property="og:site_name" content="Cyber Essentials, as data">
 <meta property="og:locale" content="en_GB">
-<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/">
-<meta property="og:title" content="Cyber Essentials, as data">
-<meta property="og:description" content="The UK Cyber Essentials scheme as data, with tools for end users and consultants and five designs, worked fractally and forkable. Not an official IASME or NCSC site.">
-<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyber Essentials as data, for every unit</title>
+<meta name="description" content="An independent tool that turns UK Cyber Essentials into data and rolls every unit of an organisation up to one status board. See where an MSP&#x27;s certificate stops.">
+<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cyber Essentials as data, for every unit">
+<meta property="og:description" content="An independent tool that turns UK Cyber Essentials into data and rolls every unit of an organisation up to one status board. See where an MSP&#x27;s certificate stops.">
+<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/">
+<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:alt" content="Cyber Essentials as data, for every unit: an independent tool, not certification">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Cyber Essentials, as data">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cyber Essentials, as data">
-<meta name="twitter:description" content="The UK Cyber Essentials scheme as data, with tools for end users and consultants and five designs, worked fractally and forkable. Not an official IASME or NCSC site.">
+<meta name="twitter:title" content="Cyber Essentials as data, for every unit">
+<meta name="twitter:description" content="An independent tool that turns UK Cyber Essentials into data and rolls every unit of an organisation up to one status board. See where an MSP&#x27;s certificate stops.">
 <meta name="twitter:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
-<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<script src="/assets/ce-model.js"></script>
 <style>
-:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5d5c57;--accent:#2f6b4f;--line:#e4e1d8}
-@media (prefers-color-scheme:dark){:root{--bg:#141513;--fg:#ecebe6;--muted:#a8a69e;--accent:#7fc3a0;--line:#2c2d29}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
-main{max-width:44rem;margin:0 auto;padding:10vh 1rem 4rem}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem}
-.mark{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
-h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;margin:.4rem 0 1rem}
-p{color:var(--muted);margin:0 0 1rem}a{color:var(--accent)}
-footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
-/* The Sovereign Website credit on a customer's site: one small, muted control at the far top right that opens a
-   pop-up menu of the family links. Not a strip and not a menu bar: the site is about its owner (Dinis, 20 November
-   2026: "It needs to fundamentally be about the site and who is it about ... top right pop-up menu").
-   CSS only (details/summary), so no script and no CSP issue. It sits in the page's corner, above the owner's header;
-   a site whose own header uses that corner moves it with --family-top / --family-right.
-   To remove it, the owner sets one attribute: <html data-family-credit="off">. */
-.family-credit{--fam-fg:var(--family-fg,#5a5a5a);--fam-strong:var(--family-fg-strong,#111);--fam-bg:var(--family-bg,#fff);
-  position:absolute;top:var(--family-top,.4rem);right:var(--family-right,.75rem);z-index:50;font-size:.75rem;line-height:1.4}
-@media (prefers-color-scheme:dark){.family-credit{--fam-fg:var(--family-fg,#b5b5b5);--fam-strong:var(--family-fg-strong,#fff);--fam-bg:var(--family-bg,#1c1c1c)}}
-.family-credit summary{display:inline-flex;align-items:center;gap:.3rem;cursor:pointer;color:var(--fam-fg);list-style:none;min-height:24px;padding:.15rem .3rem;border-radius:4px}
-.family-credit summary::-webkit-details-marker{display:none}
-.family-credit summary::after{content:"";width:.35rem;height:.35rem;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg) translateY(-2px)}
-.family-credit summary:hover,.family-credit summary:focus-visible,.family-credit[open] summary{color:var(--fam-strong)}
-.family-credit ul{position:absolute;right:0;top:100%;margin:.25rem 0 0;padding:.35rem 0;list-style:none;min-width:11rem;
-  background:var(--fam-bg);border:1px solid rgba(127,127,127,.3);border-radius:6px;box-shadow:0 4px 16px rgba(0,0,0,.12)}
-.family-credit a{display:block;padding:.3rem .8rem;min-height:24px;color:var(--fam-fg);text-decoration:none}
-.family-credit a:hover,.family-credit a:focus-visible{color:var(--fam-strong);background:rgba(127,127,127,.1)}
-.family-credit .family-gap{border-bottom:1px solid rgba(127,127,127,.25);padding-bottom:.3rem;margin-bottom:.3rem}
-[data-family-credit="off"] .family-credit{display:none}
-@media print{.family-credit{display:none}}
-.top{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem;max-width:44rem;margin:0 auto;padding:2.2rem 1rem 0}
-.top .name{font-weight:600;color:var(--fg);text-decoration:none}
-.own{display:flex;gap:1rem;margin-left:auto;font-size:.95rem}
-.own a,.site-links a{color:var(--accent);font-weight:600}
-.site-links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-bottom:.8rem;font-size:.95rem}
-@media (max-width:40rem){.own{margin:0;width:100%}}
-h2{font-size:1.25rem;margin:2rem 0 .5rem}ol,ul.plain{color:var(--muted);padding-left:1.2rem}li{margin:.35rem 0}
-pre{background:rgba(127,127,127,.1);padding:.8rem 1rem;border-radius:6px;white-space:pre-wrap;font-size:.9rem;color:var(--fg)}
-code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
-@media (max-width:599px){footer,.family-credit,.family,.site-links{font-size:15px}}
+/* Design 1, Control room. Dark first; a lighter console when the system asks for light. */
+:root{
+  --bg:#0b0f14;--bg2:#10161e;--card:#141b24;--line:#243040;--fg:#e6edf3;--muted:#8b98a8;--accent:#5cc8ff;--accent-fg:#04121b;
+  --met:#3ddc84;--partial:#ffb547;--notmet:#ff5d5d;--unknown:#8a93a0;--na:#3a4452;
+  --warn-bg:#2b2208;--warn-fg:#ffd98a;--glow:0 0 0 1px rgba(92,200,255,.15),0 8px 30px rgba(0,0,0,.35);
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:light){:root{
+  --bg:#e8edf2;--bg2:#dfe6ee;--card:#ffffff;--line:#c4cfdb;--fg:#0e1620;--muted:#465566;--accent:#075a94;--accent-fg:#fff;
+  --met:#127a43;--partial:#965a00;--notmet:#b3261e;--unknown:#56606c;--na:#b9c3cd;
+  --warn-bg:#fff1cc;--warn-fg:#4d3800;--glow:0 1px 0 rgba(14,22,32,.08),0 10px 24px -12px rgba(10,40,70,.35);
+  --hdr-bg:#0f1a26;--hdr-fg:#eef4fa;--hdr-muted:#b4c2d1;--hdr-line:#24384d;
+}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 var(--sans)}
+a{color:var(--accent)}
+.w{max-width:1180px;margin:0 auto;padding:0 16px}
+.ind{background:var(--warn-bg);color:var(--warn-fg);border-bottom:1px solid var(--line);font-size:14px;padding:8px 0}
+.ind .w{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.ind b{font-family:var(--mono);font-size:14px;letter-spacing:.08em;border:1px solid currentColor;border-radius:4px;padding:0 5px}
+header.top{border-bottom:1px solid var(--line);background:var(--bg2);position:relative}
+header.top .bar{display:flex;gap:12px;align-items:center;min-height:60px}
+.brand{font:700 15px var(--mono);color:var(--fg);text-decoration:none;margin-right:auto;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.brand i{font-style:normal;color:var(--accent)}
+.brand span{color:var(--muted);font-weight:400}
+header nav{border-top:1px solid var(--line);overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+header nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-right:16px;display:inline-block;padding:10px 0;min-height:24px}
+header nav a:hover,header nav a:focus-visible{color:var(--fg);text-decoration:underline}
+.ways{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0 0 16px}
+.readout{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:0;font:14px/1.45 var(--mono)}
+.readout dt{color:var(--accent);font-weight:700}
+.readout dd{margin:0}
+.meters{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.meters li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;font-size:15px}
+.meters a{color:var(--fg)}
+.meters b{font:700 16px var(--mono);color:var(--accent);grid-row:1/3;grid-column:2}
+.meters .m{grid-column:1;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--accent) calc(var(--v)/24*100%),var(--bg2) 0)}
+.clocks{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:12px}
+.clocks li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:baseline}
+.clocks .days{font:700 30px/1 var(--mono);color:var(--fg)}
+.clocks .days small{font-size:14px;color:var(--muted);font-weight:400}
+.clocks .lbl{font-size:15px}.clocks .lbl span{display:block;color:var(--muted);font:14px var(--mono);white-space:nowrap}
+.clocks .tr{grid-column:1/-1;height:8px;border-radius:4px;background:var(--bg2);overflow:hidden}
+.clocks .tr i{display:block;height:100%;background:var(--accent)}
+.alert{border:2px solid var(--notmet);border-radius:12px;padding:12px 14px;background:var(--card)}
+.alert .sev{display:inline-block;font:700 14px var(--mono);letter-spacing:.08em;color:var(--card);background:var(--notmet);border-radius:4px;padding:2px 8px;margin-bottom:6px}
+.alert h4{margin:0 0 4px;font-size:17px}
+.alert ul{margin:6px 0 8px;padding-left:18px;font:14px/1.5 var(--mono)}
+.modes{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.mode{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center;text-decoration:none;color:var(--fg);background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--glow)}
+.mode:hover,.mode:focus-visible{border-color:var(--accent)}
+.mode .led{grid-row:1/5;width:18px;height:18px;border-radius:50%;background:var(--met);box-shadow:0 0 12px var(--met)}
+.mode .k{font:700 14px var(--mono);letter-spacing:.12em;color:var(--muted)}
+.mode strong{font-size:22px}
+.mode .r{font:600 14px var(--mono);color:var(--accent)}
+.mode .d{font-size:15px;color:var(--muted)}
+.route{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--bg2)}
+.route table{border-collapse:collapse;width:100%;font:14px/1.45 var(--mono)}
+.route th,.route td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.route th{color:var(--muted);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.route td:first-child{white-space:nowrap;font-weight:700}
+.route td:last-child{font-family:var(--sans);font-size:15px}
+.ways a{font:600 14px var(--mono);color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:12px 14px;text-decoration:none;min-height:44px}
+.ways a:hover{background:var(--accent);color:var(--accent-fg)}
+.hero{padding:28px 0 8px}
+.kicker{font:600 14px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(28px,5.2vw,52px);line-height:1.08;margin:8px 0 12px;letter-spacing:-.01em}
+.lede{color:var(--muted);font-size:18px;max-width:68ch;margin:0 0 18px}
+h2{font-size:22px;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 14px;font-size:15px}
+section.band{padding:26px 0}
+.switch{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:var(--glow)}
+.seg{display:inline-flex;border:1px solid var(--accent);border-radius:10px;overflow:hidden}
+.seg button{font:600 15px var(--sans);background:transparent;color:var(--accent);border:0;padding:10px 16px;cursor:pointer;min-height:44px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg)}
+.switch p{margin:0;flex:1 1 260px;color:var(--muted);font-size:15px}
+.switch p b{color:var(--fg)}
+.boards{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));margin-top:14px}
+.board{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:var(--glow);position:relative}
+.board.flip{animation:flip .5s ease}
+@keyframes flip{0%{transform:scale(.98);border-color:var(--accent)}100%{transform:none}}
+.board h3{margin:0 0 2px;font-size:16px}
+.board .meta{font:14px var(--mono);color:var(--muted);margin-bottom:10px}
+.lamp{display:flex;align-items:center;gap:8px;font:700 14px var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
+.lamp::before{content:"";width:12px;height:12px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor}
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.tile{border-radius:8px;padding:8px 2px 6px;text-align:center;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c)}
+.tile b{display:block;font:700 15px var(--mono)}
+.tile span{display:block;font:700 18px/1.1 var(--mono)}
+.c-met{--c:var(--met);color:var(--met)}.c-partial{--c:var(--partial);color:var(--partial)}.c-not-met{--c:var(--notmet);color:var(--notmet)}.c-unknown{--c:var(--unknown);color:var(--unknown)}.c-na{--c:var(--na);color:var(--muted)}
+.board .warn{margin:10px 0 0;font-size:14px;color:var(--warn-fg);background:var(--warn-bg);border-radius:8px;padding:6px 8px}
+.delta{margin-top:12px;font:14px var(--mono);color:var(--muted)}
+.delta b{color:var(--accent)}
+.grid2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--glow);min-width:0}
+.panel h3{margin:0 0 8px;font-size:17px}
+.heat{width:100%;border-collapse:separate;border-spacing:3px;font-size:14px;table-layout:fixed}
+.heat th{font:600 14px var(--mono);color:var(--muted);text-align:center}
+.heat th.u,.heat td.u{text-align:left;width:46%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.heat td.cell{height:22px;border-radius:4px;background:var(--c);opacity:.92}
+.heat td.cell.c-na{background:transparent;border:1px dashed var(--na)}
+.heat td.cell.inh{background-image:repeating-linear-gradient(135deg,transparent 0 4px,rgba(0,0,0,.22) 4px 6px)}
+.heat tr.grp td{padding-top:8px;font:700 14px var(--mono);color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+.heat tr.out td.u{color:var(--notmet)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--c);vertical-align:-2px;margin-right:4px}
+.flow{display:flex;flex-direction:column;gap:12px}
+.flow .row{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center}
+.flow .bar{grid-column:1/-1;height:12px;border-radius:6px;background:var(--bg2);overflow:hidden;display:flex}
+.flow .bar i{display:block;height:100%;background:var(--c)}
+.flow .row span{font:14px var(--mono);color:var(--muted)}
+.flow .row.bad strong{color:var(--notmet)}
+.ctl{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));counter-reset:c}
+.ctl a{display:block;text-decoration:none;color:var(--fg);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px}
+.ctl a:hover{border-color:var(--accent)}
+.ctl .n{font:700 28px var(--mono);color:var(--accent);line-height:1}
+.ctl small{display:block;color:var(--muted);font-size:14px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.vs div{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px;font-size:14.5px}
+.vs h4{margin:0 0 4px;font:700 14px var(--mono);color:var(--accent)}
+.big12{display:flex;gap:12px;align-items:center;margin-top:10px;font-size:14.5px;color:var(--muted)}
+.big12 b{font:700 44px var(--mono);color:var(--fg);line-height:1}
+.doors{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.door{display:block;text-decoration:none;color:var(--fg);background:var(--card);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:14px;padding:18px;box-shadow:var(--glow)}
+.door:hover{border-color:var(--accent)}
+.door .kicker{display:block;margin-bottom:6px}
+.door strong{font-size:20px;display:block;margin-bottom:4px}
+.door span{color:var(--muted)}
+.sys{list-style:none;padding:0;margin:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.sys a{display:flex;gap:10px;align-items:baseline;text-decoration:none;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.sys a:hover{border-color:var(--accent)}
+.sys code{font:14px var(--mono);color:var(--accent)}
+.sys span{color:var(--muted);font-size:14px;display:block}
+svg text{font-family:var(--sans)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:20px 0 34px;margin-top:20px}
+footer a{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.board.flip{animation:none}}
+@media (max-width:420px){.vs{grid-template-columns:1fr}}
+/* Daylight ops floor: a dark console strip over a pale dotted floor, lit tiles, ruled panels. */
+@media (prefers-color-scheme:light){
+  body{background-image:radial-gradient(rgba(14,40,70,.13) 1px,transparent 1.2px);background-size:18px 18px}
+  header.top{background:var(--hdr-bg);color:var(--hdr-fg);border-bottom:0}
+  header.top .brand{color:var(--hdr-fg)}
+  header.top .brand i{color:#7cc8ff}
+  header nav{border-top-color:var(--hdr-line)}
+  header nav a{color:var(--hdr-muted)}
+  header nav a:hover,header nav a:focus-visible{color:var(--hdr-fg)}
+  header.top :focus-visible{outline-color:#7cc8ff}
+  .panel,.board{border-top:4px solid var(--fg)}
+  .board{border-top-color:var(--c-top,var(--fg))}
+  .tile{background:var(--c);border-color:var(--c);color:#fff}
+  .tile.c-na{background:var(--card);color:var(--muted)}
+  .lamp::before{box-shadow:0 0 0 3px var(--card),0 0 0 4px currentColor}
+  .switch{background:var(--hdr-bg);border-color:var(--hdr-bg);color:var(--hdr-fg)}
+  .switch p{color:var(--hdr-muted)}.switch p b{color:var(--hdr-fg)}
+  .switch .seg{border-color:#7cc8ff}.switch .seg button{color:#7cc8ff}
+  .switch .seg button[aria-pressed="true"]{background:#7cc8ff;color:#06121c}
+  .delta{background:var(--hdr-bg);color:var(--hdr-muted);padding:10px 12px;border-radius:8px}
+  .delta b{color:#7cc8ff}
+  .mode{background:var(--hdr-bg);color:var(--hdr-fg);border-color:var(--hdr-bg)}
+  .mode .k,.mode .d{color:var(--hdr-muted)}.mode .r{color:#7cc8ff}
+  .route{background:var(--card)}
+}
+</style>
+<style>
+:root{color-scheme:light dark}
+.skip{position:absolute;left:-9999px;top:0;z-index:100;padding:10px 14px;background:var(--fg);color:var(--bg)}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.pk{position:static;flex:none}
+.pk>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1.5px solid currentColor;border-radius:999px;font:600 14px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;color:inherit}
+.pk>summary::-webkit-details-marker{display:none}
+.pk>summary::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.pk[open]>summary::after{transform:translateY(1px) rotate(-135deg)}
+.pk-panel{position:absolute;left:8px;right:8px;top:calc(100% + 6px);z-index:60;background:var(--card);color:var(--fg);border:1px solid var(--fg);border-radius:12px;padding:12px;box-shadow:0 18px 50px rgba(0,0,0,.35);max-height:80vh;overflow:auto;font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:left;letter-spacing:normal;text-transform:none}
+.pk-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px){.pk-panel ul{grid-template-columns:repeat(5,minmax(0,1fr))}.pk-panel{left:auto;width:min(900px,calc(100vw - 32px))}}
+.pk-panel a.pc{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--fg);padding:6px;border-radius:10px;border:2px solid transparent}
+.pk-panel a.pc[aria-current="page"]{border-color:var(--accent)}
+.pk-panel a.pc:hover{border-color:var(--muted)}
+.pk-panel img{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);display:block}
+.pk-panel .pn{font-weight:700;font-size:14px}.pk-panel .pi{color:var(--muted);font-size:14px}
+.pk-panel .pall{display:inline-block;margin-top:10px;color:var(--accent);font-weight:700;min-height:24px}
+@media print{.pk,.skip{display:none}}
 </style>
 </head>
+
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<details class="family-credit">
-  <summary>Sovereign Website</summary>
-  <ul>
-    <li><a href="/start/">Start here</a></li>
-    <li><a href="/agents/">Use with your AI</a></li>
-    <li class="family-gap"><a href="/admin/">How this site was made</a></li>
-    <li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li>
-    <li><a href="https://sovereignwebsite.org/">Principles</a></li>
-    <li><a href="https://sovereignwebsite.site/">Hosted</a></li>
-    <li><a href="https://hub.sovereignweb.site/">Hub</a></li>
-    <li><a href="https://agents.sovereignweb.site/">Agents</a></li>
-    <li><a href="https://vault.sovereignwebsite.site/">Vault</a></li>
-    <li><a href="https://agenticcells.ai/">AgentiCCells</a></li>
-    <li><a href="https://riskmandate.ai/">RiskMandate</a></li>
-    <li><a href="https://newsroom.sgit.ai/">Newsroom</a></li>
-  </ul>
-</details>
-<header class="top">
-  <a class="name" href="/">Cyber Essentials, as data</a>
-  <nav class="own" aria-label="This site">
-    <a href="/start/">Start here</a>
-    <a href="/agents/">Use with your AI</a>
-  </nav>
-</header>
+<aside aria-label="Independence notice"><div class="ind" role="note"><div class="w"><b>NOTICE</b><span><strong>Independent tool. Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone.</strong> Only a certification body can award Cyber Essentials.</span></div></div></aside>
+<header class="top"><div class="w bar"><a class="brand" href="/">CE<i>/</i>UNITS</a><details class="pk"><summary>Choose a design</summary><div class="pk-panel"><ul><li><a class="pc" href="/designs/1/" aria-current="page"><img src="/assets/designs/d1.webp" width="390" height="844" alt="Design 1, Control room: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">1. Control room (live)</span><span class="pi">Dark first. Both examples as live status boards, the certificate and estate views one switch apart.</span></a></li><li><a class="pc" href="/designs/2/"><img src="/assets/designs/d2.webp" width="390" height="844" alt="Design 2, Blueprint: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">2. Blueprint</span><span class="pi">A technical drawing: the estate drawn from data, the certificate boundary dashed in.</span></a></li><li><a class="pc" href="/designs/3/"><img src="/assets/designs/d3.webp" width="390" height="844" alt="Design 3, Ledger: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">3. Ledger</span><span class="pi">The spreadsheet the exercise really is: units by five controls, sortable, formulas showing.</span></a></li><li><a class="pc" href="/designs/4/"><img src="/assets/designs/d4.webp" width="390" height="844" alt="Design 4, Field guide: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">4. Field guide</span><span class="pi">Friendly and illustrated, for a small business owner: five controls as five plain steps.</span></a></li><li><a class="pc" href="/designs/5/"><img src="/assets/designs/d5.webp" width="390" height="844" alt="Design 5, Brief: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">5. Brief</span><span class="pi">Plain and printable, one column, for people in a hurry. The whole thing on one page.</span></a></li></ul><a class="pall" href="/designs/">All five, side by side</a></div></details></div>
+<nav aria-label="Main"><div class="w"><a href="/standard/">Standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">Consultants</a></div></nav></header>
 <main id="main">
-<div class="mark">cyber-essentials.standards.sovereignweb.site</div>
-<h1>Cyber Essentials, as data</h1>
-<p>The UK Cyber Essentials scheme as data, with tools for end users and consultants and five designs, worked fractally and forkable. Not an official IASME or NCSC site.</p>
-<p>This site was made by one request to the Sovereign Website pipeline. Its files, its history and its address are in a repository its owner controls, and can move anywhere.</p>
-<footer>
-<nav class="site-links" aria-label="About this site">
-  <a href="/start/">Start here</a>
-  <a href="/agents/">Use with your AI</a>
-  <a href="/admin/">How this site was made</a>
-  <a href="/policy/">How this site is governed</a>
-</nav>
-A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/Site__Standards__Cyber-Essentials">github.com/SovereignWebsite/Site__Standards__Cyber-Essentials</a>.</footer>
+<section class="hero"><div class="w">
+<div class="kicker">UK Cyber Essentials v3.3 · question set Danzell · from 27 April 2026</div>
+<h1>Every unit you run, on one status board.</h1>
+<p class="lede">Cyber Essentials, turned into data. Every team, site, shared service and client environment is a unit, and units roll up by the weakest link. Flip the switch: where does a certificate stop?</p>
+<nav class="ways" aria-label="About this site"><a href="/start/">Start here</a><a href="/agents/">Use with your AI</a><a href="/admin/">How it was made</a></nav>
+<div class="switch" role="group" aria-label="View">
+<span class="seg"><button type="button" id="v-cert" aria-pressed="true">Certificate view</button><button type="button" id="v-estate" aria-pressed="false">Estate view</button></span>
+<p id="v-note"><b>Certificate view.</b> Only units inside a certificate's scope count.</p>
+</div>
+<h2 class="vh">Status boards</h2>
+<div class="boards" id="boards" aria-live="polite"><p class="sub">Loading the two fictional examples...</p></div>
+<p class="delta" id="delta" role="status"></p>
+</div></section>
+
+<section class="band"><div class="w grid2">
+<div class="panel">
+<h3>Unit heat map</h3>
+<p class="sub">Every unit in both fictional examples against the five controls, in the current view. Hatched cells are inherited from a shared service or an MSP.</p>
+<table class="heat" id="heat"><caption class="vh" style="position:absolute;left:-9999px">Status of each unit for each control</caption></table>
+<div class="legend"><span><i style="--c:var(--met)"></i>met</span><span><i style="--c:var(--partial)"></i>partial</span><span><i style="--c:var(--notmet)"></i>not met</span><span><i style="--c:var(--unknown)"></i>unknown</span><span><i style="--c:var(--met);background-image:repeating-linear-gradient(135deg,transparent 0 4px,rgba(0,0,0,.3) 4px 6px)"></i>inherited</span></div>
+</div>
+<div class="panel">
+<h3>Where controls come from</h3>
+<p class="sub">Controls one unit hands to others. A provider outside any certificate is the MSP question in one line.</p>
+<div class="flow" id="flow"></div>
+<h3 style="margin-top:18px">The fractal rule</h3>
+<svg viewBox="0 0 360 150" role="img" aria-labelledby="fr-t" style="width:100%">
+<title id="fr-t">Three units each carry five statuses up to their parent, which keeps the weakest</title>
+<g fill="none" stroke="var(--line)" stroke-width="2"><path d="M60 110 L170 42"/><path d="M180 110 L180 42"/><path d="M300 110 L190 42"/></g>
+<rect x="110" y="10" width="140" height="34" rx="8" fill="var(--bg2)" stroke="var(--fg)"/>
+<g transform="translate(122 20)"><rect width="18" height="14" rx="3" fill="var(--met)"/><rect x="24" width="18" height="14" rx="3" fill="var(--partial)"/><rect x="48" width="18" height="14" rx="3" fill="var(--met)"/><rect x="72" width="18" height="14" rx="3" fill="var(--notmet)"/><rect x="96" width="18" height="14" rx="3" fill="var(--met)"/></g>
+<g font-size="16" fill="var(--muted)" text-anchor="middle"><text x="60" y="146">team</text><text x="180" y="146">site</text><text x="300" y="146">shared service</text></g>
+<g transform="translate(14 112)"><rect width="16" height="14" rx="3" fill="var(--met)"/><rect x="19" width="16" height="14" rx="3" fill="var(--met)"/><rect x="38" width="16" height="14" rx="3" fill="var(--met)"/><rect x="57" width="16" height="14" rx="3" fill="var(--notmet)"/><rect x="76" width="16" height="14" rx="3" fill="var(--met)"/></g>
+<g transform="translate(134 112)"><rect width="16" height="14" rx="3" fill="var(--met)"/><rect x="19" width="16" height="14" rx="3" fill="var(--partial)"/><rect x="38" width="16" height="14" rx="3" fill="var(--met)"/><rect x="57" width="16" height="14" rx="3" fill="var(--met)"/><rect x="76" width="16" height="14" rx="3" fill="var(--met)"/></g>
+<g transform="translate(254 112)"><rect width="16" height="14" rx="3" fill="var(--met)"/><rect x="19" width="16" height="14" rx="3" fill="var(--met)"/><rect x="38" width="16" height="14" rx="3" fill="var(--met)"/><rect x="57" width="16" height="14" rx="3" fill="var(--met)"/><rect x="76" width="16" height="14" rx="3" fill="var(--met)"/></g>
+<text x="180" y="80" text-anchor="middle" font-size="16" fill="var(--muted)">the parent keeps the weakest of each</text>
+</svg>
+<p class="sub" style="margin:4px 0 0">A unit's status is a finding about your own data. "Ready to apply" is not a pass. <a href="/fractal/">The fractal model in full</a>.</p>
+</div>
+</div></section>
+
+<section class="band"><div class="w grid2">
+<div class="panel">
+<h3>Scheme readout</h3>
+<dl class="readout">
+<dt>STANDARD</dt><dd>NCSC Requirements for IT Infrastructure v3.3</dd>
+<dt>QUESTIONS</dt><dd>Danzell, in use from 27 April 2026</dd>
+<dt>LEVEL CE</dt><dd>verified self-assessment of a declared scope, reviewed by a certification body</dd>
+<dt>LEVEL CE+</dt><dd>same scope, plus a hands-on technical audit by an assessor (test spec v3.2)</dd>
+<dt>VALIDITY</dt><dd>12 months, then recertify</dd>
+</dl>
+<h3 style="margin-top:16px">Requirements load, per control</h3>
+<ul class="meters">
+<li><a href="/standard/firewalls.html">Firewalls</a><span class="m" style="--v:10"></span><b>10</b></li>
+<li><a href="/standard/secure-configuration.html">Secure configuration</a><span class="m" style="--v:13"></span><b>13</b></li>
+<li><a href="/standard/security-update-management.html">Security updates</a><span class="m" style="--v:9"></span><b>9</b></li>
+<li><a href="/standard/user-access-control.html">User access control</a><span class="m" style="--v:24"></span><b>24</b></li>
+<li><a href="/standard/malware-protection.html">Malware protection</a><span class="m" style="--v:9"></span><b>9</b></li>
+</ul>
+</div>
+<div class="panel">
+<h3>Certificate clocks</h3>
+<p class="sub">Every certificate in the two examples, counting down to expiry from today. The countdown is computed in your browser from the units files.</p>
+<ul class="clocks" id="clocks"></ul>
+<div class="alert" id="alert" role="note"><p class="sub">Checking the estate...</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="w">
+<h2>Mode select</h2>
+<p class="sub">One site, the same data and tools. Pick the seat you are in.</p>
+<div class="modes">
+<a class="mode" href="/fork/"><span class="led" aria-hidden="true"></span><span class="k">MODE 1</span><strong>Own organisation</strong><span class="r" id="mode1">one root, many units</span><span class="d">Fork privately, draw your units, answer per unit, fix the weakest first.</span></a>
+<a class="mode" href="/consultants/"><span class="led" aria-hidden="true"></span><span class="k">MODE 2</span><strong>Portfolio</strong><span class="r" id="mode2">many roots, with consent</span><span class="d">Each client keeps its own fork; you see the roll-ups side by side.</span></a>
+</div>
+</div></section>
+
+<section class="band"><div class="w">
+<h2>Routing table</h2>
+<div class="route"><table>
+<caption class="vh">Pages of the site</caption>
+<thead><tr><th scope="col">Path</th><th scope="col">Destination</th></tr></thead>
+<tbody>
+<tr><td><a href="/standard/">/standard/</a></td><td>The standard as data: every requirement, scope rule and term</td></tr>
+<tr><td><a href="/scope/">/scope/</a></td><td>Scope, and the MSP question in full</td></tr>
+<tr><td><a href="/fractal/">/fractal/</a></td><td>The fractal model, both examples as trees</td></tr>
+<tr><td><a href="/tools/">/tools/</a></td><td>Readiness check, evidence, renewals, agent with consent</td></tr>
+<tr><td><a href="/fork/">/fork/</a></td><td>Start your own, private fork</td></tr>
+<tr><td><a href="/consultants/">/consultants/</a></td><td>For consultants and assessors</td></tr>
+<tr><td><a href="/studio/">/studio/</a></td><td>The explainer film</td></tr>
+<tr><td><a href="/admin/">/admin/</a></td><td>How it was made: sources, decisions, spend</td></tr>
+</tbody></table></div>
+</div></section>
 </main>
+<footer><div class="w"><p><a href="/start/">Start here</a> · <a href="/agents/">Use with your AI</a> · <a href="/admin/">How it was made</a> · <a href="/studio/">Film</a></p><p><strong>Independent tool. Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone.</strong> Only a certification body can award Cyber Essentials. Harbour Lane Studio and Keystone Managed IT are fictional.</p><p>Official text is quoted from NCSC publications under the Open Government Licence v3.0, with each source and the date it was read. No cookies, no tracking, no third-party scripts. <a href="/designs/">Five designs</a> · <a href="/admin/sources.html">Sources</a></p></div></footer>
+<script>
+(function(){
+  var SHORT={"firewalls":"FW","secure-configuration":"SC","security-update-management":"SU","user-access-control":"UA","malware-protection":"MP"};
+  var WORD={"met":"\u2713","partial":"\u25D0","not-met":"\u2715","unknown":"?"};
+  var ROOTS=[["harbour-lane",0],["keystone",1],["client-dental",1],["client-charity",1],["client-architects",1]];
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function cls(s){return s?"c-"+s:"c-na";}
+  CE.load(["/data/examples/harbour-lane/units.json","/data/examples/keystone-msp/units.json"]).then(function(r){
+    var idx=[CE.index(r[0]),CE.index(r[1])], last=null;
+    function boards(estate){
+      return ROOTS.map(function(p){
+        var u=idx[p[1]], n=CE.rollup(u,p[0],estate), all=Object.keys(u).filter(function(k){return k===p[0]||k.indexOf(p[0]+"/")===0;});
+        var ex=n.excluded.length, out=all.filter(function(k){return u[k].scope.status==="out-of-scope"&&u[k].kind!=="excluded";}).length;
+        return {id:p[0],n:n,meta:all.length+" units"+(ex?" · "+ex+" excluded":"")+(out?" · "+out+" outside certificate":"")};
+      });
+    }
+    function draw(estate){
+      var b=boards(estate), prev=last;
+      document.getElementById("boards").innerHTML=b.map(function(x,i){
+        var n=x.n, changed=prev&&JSON.stringify(prev[i].n.controls)!==JSON.stringify(n.controls);
+        return '<article class="board'+(changed?" flip":"")+'"><h3>'+esc(n.name)+'</h3><div class="meta">'+esc(x.meta)+'</div>'+
+          '<div class="lamp '+(n.ready?"c-met":"c-not-met")+'">'+(n.ready?"ready to apply":"not ready yet")+'</div>'+
+          '<div class="tiles">'+CE.CONTROLS.map(function(c){var s=n.controls[c];return '<div class="tile '+cls(s)+'" title="'+esc(CE.LABELS[c]+": "+(s||"n/a"))+'"><b>'+SHORT[c]+'</b><span aria-hidden="true">'+(WORD[s]||"-")+'</span><span class="vh">'+(s?s.replace("-"," "):"not applicable")+'</span></div>';}).join("")+'</div>'+
+          (n.warnings.length?'<p class="warn">'+n.warnings.length+' warning'+(n.warnings.length>1?"s":"")+': '+esc(n.warnings[0])+'</p>':"")+'</article>';
+      }).join("");
+      var c=boards(false), e=boards(true), diff=0, which=[];
+      c.forEach(function(x,i){var d=CE.CONTROLS.filter(function(k){return x.n.controls[k]!==e[i].n.controls[k];}).length; if(d){diff+=d;which.push(x.n.name);}});
+      document.getElementById("delta").innerHTML="&gt; estate view changes <b>"+diff+"</b> control status"+(diff===1?"":"es")+" on <b>"+which.length+"</b> board"+(which.length===1?"":"s")+": "+esc(which.join(", "))+". Everything else is identical.";
+      document.getElementById("v-cert").setAttribute("aria-pressed",String(!estate));
+      document.getElementById("v-estate").setAttribute("aria-pressed",String(estate));
+      document.getElementById("v-note").innerHTML=estate?"<b>Estate view.</b> Every unit that can reach the data counts, certified or not. Keystone's delivery estate now pulls it down.":"<b>Certificate view.</b> Only units inside a certificate's scope count. Keystone looks ready; its clients already show the gap.";
+      heat(estate); last=b;
+    }
+    function heat(estate){
+      var rows='<thead><tr><th class="u" scope="col">Unit</th>'+CE.CONTROLS.map(function(c){return '<th scope="col" title="'+CE.LABELS[c]+'">'+SHORT[c]+'</th>';}).join("")+'</tr></thead><tbody>';
+      [["Harbour Lane",0],["Keystone and clients",1]].forEach(function(g){
+        var u=idx[g[1]]; rows+='<tr class="grp"><td colspan="6">'+g[0]+'</td></tr>';
+        Object.keys(u).sort().forEach(function(k){
+          if(!u[k].parent) return;
+          var n=CE.rollup(u,k,estate), out=u[k].scope.status==="out-of-scope";
+          rows+='<tr class="'+(out?"out":"")+'"><td class="u" title="'+esc(k)+'">'+esc(u[k].name)+(out?" *":"")+'</td>'+CE.CONTROLS.map(function(c){
+            var s=u[k].kind==="excluded"?null:n.controls[c], inh=n.own[c]&&n.own[c].provider!==k;
+            return '<td class="cell '+cls(s)+(inh?" inh":"")+'" title="'+esc(CE.LABELS[c]+": "+(s||"not applicable")+(inh?" (from "+n.own[c].provider+")":""))+'"><span class="vh" style="position:absolute;left:-9999px">'+(s||"n/a")+'</span></td>';}).join("")+'</tr>';
+        });
+      });
+      document.getElementById("heat").innerHTML=rows+'</tbody>';
+    }
+    // providers
+    var prov={};
+    [0,1].forEach(function(g){var u=idx[g];Object.keys(u).forEach(function(k){CE.CONTROLS.forEach(function(c){var v=(u[k].controls||{})[c];
+      if(v&&v.inherits_from){var p=v.inherits_from, s=CE.effective(u,p,c).status; prov[p]=prov[p]||{name:u[p].name,cert:!!(u[p].scope&&u[p].scope.certificate_scope&&u[p].scope.status==="in-scope"),units:{},n:0,s:{}}; prov[p].units[k]=1; prov[p].n++; prov[p].s[s]=(prov[p].s[s]||0)+1;}});});});
+    document.getElementById("flow").innerHTML=Object.keys(prov).map(function(p){var x=prov[p], nu=Object.keys(x.units).length;
+      return '<div class="row'+(x.cert?"":" bad")+'"><strong>'+esc(x.name)+'</strong><span>'+(x.cert?"in a certificate":"in no certificate")+'</span><div class="bar" aria-hidden="true">'+
+        ["met","partial","unknown","not-met"].map(function(s){return x.s[s]?'<i class="c-'+s+'" style="width:'+(100*x.s[s]/x.n)+'%"></i>':"";}).join("")+'</div><span style="grid-column:1/-1">'+x.n+' control links to '+nu+' units: '+["met","partial","unknown","not-met"].filter(function(s){return x.s[s];}).map(function(s){return x.s[s]+" "+s.replace("-"," ");}).join(", ")+'</span></div>';}).join("");
+
+    // certificate clocks
+    var today=new Date(), cl=[];
+    [0,1].forEach(function(g){var u=idx[g];Object.keys(u).forEach(function(k){var c=u[k].certification||{};Object.keys(c).forEach(function(t){var x=c[t];if(!x||!x.expires_on)return;
+      var exp=new Date(x.expires_on+"T00:00:00Z"), iss=new Date((x.issued_on||x.expires_on)+"T00:00:00Z"), days=Math.ceil((exp-today)/864e5), span=Math.max(1,(exp-iss)/864e5);
+      var root=k.split("/")[0]; cl.push({who:u[root].name+(k!==root?", "+u[k].name:""),lvl:t==="ce"?"CE":"CE+",exp:x.expires_on,days:days,pct:Math.min(100,Math.max(0,100*(today-iss)/864e5/span))});});});});
+    cl.sort(function(a,b){return a.days-b.days;});
+    document.getElementById("clocks").innerHTML=cl.map(function(c){return '<li><span class="lbl">'+esc(c.who.replace(" (fictional)",""))+'<span>'+c.lvl+' · expires '+c.exp+'</span></span><span class="days">'+(c.days>=0?c.days:"0")+' <small>'+(c.days>=0?"days left":"expired")+'</small></span><span class="tr" aria-hidden="true"><i style="width:'+c.pct.toFixed(0)+'%"></i></span></li>';}).join("");
+    // estate alert: units outside any certificate that give controls to others
+    var al=[];
+    [0,1].forEach(function(g){var u=idx[g];Object.keys(u).forEach(function(k){var x=u[k];if(x.scope.status!=="out-of-scope"||x.kind==="excluded"||!(x.delivers_to||[]).length)return;
+      var n=CE.rollup(u,k,true), bad=CE.CONTROLS.filter(function(c){return n.controls[c]&&n.controls[c]!=="met";});
+      var links=x.delivers_to.reduce(function(a,t){return a+CE.CONTROLS.filter(function(c){var v=(u[t].controls||{})[c];return v&&v.inherits_from===k;}).length;},0);
+      al.push('<span class="sev">ALERT</span><h4>'+esc(x.name)+' is in no certificate</h4><ul><li>feeds '+links+' control links to '+x.delivers_to.length+' client units</li>'+bad.map(function(c){return "<li>"+esc(CE.LABELS[c].toLowerCase())+": "+n.controls[c].replace("-"," ")+"</li>";}).join("")+'</ul><p style="margin:0;font-size:15px">An MSP certificate may cover only corporate IT. The public sources do not settle this; ask for the scope text. <a href="/scope/">The MSP question in full</a>.</p>');});});
+    document.getElementById("alert").innerHTML=al.join("")||'<p class="sub">No uncertified provider found.</p>';
+    var n1=Object.keys(idx[0]).length, n2=CE.roots(idx[1]).length;
+    document.getElementById("mode1").textContent="example: 1 root, "+n1+" units";
+    document.getElementById("mode2").textContent="example: "+n2+" roots in one view";
+    document.getElementById("v-cert").onclick=function(){draw(false);};
+    document.getElementById("v-estate").onclick=function(){draw(true);};
+    draw(false);
+  }).catch(function(){document.getElementById("boards").innerHTML='<p class="sub">The example data did not load. It lives at /data/examples/.</p>';});
+})();
+</script>
 </body>
 </html>

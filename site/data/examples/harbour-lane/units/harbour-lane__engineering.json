@@ -1,0 +1,61 @@
+{
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "harbour-lane/engineering",
+  "name": "Engineering",
+  "kind": "team",
+  "parent": "harbour-lane",
+  "owner_role": "Engineering lead",
+  "scope": {
+    "status": "in-scope",
+    "certificate_scope": "cert-hl-whole",
+    "boundary": "Engineering: its people, devices and the cloud services it chose.",
+    "assets": {
+      "end_user_devices": [
+        {
+          "kind": "laptop",
+          "os": "Ubuntu 24.04 LTS",
+          "count": 5,
+          "licensed_and_supported": true,
+          "managed_by": null
+        }
+      ],
+      "cloud_services": [
+        {
+          "name": "Cloud hosting (IaaS)",
+          "model": "IaaS",
+          "admin_mfa": true,
+          "user_mfa": true
+        }
+      ]
+    },
+    "home_workers": 5,
+    "byod": false
+  },
+  "controls": {
+    "firewalls": {
+      "status": "met",
+      "inherits_from": "harbour-lane/it-platform"
+    },
+    "secure-configuration": {
+      "status": "partial",
+      "findings": [
+        "Laptops are managed by the team, not the platform. Two of five have an evidence export."
+      ]
+    },
+    "security-update-management": {
+      "status": "met",
+      "inherits_from": "harbour-lane/it-platform"
+    },
+    "user-access-control": {
+      "status": "met",
+      "inherits_from": "harbour-lane/it-platform"
+    },
+    "malware-protection": {
+      "status": "unknown",
+      "findings": [
+        "No record yet of how Linux laptops meet malware protection."
+      ]
+    }
+  },
+  "synthetic": true
+}

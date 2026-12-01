@@ -1,0 +1,138 @@
+{
+  "contract_version": "studio/scenes/v1",
+  "id": "explainer",
+  "version": "v1",
+  "title": "Cyber Essentials, unit by unit",
+  "status": "building",
+  "format": {
+    "width": 1280,
+    "height": 720
+  },
+  "theme": "ledger",
+  "ai_label": "Voice made by AI (ElevenLabs premade voice). Pictures drawn as code. Independent tool, not certification.",
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "preset": "premade, chosen from the provider's own list",
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "name": "Daniel - Steady Broadcaster",
+    "category": "premade"
+  },
+  "scenes": [
+    {
+      "id": "s01-title",
+      "kind": "title",
+      "seconds": 11,
+      "lead": 0.4,
+      "tail": 0.6,
+      "on_screen": [
+        "Cyber Essentials",
+        "unit by unit"
+      ],
+      "narration": "Cyber Essentials is the UK government's baseline for keeping out the most common cyber attacks. Here is what it is, and what to do.",
+      "sources": [
+        "https://www.ncsc.gov.uk/cyberessentials/overview"
+      ],
+      "audio": "audio/s01.mp3",
+      "audio_seconds": 9.29
+    },
+    {
+      "id": "s02-five",
+      "kind": "controls",
+      "seconds": 13,
+      "lead": 0.3,
+      "tail": 0.5,
+      "on_screen": [
+        "Five technical controls"
+      ],
+      "narration": "It asks for five technical controls. Firewalls. Secure configuration. Security update management. User access control. And malware protection.",
+      "sources": [
+        "https://www.ncsc.gov.uk/cyberessentials/resources"
+      ],
+      "audio": "audio/s02.mp3",
+      "audio_seconds": 11.84
+    },
+    {
+      "id": "s03-levels",
+      "kind": "levels",
+      "seconds": 17,
+      "lead": 0.3,
+      "tail": 0.5,
+      "on_screen": [
+        "Cyber Essentials: you answer the questions",
+        "Cyber Essentials Plus: an assessor tests",
+        "Renew every 12 months"
+      ],
+      "narration": "With Cyber Essentials, you answer a set of questions and a certification body checks your answers. With Cyber Essentials Plus, an assessor also tests your systems. Either way, you renew every twelve months.",
+      "sources": [
+        "https://www.ncsc.gov.uk/cyberessentials/overview",
+        "https://www.gov.uk/government/publications/ppn-014-cyber-essentials-scheme/ppn-014-cyber-essentials-scheme-html"
+      ],
+      "audio": "audio/s03.mp3",
+      "audio_seconds": 16.11
+    },
+    {
+      "id": "s04-units",
+      "kind": "units",
+      "seconds": 19,
+      "lead": 0.3,
+      "tail": 0.5,
+      "on_screen": [
+        "Every organisation is made of units"
+      ],
+      "narration": "Every organisation, even a small one, is made of units. A team, a site, a shared IT platform. Give each unit its own scope and its own evidence, and roll them up. The whole is only as strong as its weakest unit.",
+      "sources": [],
+      "audio": "audio/s04.mp3",
+      "audio_seconds": 17.83
+    },
+    {
+      "id": "s05-msp",
+      "kind": "msp",
+      "seconds": 19,
+      "lead": 0.3,
+      "tail": 0.5,
+      "on_screen": [
+        "Is the delivery estate in scope?"
+      ],
+      "narration": "If a managed service provider runs your IT, ask what its certificate covers. Its own staff laptops? Or also the tools and accounts it uses to reach your systems? The certificate's scope tells you. If it is not clear, ask.",
+      "sources": [
+        "https://www.ncsc.gov.uk/information/cyber-essentials-supply-chain-playbook"
+      ],
+      "audio": "audio/s05.mp3",
+      "audio_seconds": 17.93
+    },
+    {
+      "id": "s06-do",
+      "kind": "steps",
+      "seconds": 19,
+      "lead": 0.3,
+      "tail": 0.5,
+      "on_screen": [
+        "1 Draw your units",
+        "2 Set the scope",
+        "3 Answer and fix",
+        "4 Apply to a certification body",
+        "5 Keep it current"
+      ],
+      "narration": "What to do. Draw your units. Set the scope of each one. Answer the questions and fix the weakest unit first. When your own data says you are ready, apply to a certification body. Then keep it current all year.",
+      "sources": [],
+      "audio": "audio/s06.mp3",
+      "audio_seconds": 18.11
+    },
+    {
+      "id": "s07-end",
+      "kind": "end",
+      "seconds": 11,
+      "lead": 0.3,
+      "tail": 1.0,
+      "on_screen": [
+        "cyber-essentials.standards.sovereignweb.site",
+        "Independent tool. Not certification."
+      ],
+      "narration": "Fork the tool, keep your data in your own fork, and start. This is an independent tool. It does not certify anyone.",
+      "sources": [],
+      "audio": "audio/s07.mp3",
+      "audio_seconds": 9.06
+    }
+  ]
+}

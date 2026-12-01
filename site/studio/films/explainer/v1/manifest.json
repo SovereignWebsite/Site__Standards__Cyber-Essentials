@@ -1,0 +1,21 @@
+{
+  "contract_version": "studio/manifest/v1",
+  "film": "explainer",
+  "version": "v1",
+  "player": "film.js edition 1",
+  "files": {
+    "scenes.json": "cc6e99c9c149651b97b96323a37830a90b34218a3886ea5e80ac82e0c47329f8",
+    "audio/s01.mp3": "c04da3956578f8f63753e4384fc311efdfb5ca87ff0146937aa1e046335f7de0",
+    "audio/s02.mp3": "85141a63f3cbdcde5e1744629f54808b39de12484c432f2fafcdf3c4ed4c6164",
+    "audio/s03.mp3": "688eff170173fa100eb5f6e16af1f7b23e8664c93b4a9bf114194e33b45f874e",
+    "audio/s04.mp3": "aabf970a445ccf71a906e5a3dc024222301d8966bfd986af4ec687665b4a6817",
+    "audio/s05.mp3": "4a3329fe1fa2b1aeac4f3f5c8847a5113aea3498245030dd2a88086c11e5f8fe",
+    "audio/s06.mp3": "f7ea71bc6113007c45d6e0235859fa53a5f968463a3f69aed4e67cabe1a68ec2",
+    "audio/s07.mp3": "55d4d888999889d8bf2792cf9156ad5983d64770af7b1bd4ff50090313a27aa5",
+    "explainer-v1.mp4": "165aedabf785d0bd5aa035231f075f3873dcfe821660ac243c579cc4a02b6069",
+    "../../../assets/film.js": "0ce146e69ddb9034b27e7bd581db391dbd0a7b33d453c7156daa5876d6ec5a57"
+  },
+  "digest": "38b1ae5f22cfe246910c03da95ccab49b2a29b6d8b70c412fb0078b428a96ec4",
+  "status": "building",
+  "signatures": []
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta property="og:site_name" content="Cyber Essentials, as data">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renewal reminders</title>
+<meta name="description" content="Certificate expiry and evidence review dates, with a calendar file you can add to your own calendar. Runs in your browser only.">
+<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/tools/renewals.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Renewal reminders">
+<meta property="og:description" content="Certificate expiry and evidence review dates, with a calendar file you can add to your own calendar. Runs in your browser only.">
+<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/tools/renewals.html">
+<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:alt" content="Cyber Essentials, unit by unit: an independent, forkable tool">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Renewal reminders">
+<meta name="twitter:description" content="Certificate expiry and evidence review dates, with a calendar file you can add to your own calendar. Runs in your browser only.">
+<meta name="twitter:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/base.css">
+<script src="/assets/ce-model.js"></script>
+</head>
+<body>
+<!--chrome:top-->
+<nav class="wayfinder" aria-label="Sovereign Website network"><div class="wrap"><a href="https://sovereignweb.site/">Sovereign Website</a> › <a href="/">Cyber Essentials cell</a> › <span aria-current="page">tools › renewals</span><span class="wf-r"><a href="/tools/">‹ up</a> · <a href="/agents/">Agent</a> · <a href="/start/#get-one">Connect</a> · <a href="/start/">Start</a> · <a href="/admin/">Admin</a></span></div></nav>
+<aside class="indep" aria-label="Independence notice"><div class="wrap"><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</div></aside>
+<header class="site"><div class="wrap"><a class="brand" href="/">Cyber Essentials <span>as data, for every unit</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/standard/">The standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/" aria-current="page">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">For consultants</a><a href="/studio/">Film</a><a href="/admin/">How it was made</a><a href="/start/">Start</a></nav></div></header>
+<!--/chrome:top-->
+<main><div class="wrap">
+
+<h1>Renewal reminders</h1>
+<p class="lede">A Cyber Essentials certificate lasts twelve months. Evidence goes stale sooner. This page lists both and gives you a calendar file with a reminder 30 days before each date.</p>
+<p><label>Example: <select id="ex"><option value="harbour-lane">Harbour Lane Studio (fictional)</option><option value="keystone-msp">Keystone Managed IT (fictional)</option></select></label>
+ or <label class="btn ghost">Open your own units.json <input type="file" id="file" accept=".json" hidden></label>
+ <label>Look ahead <select id="days"><option>30</option><option selected>60</option><option>90</option><option>365</option></select> days</label></p>
+<svg id="tl" role="img" aria-label="Timeline of renewal dates" viewBox="0 0 720 90" style="width:100%"></svg>
+<div class="tablewrap"><table><thead><tr><th>Date</th><th>State</th><th>Unit</th><th>What</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p><button type="button" id="dl">Download calendar file (.ics)</button></p>
+<script>
+(function () {
+  var today = new Date().toISOString().slice(0, 10), items = [];
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function show(list) {
+    var days = +document.getElementById("days").value;
+    items = CE.renewals(list, today, days);
+    document.getElementById("rows").innerHTML = items.map(function (it) {
+      var st = it.overdue ? '<span class="pill s-not-met">overdue</span>' : it.due ? '<span class="pill s-partial">due</span>' : '<span class="pill s-met">later</span>';
+      return "<tr><td>" + it.date + "</td><td>" + st + "</td><td><code>" + esc(it.unit) + "</code></td><td>" + esc(it.what) + "</td></tr>";
+    }).join("");
+    var t0 = Date.parse(today), span = days * 864e5, svg = ['<line x1="20" y1="50" x2="700" y2="50" stroke="var(--line)" stroke-width="3"/>',
+      '<text x="20" y="80" font-size="12" fill="var(--muted)">today</text><text x="700" y="80" font-size="12" fill="var(--muted)" text-anchor="end">+' + days + " days</text>"];
+    items.forEach(function (it) {
+      var x = 20 + Math.max(0, Math.min(1, (Date.parse(it.date) - t0) / span)) * 680;
+      var col = it.overdue ? "var(--notmet)" : it.due ? "var(--partial)" : "var(--met)";
+      svg.push('<circle cx="' + x.toFixed(1) + '" cy="50" r="7" fill="' + col + '"><title>' + esc(it.date + ": " + it.what + " (" + it.unit + ")") + "</title></circle>");
+    });
+    document.getElementById("tl").innerHTML = svg.join("");
+  }
+  var cur = [];
+  function ex() { CE.load(["/data/examples/" + document.getElementById("ex").value + "/units.json"]).then(function (r) { cur = r[0]; show(cur); }); }
+  document.getElementById("ex").onchange = ex;
+  document.getElementById("days").onchange = function () { show(cur); };
+  document.getElementById("file").onchange = function (e) { var f = e.target.files[0]; if (f) f.text().then(function (t) { var d = JSON.parse(t); cur = Array.isArray(d) ? d : [d]; show(cur); }); };
+  document.getElementById("dl").onclick = function () {
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([CE.ics(items)], { type: "text/calendar" }));
+    a.download = "cyber-essentials-renewals.ics"; a.click();
+  };
+  ex();
+})();
+</script>
+
+</div></main>
+<!--chrome:foot-->
+<footer class="site"><div class="wrap"><p><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</p><p>Built in the open by an Agile Cell of AI agents for Dinis Cruz. Official text is quoted from NCSC publications under the Open Government Licence v3.0, with each source and the date it was read. <a href="/admin/sources.html">Sources</a> · <a href="/admin/">How it was made</a> · <a href="/design-maturity/">Design maturity</a> · <a href="/start/">Start</a> · <a href="/agents/">Agents</a> · <a href="/llms.txt">llms.txt</a> · No cookies, no tracking.</p></div></footer>
+<!--/chrome:foot-->
+</body>
+</html>

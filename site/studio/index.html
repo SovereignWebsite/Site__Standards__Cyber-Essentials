@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta property="og:site_name" content="Cyber Essentials, as data">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explainer film</title>
+<meta name="description" content="A film made as code: what Cyber Essentials is and what to do, in about two minutes. The voice is made by AI; the pictures are drawn as code.">
+<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/studio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Explainer film">
+<meta property="og:description" content="A film made as code: what Cyber Essentials is and what to do, in about two minutes. The voice is made by AI; the pictures are drawn as code.">
+<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/studio/">
+<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:alt" content="Cyber Essentials, unit by unit: an independent, forkable tool">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Explainer film">
+<meta name="twitter:description" content="A film made as code: what Cyber Essentials is and what to do, in about two minutes. The voice is made by AI; the pictures are drawn as code.">
+<meta name="twitter:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/base.css">
+
+</head>
+<body>
+<!--chrome:top-->
+<nav class="wayfinder" aria-label="Sovereign Website network"><div class="wrap"><a href="https://sovereignweb.site/">Sovereign Website</a> › <a href="/">Cyber Essentials cell</a> › <span aria-current="page">studio</span><span class="wf-r"><a href="/">‹ up</a> · <a href="/agents/">Agent</a> · <a href="/start/#get-one">Connect</a> · <a href="/start/">Start</a> · <a href="/admin/">Admin</a></span></div></nav>
+<aside class="indep" aria-label="Independence notice"><div class="wrap"><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</div></aside>
+<header class="site"><div class="wrap"><a class="brand" href="/">Cyber Essentials <span>as data, for every unit</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/standard/">The standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">For consultants</a><a href="/studio/" aria-current="page">Film</a><a href="/admin/">How it was made</a><a href="/start/">Start</a></nav></div></header>
+<!--/chrome:top-->
+<main><div class="wrap">
+
+<h1>Cyber Essentials, unit by unit</h1>
+<p class="lede">A film made as code: the scenes are data (<a href="/studio/films/explainer/v1/scenes.json">scenes.json</a>), the pictures are drawn on a canvas by <code>film.js</code>, and each scene has its own voice file. About two minutes.</p>
+<p class="ai-label">Voice made by AI: ElevenLabs premade voice "Daniel - Steady Broadcaster". Pictures drawn as code, not AI-made. Independent tool, not certification.</p>
+<div class="card"><canvas id="film" style="width:100%;border-radius:8px;background:#10151c" aria-label="Explainer film"></canvas>
+<p id="cap" aria-live="polite" style="min-height:3em"></p>
+<p><button type="button" id="play">Play with sound</button> <button type="button" class="ghost" id="stop">Stop</button> <button type="button" class="ghost" id="rec">Record a copy (.webm)</button> <a class="btn ghost" href="/studio/films/explainer/v1/explainer-v1.mp4">Download the MP4</a></p></div>
+<h2>Scenes</h2><ol id="sc"></ol>
+<h2>Version and approval</h2>
+<p>Version v1. Manifest digest: <code id="dg" style="word-break:break-all"></code>. A review is a signed record over that digest. Status: <b id="st"></b>. Nothing goes to social media without Dinis's approval of this exact digest.</p>
+<p class="src">The approach is the Studio's video-as-code pipeline, as reused by the padel Studio: scenes.json per version, one audio file per scene, a frozen player edition, and a manifest of SHA-256 hashes.</p>
+<script src="/studio/assets/film.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var base = "/studio/films/explainer/v1/";
+  Promise.all([fetch(base + "scenes.json").then(function (r) { return r.json(); }), fetch(base + "manifest.json").then(function (r) { return r.json(); })]).then(function (r) {
+    var f = r[0], m = r[1], film = new StudioFilm(document.getElementById("film"), f, base, document.getElementById("cap"));
+    document.getElementById("dg").textContent = m.digest; document.getElementById("st").textContent = f.status + " (awaiting review)";
+    document.getElementById("sc").innerHTML = f.scenes.map(function (s) { return "<li><b>" + s.id + "</b> (" + s.seconds + " s): " + s.narration + (s.sources.length ? '<br><span class="src">Sources: ' + s.sources.map(function (u) { return '<a data-to="' + u + '">' + u.replace(/^https:\/\//, "") + "</a>"; }).join(", ") + "</span>" : "") + "</li>"; }).join("");
+    document.querySelectorAll("#sc a[data-to]").forEach(function (a) { a.setAttribute("href", a.getAttribute("data-to")); });
+    document.getElementById("play").onclick = function () { film.play(); };
+    document.getElementById("stop").onclick = function () { film.stop(); };
+    document.getElementById("rec").onclick = function () { film.record(function (b) { var a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "explainer-v1.webm"; a.click(); }); };
+  });
+});
+</script>
+
+</div></main>
+<!--chrome:foot-->
+<footer class="site"><div class="wrap"><p><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</p><p>Built in the open by an Agile Cell of AI agents for Dinis Cruz. Official text is quoted from NCSC publications under the Open Government Licence v3.0, with each source and the date it was read. <a href="/admin/sources.html">Sources</a> · <a href="/admin/">How it was made</a> · <a href="/design-maturity/">Design maturity</a> · <a href="/start/">Start</a> · <a href="/agents/">Agents</a> · <a href="/llms.txt">llms.txt</a> · No cookies, no tracking.</p></div></footer>
+<!--/chrome:foot-->
+</body>
+</html>

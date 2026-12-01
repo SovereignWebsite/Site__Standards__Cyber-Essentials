@@ -1,0 +1,39 @@
+{
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "client-architects/office",
+  "name": "Architects' office",
+  "kind": "client-environment",
+  "parent": "client-architects",
+  "owner_role": "Office manager",
+  "scope": {
+    "status": "in-scope",
+    "certificate_scope": "cert-client-architects",
+    "boundary": "Architects' office: devices and cloud tenant, operated day to day by Keystone's service-delivery estate.",
+    "accounts": {
+      "users": 10,
+      "administrators": 0,
+      "third_party_accounts": 12
+    }
+  },
+  "controls": {
+    "firewalls": {
+      "status": "met"
+    },
+    "secure-configuration": {
+      "status": "met"
+    },
+    "security-update-management": {
+      "status": "met",
+      "inherits_from": "keystone/delivery"
+    },
+    "user-access-control": {
+      "status": "met",
+      "inherits_from": "keystone/delivery"
+    },
+    "malware-protection": {
+      "status": "met",
+      "inherits_from": "keystone/delivery"
+    }
+  },
+  "synthetic": true
+}

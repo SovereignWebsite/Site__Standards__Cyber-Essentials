@@ -1,0 +1,66 @@
+{
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "harbour-lane/sales",
+  "name": "Sales",
+  "kind": "team",
+  "parent": "harbour-lane",
+  "owner_role": "Sales lead",
+  "scope": {
+    "status": "in-scope",
+    "certificate_scope": "cert-hl-whole",
+    "boundary": "Sales: its people, devices and the cloud services it chose.",
+    "assets": {
+      "end_user_devices": [
+        {
+          "kind": "laptop",
+          "os": "Windows 11",
+          "count": 6,
+          "licensed_and_supported": true,
+          "managed_by": "harbour-lane/it-platform"
+        },
+        {
+          "kind": "mobile phone",
+          "os": "iOS 18",
+          "count": 6,
+          "licensed_and_supported": true,
+          "managed_by": "harbour-lane/it-platform"
+        }
+      ],
+      "cloud_services": [
+        {
+          "name": "CRM (SaaS)",
+          "model": "SaaS",
+          "admin_mfa": true,
+          "user_mfa": false
+        }
+      ]
+    },
+    "home_workers": 6,
+    "byod": false
+  },
+  "controls": {
+    "firewalls": {
+      "status": "met",
+      "inherits_from": "harbour-lane/it-platform"
+    },
+    "secure-configuration": {
+      "status": "met",
+      "inherits_from": "harbour-lane/it-platform"
+    },
+    "security-update-management": {
+      "status": "met",
+      "inherits_from": "harbour-lane/it-platform"
+    },
+    "user-access-control": {
+      "status": "not-met",
+      "findings": [
+        "CRM user accounts do not have multi-factor authentication turned on, although the service offers it."
+      ]
+    },
+    "malware-protection": {
+      "status": "met",
+      "inherits_from": "harbour-lane/it-platform"
+    }
+  },
+  "synthetic": true
+}

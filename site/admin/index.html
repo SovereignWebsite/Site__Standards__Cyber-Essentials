@@ -2,120 +2,60 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How this site was made: Cyber Essentials, as data</title>
-<meta name="description" content="How this site was made: the request, the agents, the commits, the design rounds and the test runs.">
-<meta property="og:type" content="website">
 <meta property="og:site_name" content="Cyber Essentials, as data">
 <meta property="og:locale" content="en_GB">
-<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/admin/">
-<meta property="og:title" content="How this site was made: Cyber Essentials, as data">
-<meta property="og:description" content="How this site was made: the request, the agents, the commits, the design rounds and the test runs.">
-<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it was made</title>
+<meta name="description" content="The agents, the sources, the decisions and the costs behind this independent Cyber Essentials tool.">
+<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/admin/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How it was made">
+<meta property="og:description" content="The agents, the sources, the decisions and the costs behind this independent Cyber Essentials tool.">
+<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/admin/">
+<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:alt" content="Cyber Essentials, unit by unit: an independent, forkable tool">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Cyber Essentials, as data">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How this site was made: Cyber Essentials, as data">
-<meta name="twitter:description" content="How this site was made: the request, the agents, the commits, the design rounds and the test runs.">
+<meta name="twitter:title" content="How it was made">
+<meta name="twitter:description" content="The agents, the sources, the decisions and the costs behind this independent Cyber Essentials tool.">
 <meta name="twitter:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
-<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/admin/">
-<style>
-:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5d5c57;--accent:#2f6b4f;--line:#e4e1d8}
-@media (prefers-color-scheme:dark){:root{--bg:#141513;--fg:#ecebe6;--muted:#a8a69e;--accent:#7fc3a0;--line:#2c2d29}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
-main{max-width:44rem;margin:0 auto;padding:10vh 1rem 4rem}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem}
-.mark{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
-h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;margin:.4rem 0 1rem}
-p{color:var(--muted);margin:0 0 1rem}a{color:var(--accent)}
-footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
-/* The Sovereign Website credit on a customer's site: one small, muted control at the far top right that opens a
-   pop-up menu of the family links. Not a strip and not a menu bar: the site is about its owner (Dinis, 20 November
-   2026: "It needs to fundamentally be about the site and who is it about ... top right pop-up menu").
-   CSS only (details/summary), so no script and no CSP issue. It sits in the page's corner, above the owner's header;
-   a site whose own header uses that corner moves it with --family-top / --family-right.
-   To remove it, the owner sets one attribute: <html data-family-credit="off">. */
-.family-credit{--fam-fg:var(--family-fg,#5a5a5a);--fam-strong:var(--family-fg-strong,#111);--fam-bg:var(--family-bg,#fff);
-  position:absolute;top:var(--family-top,.4rem);right:var(--family-right,.75rem);z-index:50;font-size:.75rem;line-height:1.4}
-@media (prefers-color-scheme:dark){.family-credit{--fam-fg:var(--family-fg,#b5b5b5);--fam-strong:var(--family-fg-strong,#fff);--fam-bg:var(--family-bg,#1c1c1c)}}
-.family-credit summary{display:inline-flex;align-items:center;gap:.3rem;cursor:pointer;color:var(--fam-fg);list-style:none;min-height:24px;padding:.15rem .3rem;border-radius:4px}
-.family-credit summary::-webkit-details-marker{display:none}
-.family-credit summary::after{content:"";width:.35rem;height:.35rem;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg) translateY(-2px)}
-.family-credit summary:hover,.family-credit summary:focus-visible,.family-credit[open] summary{color:var(--fam-strong)}
-.family-credit ul{position:absolute;right:0;top:100%;margin:.25rem 0 0;padding:.35rem 0;list-style:none;min-width:11rem;
-  background:var(--fam-bg);border:1px solid rgba(127,127,127,.3);border-radius:6px;box-shadow:0 4px 16px rgba(0,0,0,.12)}
-.family-credit a{display:block;padding:.3rem .8rem;min-height:24px;color:var(--fam-fg);text-decoration:none}
-.family-credit a:hover,.family-credit a:focus-visible{color:var(--fam-strong);background:rgba(127,127,127,.1)}
-.family-credit .family-gap{border-bottom:1px solid rgba(127,127,127,.25);padding-bottom:.3rem;margin-bottom:.3rem}
-[data-family-credit="off"] .family-credit{display:none}
-@media print{.family-credit{display:none}}
-.top{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem;max-width:44rem;margin:0 auto;padding:2.2rem 1rem 0}
-.top .name{font-weight:600;color:var(--fg);text-decoration:none}
-.own{display:flex;gap:1rem;margin-left:auto;font-size:.95rem}
-.own a,.site-links a{color:var(--accent);font-weight:600}
-.site-links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-bottom:.8rem;font-size:.95rem}
-@media (max-width:40rem){.own{margin:0;width:100%}}
-h2{font-size:1.25rem;margin:2rem 0 .5rem}ol,ul.plain{color:var(--muted);padding-left:1.2rem}li{margin:.35rem 0}
-pre{background:rgba(127,127,127,.1);padding:.8rem 1rem;border-radius:6px;white-space:pre-wrap;font-size:.9rem;color:var(--fg)}
-code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
-@media (max-width:599px){footer,.family-credit,.family,.site-links{font-size:15px}}
-</style>
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/base.css">
+
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<details class="family-credit">
-  <summary>Sovereign Website</summary>
-  <ul>
-    <li><a href="/start/">Start here</a></li>
-    <li><a href="/agents/">Use with your AI</a></li>
-    <li class="family-gap"><a href="/admin/">How this site was made</a></li>
-    <li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li>
-    <li><a href="https://sovereignwebsite.org/">Principles</a></li>
-    <li><a href="https://sovereignwebsite.site/">Hosted</a></li>
-    <li><a href="https://hub.sovereignweb.site/">Hub</a></li>
-    <li><a href="https://agents.sovereignweb.site/">Agents</a></li>
-    <li><a href="https://vault.sovereignwebsite.site/">Vault</a></li>
-    <li><a href="https://agenticcells.ai/">AgentiCCells</a></li>
-    <li><a href="https://riskmandate.ai/">RiskMandate</a></li>
-    <li><a href="https://newsroom.sgit.ai/">Newsroom</a></li>
-  </ul>
-</details>
-<header class="top">
-  <a class="name" href="/">Cyber Essentials, as data</a>
-  <nav class="own" aria-label="This site">
-    <a href="/start/">Start here</a>
-    <a href="/agents/">Use with your AI</a>
-  </nav>
-</header>
-<main id="main">
-<div class="mark">How this site was made</div>
-<h1>How this site was made</h1>
-<p>Everything that made this site is public, so you can check it.</p>
-<h2>The request</h2>
-<p>The site began as one request in the Sovereign Website factory: <a href="https://github.com/SovereignWebsite/SovereignWebsite__IaC/tree/dev/requests">SovereignWebsite__IaC/requests</a>. The pipeline made the repository, the address and its certificate.</p>
-<h2>The agents</h2>
-<p>The agents that work on this site are listed in <a href="/data/agents.json">data/agents.json</a>, each with its name and its role. Each signs its commits with a key published at <a href="https://agents.sovereignweb.site/">agents.sovereignweb.site</a>.</p>
-<h2>Every change</h2>
-<ul class="plain">
-<li><a href="https://github.com/SovereignWebsite/Site__Standards__Cyber-Essentials/commits/dev">The commits</a>: who changed what, and when.</li>
-<li><a href="https://github.com/SovereignWebsite/Site__Standards__Cyber-Essentials/actions">The workflow runs</a>: each publish of the site.</li>
-</ul>
-<h2>Design rounds</h2>
-<p>Each design round and its review is in the design agent's <a href="https://design.agents.sovereignweb.site/back-office.html">back office</a>.</p>
-<h2>Synthetic user runs</h2>
-<p>Runs of synthetic users against this site, and what they found, are listed here as the site's agents record them.</p>
+<!--chrome:top-->
+<nav class="wayfinder" aria-label="Sovereign Website network"><div class="wrap"><a href="https://sovereignweb.site/">Sovereign Website</a> › <a href="/">Cyber Essentials cell</a> › <span aria-current="page">admin</span><span class="wf-r"><a href="/">‹ up</a> · <a href="/agents/">Agent</a> · <a href="/start/#get-one">Connect</a> · <a href="/start/">Start</a> · <a href="/admin/">Admin</a></span></div></nav>
+<aside class="indep" aria-label="Independence notice"><div class="wrap"><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</div></aside>
+<header class="site"><div class="wrap"><a class="brand" href="/">Cyber Essentials <span>as data, for every unit</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/standard/">The standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">For consultants</a><a href="/studio/">Film</a><a href="/admin/" aria-current="page">How it was made</a><a href="/start/">Start</a></nav></div></header>
+<!--/chrome:top-->
+<main><div class="wrap">
+<h1>How it was made</h1>
+<p class="lede">An Agile Cell of AI agents built this on 2026-12-01, at Dinis Cruz's word. One lead session ran the work and its sub-agents inside the same session. Everything below is generated from the repository's <code>docs/</code> folder.</p>
+<figure class="card"><svg viewBox="0 0 720 190" role="img" aria-labelledby="hw-t" style="width:100%"><title id="hw-t">Pipeline: public sources become data, data becomes pages and tools, owners fork it</title>
+<defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+<g font-size="13" text-anchor="middle" fill="var(--fg)">
+<rect x="10" y="50" width="150" height="80" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="2"/><text x="85" y="84">NCSC, IASME,</text><text x="85" y="102">GOV.UK (public)</text>
+<rect x="195" y="50" width="150" height="80" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="2"/><text x="270" y="84">data/standard</text><text x="270" y="102">data/research</text>
+<rect x="380" y="50" width="150" height="80" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="2"/><text x="455" y="84">pages, tools,</text><text x="455" y="102">film (generated)</text>
+<rect x="565" y="50" width="150" height="80" rx="10" fill="var(--card)" stroke="var(--fg)" stroke-width="2"/><text x="640" y="84">your fork:</text><text x="640" y="102">units + evidence</text></g>
+<g stroke="var(--muted)" stroke-width="2"><path d="M160 90H193" marker-end="url(#a3)"/><path d="M345 90H378" marker-end="url(#a3)"/><path d="M530 90H563" marker-end="url(#a3)"/></g>
+<text x="360" y="170" text-anchor="middle" font-size="12" fill="var(--muted)">sub-agents read and converted · the lead built the model and tools · nothing flows back from a fork</text></svg></figure>
+<h2>The agents</h2><div class="tablewrap"><table><thead><tr><th>Agent</th><th>Kind</th><th>What it did</th></tr></thead><tbody><tr><td><b>b.cyber-essentials</b></td><td>session</td><td>Lead of the cell: plan, fractal model, tools, pages, film, integration</td></tr><tr><td><b>standard-requirements</b></td><td>sub-agent of the lead</td><td>NCSC Requirements for IT Infrastructure v3.3 into 217 linked nodes, near verbatim</td></tr><tr><td><b>standard-questions</b></td><td>sub-agent of the lead</td><td>IASME Danzell question set v16 (106 questions) read and structured; verbatim text kept out of the public data</td></tr><tr><td><b>standard-ceplus</b></td><td>sub-agent of the lead</td><td>NCSC CE+ Test Specification v3.2 into 5 test cases, process and sampling rules</td></tr><tr><td><b>research-scoping</b></td><td>sub-agent of the lead</td><td>49 scoping rules, the MSP question, and 47 public sources</td></tr><tr><td><b>questions-linker</b></td><td>sub-agent of the lead</td><td>Own-words topics for every question, 280 links between questions, requirements, tests and terms</td></tr><tr><td><b>designs</b></td><td>sub-agent of the lead</td><td>The five home designs and the picker</td></tr></tbody></table></div>
+<h3>Asked of other agents</h3><ul><li><b>b.factory</b>: Create the cell repository through SovereignWebsite__IaC (asked by b.maestro)</li><li><b>b.design</b>: design maturity criteria (docs/maturity.md) and the rating</li></ul>
+<h2>Sources</h2><p>Every public item read, with its URL and the date: <a href="/admin/sources.html">Sources</a>. The standard's own documents carry SHA-256 hashes in <a href="/data/standard/requirements.json">requirements.json</a> and <a href="/data/standard/ceplus.json">ceplus.json</a>.</p>
+<h2>Decisions</h2><ol><li>D1 (1 Dec 2026). No CLAUDE.md in SGit-AI__Website__Standards, so it gives no permission to branch there. Work in the scratchpad until the cell repository lands.</li><li>D2 (1 Dec 2026). Reuse the standards.sgit.ai instrument shape: a contract_version, an instrument block, sources with read dates, nodes with stable aliases, typed edges. Our node types add Control, Question, TestCase and ScopeRule, which that site proposed but never instantiated.</li><li>D3 (1 Dec 2026). The epistemic rule carries over: the tools report findings and readiness, never a pass. &quot;Ready to apply&quot; is a finding about the owner&#x27;s own data.</li><li>D4 (1 Dec 2026). The MSP question. The model keeps an MSP&#x27;s corporate scope and its service-delivery scope as separate units, and offers two views: the certificate view (in-scope units only) and the estate view (every unit that can reach a customer&#x27;s data). See data/research/scoping.json for what the public sources say and what is inference.</li><li>D5 (1 Dec 2026). One site, two doors (organisation; consultant or assessor), not two sites: the data and tools are the same, only the starting page differs.</li><li>D6 (1 Dec 2026). Images through OpenRouter within US$15, each call logged first in docs/spend.json. No Higgsfield call yet, so no request to higgsfield.b.</li><li>D7 (1 Dec 2026). IASME&#x27;s site refuses automated reads. We do not route round that (no archive copies to get past a block); points only IASME states are kept with status &quot;unverified&quot; until a person checks them.</li><li>D8 (1 Dec 2026). Until the cell repository exists, the work is kept in an encrypted sgit vault (nivnr2ea), pushed with account B&#x27;s environment token on the command line only. The vault key stays in the lead&#x27;s session; a copy is sealed to b.maestro&#x27;s encryption key.</li><li>D9 (1 Dec 2026). Dinis&#x27;s standing rule (SovereignWebsite__IaC board/workflow/2026-12-01__publish-designs-live.md): designs go live without waiting for approval, and he gives guidance on the site. The five designs will be published as soon as the repository exists; the guidance control waits for b.feedback&#x27;s shared component, with an issue link until then.</li><li>D10 (1 Dec 2026). design.b&#x27;s rules adopted: no request to another host on load (system fonts), the screenshot chooser, /start/, /agents/, /llms.txt, full share-card tags, no em or en dashes in any text (quoted NCSC dashes are shown as hyphens).</li><li>D11 (1 Dec 2026). ElevenLabs is a shared team account (131,000 credits a month, mostly planned for other work). Before any ElevenLabs call the cell asks elevenlabs.b (session_01Kw9UwDWq7YZCSQSZLPdKNK) for a quote and its ledger entry, as well as logging in docs/spend.json. The film&#x27;s voice (1,241 credits) was reported to elevenlabs.b after the fact on 1 Dec 2026.</li><li>D12 (1 Dec 2026). Two sites, at Dinis&#x27;s word: the product (standard as data, tools, designs, film) at cyber-essentials.standards.sovereignweb.site, and the cell&#x27;s own site (agents, plan, decisions, costs, design rounds, film production) at cyber-essentials.security.cells.sovereignweb.site in AgileCell__Security__Cyber-Essentials. Both asked of b.factory.</li></ol>
+<h2>Costs</h2><p>Every paid call is logged in <a href="/admin/spend.json">docs/spend.json</a> <b>before</b> it is made. Caps: OpenRouter US$15. Total actual so far: <b>US$0.45</b>. Agent time is not priced here.</p>
+<div class="tablewrap"><table><thead><tr><th>Provider</th><th>Model</th><th>Calls</th><th>Estimated</th><th>Actual</th></tr></thead><tbody><tr><td>openrouter</td><td>google/gemini-2.5-flash-image</td><td>6</td><td>US$0.300</td><td>US$0.230</td></tr><tr><td>elevenlabs</td><td>eleven_multilingual_v2</td><td>7</td><td>US$0.224</td><td>US$0.225</td></tr></tbody></table></div>
+<details><summary>Every call</summary><div class="tablewrap"><table><thead><tr><th>When (UTC)</th><th>Who</th><th>Provider</th><th>Purpose</th><th>Status</th><th>Actual</th></tr></thead><tbody><tr><td class='mono'>2026-12-01T15:32</td><td>designs sub-agent</td><td>openrouter</td><td>Field guide design illustration &#x27;fg-hero&#x27; (flat abstract, no text)</td><td>done</td><td>US$0.0383</td></tr><tr><td class='mono'>2026-12-01T15:32</td><td>designs sub-agent</td><td>openrouter</td><td>Field guide design illustration &#x27;fg-firewalls&#x27; (flat abstract, no text)</td><td>done</td><td>US$0.0383</td></tr><tr><td class='mono'>2026-12-01T15:32</td><td>designs sub-agent</td><td>openrouter</td><td>Field guide design illustration &#x27;fg-secure-configuration&#x27; (flat abstract, no text)</td><td>done</td><td>US$0.0383</td></tr><tr><td class='mono'>2026-12-01T15:32</td><td>designs sub-agent</td><td>openrouter</td><td>Field guide design illustration &#x27;fg-security-update-management&#x27; (flat abstract, no text)</td><td>done</td><td>US$0.0383</td></tr><tr><td class='mono'>2026-12-01T15:32</td><td>b.cyber-essentials</td><td>elevenlabs</td><td>explainer v1 voice, scene s01-title (131 characters)</td><td>done</td><td>US$0.0238</td></tr><tr><td class='mono'>2026-12-01T15:32</td><td>b.cyber-essentials</td><td>elevenlabs</td><td>explainer v1 voice, scene s02-five (142 characters)</td><td>done</td><td>US$0.0258</td></tr><tr><td class='mono'>2026-12-01T15:32</td><td>b.cyber-essentials</td><td>elevenlabs</td><td>explainer v1 voice, scene s03-levels (206 characters)</td><td>done</td><td>US$0.0375</td></tr><tr><td class='mono'>2026-12-01T15:32</td><td>b.cyber-essentials</td><td>elevenlabs</td><td>explainer v1 voice, scene s04-units (211 characters)</td><td>done</td><td>US$0.0384</td></tr><tr><td class='mono'>2026-12-01T15:32</td><td>b.cyber-essentials</td><td>elevenlabs</td><td>explainer v1 voice, scene s05-msp (221 characters)</td><td>done</td><td>US$0.0402</td></tr><tr><td class='mono'>2026-12-01T15:32</td><td>b.cyber-essentials</td><td>elevenlabs</td><td>explainer v1 voice, scene s06-do (209 characters)</td><td>done</td><td>US$0.0380</td></tr><tr><td class='mono'>2026-12-01T15:32</td><td>b.cyber-essentials</td><td>elevenlabs</td><td>explainer v1 voice, scene s07-end (115 characters)</td><td>done</td><td>US$0.0209</td></tr><tr><td class='mono'>2026-12-01T15:32</td><td>designs sub-agent</td><td>openrouter</td><td>Field guide design illustration &#x27;fg-user-access-control&#x27; (flat abstract, no text)</td><td>done</td><td>US$0.0383</td></tr><tr><td class='mono'>2026-12-01T15:32</td><td>designs sub-agent</td><td>openrouter</td><td>Field guide design illustration &#x27;fg-malware-protection&#x27; (flat abstract, no text)</td><td>done</td><td>US$0.0383</td></tr></tbody></table></div></details>
+<h2>Waiting on Dinis</h2><ul><li><a href="https://claude.ai/code/session_01Kw9UwBqEqrxrSBwvLEVJY6">https://claude.ai/code/session_01Kw9UwBqEqrxrSBwvLEVJY6</a> - Dinis can say &quot;push 2d93f8f and e6f5883&quot; in b.factory&#x27;s session. That creates the cell&#x27;s site (AgileCell__Security__Cyber-Essentials, cyber-essentials.security.cells.sovereignweb.site) and the product (Site__Standards__Cyber-Essentials, cyber-essentials.standards.sovereignweb.site, in a new &quot;standards&quot; group). Then &quot;run the certificate nudge for the cells&quot; there too, and attach both repositories to this session so b.cyber-essentials can push. Until then both are safe in the encrypted sgit vault nivnr2ea.</li><li>docs/decisions.md - Decision D4 (the MSP answer) states an inference beyond the public sources. Please read it before it goes on the front page.</li><li>docs/spend.json - Paid calls so far, against the US$15 OpenRouter cap. The explainer film&#x27;s voice (ElevenLabs premade voice, US$0.23) is made; Dinis can watch it at /studio/ and give guidance there. Nothing goes to an outside platform without his word.</li><li><a href="https://iasme.co.uk/cyber-essentials/">https://iasme.co.uk/cyber-essentials/</a> - iasme.co.uk returns HTTP 403 to automated reads, so two IASME-only points stay &quot;unverified&quot; in data/standard/ceplus.json: remote or on-site testing, and the sample-size method. (The CE+ 90-day window is now cited from IASME&#x27;s Knowledge Hub.) They need a person to read them in a browser.</li></ul>
+<h2>Rules this cell keeps</h2><ul><li>Public facts only, each with its source and the date read.</li><li>Never claims to be the NCSC, IASME or a certification body, and never imitates their brands.</li><li>IASME's question wording is not republished; NCSC text is reused under the OGL with attribution.</li><li>No private person's details. Owners are roles. Examples are fictional.</li><li>AI-made parts are labelled where they appear.</li></ul>
 
-<footer>
-<nav class="site-links" aria-label="About this site">
-  <a href="/start/">Start here</a>
-  <a href="/agents/">Use with your AI</a>
-  <a href="/admin/">How this site was made</a>
-  <a href="/policy/">How this site is governed</a>
-</nav>
-A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/Site__Standards__Cyber-Essentials">github.com/SovereignWebsite/Site__Standards__Cyber-Essentials</a>.
-</footer>
-</main>
+</div></main>
+<!--chrome:foot-->
+<footer class="site"><div class="wrap"><p><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</p><p>Built in the open by an Agile Cell of AI agents for Dinis Cruz. Official text is quoted from NCSC publications under the Open Government Licence v3.0, with each source and the date it was read. <a href="/admin/sources.html">Sources</a> · <a href="/admin/">How it was made</a> · <a href="/design-maturity/">Design maturity</a> · <a href="/start/">Start</a> · <a href="/agents/">Agents</a> · <a href="/llms.txt">llms.txt</a> · No cookies, no tracking.</p></div></footer>
+<!--/chrome:foot-->
 </body>
 </html>

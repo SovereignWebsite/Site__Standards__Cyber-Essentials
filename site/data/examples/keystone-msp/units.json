@@ -1,0 +1,410 @@
+[
+ {
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "client-architects",
+  "name": "An architects' firm (fictional client)",
+  "kind": "organisation",
+  "parent": null,
+  "owner_role": "Partner",
+  "scope": {
+   "status": "in-scope",
+   "certificate_scope": "cert-client-architects",
+   "boundary": "Whole organisation."
+  },
+  "controls": {},
+  "synthetic": true
+ },
+ {
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "client-architects/office",
+  "name": "Architects' office",
+  "kind": "client-environment",
+  "parent": "client-architects",
+  "owner_role": "Office manager",
+  "scope": {
+   "status": "in-scope",
+   "certificate_scope": "cert-client-architects",
+   "boundary": "Architects' office: devices and cloud tenant, operated day to day by Keystone's service-delivery estate.",
+   "accounts": {
+    "users": 10,
+    "administrators": 0,
+    "third_party_accounts": 12
+   }
+  },
+  "controls": {
+   "firewalls": {
+    "status": "met"
+   },
+   "secure-configuration": {
+    "status": "met"
+   },
+   "security-update-management": {
+    "status": "met",
+    "inherits_from": "keystone/delivery"
+   },
+   "user-access-control": {
+    "status": "met",
+    "inherits_from": "keystone/delivery"
+   },
+   "malware-protection": {
+    "status": "met",
+    "inherits_from": "keystone/delivery"
+   }
+  },
+  "synthetic": true
+ },
+ {
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "client-charity",
+  "name": "A small charity (fictional client)",
+  "kind": "organisation",
+  "parent": null,
+  "owner_role": "Chair of trustees",
+  "scope": {
+   "status": "in-scope",
+   "certificate_scope": "cert-client-charity",
+   "boundary": "Whole organisation."
+  },
+  "controls": {},
+  "synthetic": true
+ },
+ {
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "client-charity/office",
+  "name": "Charity office",
+  "kind": "client-environment",
+  "parent": "client-charity",
+  "owner_role": "Office manager",
+  "scope": {
+   "status": "in-scope",
+   "certificate_scope": "cert-client-charity",
+   "boundary": "Charity office: devices and cloud tenant, operated day to day by Keystone's service-delivery estate.",
+   "accounts": {
+    "users": 10,
+    "administrators": 0,
+    "third_party_accounts": 12
+   }
+  },
+  "controls": {
+   "firewalls": {
+    "status": "partial"
+   },
+   "secure-configuration": {
+    "status": "met"
+   },
+   "security-update-management": {
+    "status": "met",
+    "inherits_from": "keystone/delivery"
+   },
+   "user-access-control": {
+    "status": "met",
+    "inherits_from": "keystone/delivery"
+   },
+   "malware-protection": {
+    "status": "met",
+    "inherits_from": "keystone/delivery"
+   }
+  },
+  "synthetic": true
+ },
+ {
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "client-dental",
+  "name": "A dental practice (fictional client)",
+  "kind": "organisation",
+  "parent": null,
+  "owner_role": "Practice owner",
+  "scope": {
+   "status": "in-scope",
+   "certificate_scope": "cert-client-dental",
+   "boundary": "Whole organisation."
+  },
+  "controls": {},
+  "synthetic": true
+ },
+ {
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "client-dental/practice",
+  "name": "Dental practice",
+  "kind": "client-environment",
+  "parent": "client-dental",
+  "owner_role": "Practice manager",
+  "scope": {
+   "status": "in-scope",
+   "certificate_scope": "cert-client-dental",
+   "boundary": "Dental practice: devices and cloud tenant, operated day to day by Keystone's service-delivery estate.",
+   "accounts": {
+    "users": 10,
+    "administrators": 0,
+    "third_party_accounts": 12
+   }
+  },
+  "controls": {
+   "firewalls": {
+    "status": "met"
+   },
+   "secure-configuration": {
+    "status": "met"
+   },
+   "security-update-management": {
+    "status": "met",
+    "inherits_from": "keystone/delivery"
+   },
+   "user-access-control": {
+    "status": "met",
+    "inherits_from": "keystone/delivery"
+   },
+   "malware-protection": {
+    "status": "met",
+    "inherits_from": "keystone/delivery"
+   }
+  },
+  "synthetic": true
+ },
+ {
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "keystone",
+  "name": "Keystone Managed IT Ltd (fictional)",
+  "kind": "organisation",
+  "parent": null,
+  "owner_role": "Managing director",
+  "scope": {
+   "status": "in-scope",
+   "certificate_scope": null,
+   "boundary": "Two scopes kept apart: corporate IT (certified) and the service-delivery estate (not in that certificate)."
+  },
+  "controls": {},
+  "synthetic": true
+ },
+ {
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "keystone/corporate",
+  "name": "Corporate IT",
+  "kind": "msp-corporate",
+  "parent": "keystone",
+  "owner_role": "Head of operations",
+  "scope": {
+   "status": "in-scope",
+   "certificate_scope": "cert-ks-corp",
+   "boundary": "Staff laptops and phones, the office network, the office suite tenant used for email and documents.",
+   "assets": {
+    "end_user_devices": [
+     {
+      "kind": "laptop",
+      "os": "Windows 11",
+      "count": 30,
+      "licensed_and_supported": true
+     }
+    ],
+    "cloud_services": [
+     {
+      "name": "Office suite and email (SaaS)",
+      "model": "SaaS",
+      "admin_mfa": true,
+      "user_mfa": true
+     }
+    ]
+   },
+   "accounts": {
+    "users": 30,
+    "administrators": 2
+   },
+   "home_workers": 20
+  },
+  "controls": {
+   "firewalls": {
+    "status": "met",
+    "evidence": [
+     {
+      "id": "ks-corp-1",
+      "title": "CE+ test evidence for firewalls",
+      "kind": "scan",
+      "location": "vault://evidence/ks-corp-1",
+      "collected_on": "2026-05-20",
+      "review_by": "2027-05-20",
+      "requirement_refs": [
+       "firewalls"
+      ],
+      "verified_by": "assessor",
+      "consent_ref": null
+     }
+    ]
+   },
+   "secure-configuration": {
+    "status": "met",
+    "evidence": [
+     {
+      "id": "ks-corp-2",
+      "title": "CE+ test evidence for secure-configuration",
+      "kind": "scan",
+      "location": "vault://evidence/ks-corp-2",
+      "collected_on": "2026-05-20",
+      "review_by": "2027-05-20",
+      "requirement_refs": [
+       "secure-configuration"
+      ],
+      "verified_by": "assessor",
+      "consent_ref": null
+     }
+    ]
+   },
+   "security-update-management": {
+    "status": "met",
+    "evidence": [
+     {
+      "id": "ks-corp-3",
+      "title": "CE+ test evidence for security-update-management",
+      "kind": "scan",
+      "location": "vault://evidence/ks-corp-3",
+      "collected_on": "2026-05-20",
+      "review_by": "2027-05-20",
+      "requirement_refs": [
+       "security-update-management"
+      ],
+      "verified_by": "assessor",
+      "consent_ref": null
+     }
+    ]
+   },
+   "user-access-control": {
+    "status": "met",
+    "evidence": [
+     {
+      "id": "ks-corp-4",
+      "title": "CE+ test evidence for user-access-control",
+      "kind": "scan",
+      "location": "vault://evidence/ks-corp-4",
+      "collected_on": "2026-05-20",
+      "review_by": "2027-05-20",
+      "requirement_refs": [
+       "user-access-control"
+      ],
+      "verified_by": "assessor",
+      "consent_ref": null
+     }
+    ]
+   },
+   "malware-protection": {
+    "status": "met",
+    "evidence": [
+     {
+      "id": "ks-corp-5",
+      "title": "CE+ test evidence for malware-protection",
+      "kind": "scan",
+      "location": "vault://evidence/ks-corp-5",
+      "collected_on": "2026-05-20",
+      "review_by": "2027-05-20",
+      "requirement_refs": [
+       "malware-protection"
+      ],
+      "verified_by": "assessor",
+      "consent_ref": null
+     }
+    ]
+   }
+  },
+  "synthetic": true,
+  "certification": {
+   "ce": {
+    "id": "cert-ks-corp",
+    "certificate_number": null,
+    "scope_statement": "Keystone Managed IT Ltd corporate IT (staff devices and office suite tenant)",
+    "issued_on": "2026-04-15",
+    "expires_on": "2027-04-15"
+   },
+   "ce_plus": {
+    "id": "cert-ks-corp-plus",
+    "certificate_number": null,
+    "scope_statement": "Keystone Managed IT Ltd corporate IT (staff devices and office suite tenant)",
+    "issued_on": "2026-06-01",
+    "expires_on": "2027-04-15"
+   }
+  }
+ },
+ {
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "keystone/delivery",
+  "name": "Service-delivery estate",
+  "kind": "msp-delivery",
+  "parent": "keystone",
+  "owner_role": "Head of service delivery",
+  "scope": {
+   "status": "out-of-scope",
+   "certificate_scope": null,
+   "boundary": "Remote monitoring and management platform, ticketing, privileged access jump hosts in cloud hosting, backup platform, and the technician accounts that sign in to client environments.",
+   "separation": "Separate cloud subscription and admin identities; not described on the corporate certificate.",
+   "reason": "Not included when the corporate certificate was scoped. This is the gap a customer should ask about.",
+   "assets": {
+    "servers": [
+     {
+      "kind": "jump host (virtual)",
+      "os": "Windows Server 2022",
+      "count": 4,
+      "licensed_and_supported": true
+     }
+    ],
+    "cloud_services": [
+     {
+      "name": "Remote monitoring and management (SaaS)",
+      "model": "SaaS",
+      "admin_mfa": true,
+      "user_mfa": true
+     },
+     {
+      "name": "Ticketing (SaaS)",
+      "model": "SaaS",
+      "admin_mfa": true,
+      "user_mfa": false
+     },
+     {
+      "name": "Jump host hosting (IaaS)",
+      "model": "IaaS",
+      "admin_mfa": true,
+      "user_mfa": true
+     },
+     {
+      "name": "Backup platform (SaaS)",
+      "model": "SaaS",
+      "admin_mfa": false,
+      "user_mfa": false
+     }
+    ]
+   },
+   "accounts": {
+    "users": 12,
+    "administrators": 12,
+    "third_party_accounts": 36
+   }
+  },
+  "controls": {
+   "firewalls": {
+    "status": "met"
+   },
+   "secure-configuration": {
+    "status": "partial",
+    "findings": [
+     "Jump host baseline exists but is not exported as evidence."
+    ]
+   },
+   "security-update-management": {
+    "status": "met"
+   },
+   "user-access-control": {
+    "status": "not-met",
+    "findings": [
+     "Backup platform admin console has no multi-factor authentication.",
+     "Technician accounts in client tenants are shared per client, not per person."
+    ]
+   },
+   "malware-protection": {
+    "status": "unknown"
+   }
+  },
+  "synthetic": true,
+  "delivers_to": [
+   "client-dental/practice",
+   "client-charity/office",
+   "client-architects/office"
+  ]
+ }
+]

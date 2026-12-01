@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta property="og:site_name" content="Cyber Essentials, as data">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tools</title>
+<meta name="description" content="Readiness check, evidence tracker, renewal reminders and the agent-with-consent protocol. All run on your own device or in your own fork.">
+<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/tools/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tools">
+<meta property="og:description" content="Readiness check, evidence tracker, renewal reminders and the agent-with-consent protocol. All run on your own device or in your own fork.">
+<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/tools/">
+<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:alt" content="Cyber Essentials, unit by unit: an independent, forkable tool">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tools">
+<meta name="twitter:description" content="Readiness check, evidence tracker, renewal reminders and the agent-with-consent protocol. All run on your own device or in your own fork.">
+<meta name="twitter:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/base.css">
+
+</head>
+<body>
+<!--chrome:top-->
+<nav class="wayfinder" aria-label="Sovereign Website network"><div class="wrap"><a href="https://sovereignweb.site/">Sovereign Website</a> › <a href="/">Cyber Essentials cell</a> › <span aria-current="page">tools</span><span class="wf-r"><a href="/">‹ up</a> · <a href="/agents/">Agent</a> · <a href="/start/#get-one">Connect</a> · <a href="/start/">Start</a> · <a href="/admin/">Admin</a></span></div></nav>
+<aside class="indep" aria-label="Independence notice"><div class="wrap"><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</div></aside>
+<header class="site"><div class="wrap"><a class="brand" href="/">Cyber Essentials <span>as data, for every unit</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/standard/">The standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/" aria-current="page">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">For consultants</a><a href="/studio/">Film</a><a href="/admin/">How it was made</a><a href="/start/">Start</a></nav></div></header>
+<!--/chrome:top-->
+<main><div class="wrap">
+
+<h1>Tools for getting there, and staying there</h1>
+<p class="lede">Cyber Essentials is a year-round habit with a yearly certificate. These tools run in your browser or in your own fork. Nothing you enter is sent to us or anyone else.</p>
+<div class="grid">
+<a class="card" href="/tools/readiness.html"><h2 class="ch">Readiness check</h2><p>Every official question, linked to the requirement it comes from. Answer for one unit; download your answers as a file for your fork.</p></a>
+<a class="card" href="/tools/evidence.html"><h2 class="ch">Evidence tracker</h2><p>Open a units file (yours, or an example). See every evidence item, what it proves, who verified it, and when it needs review.</p></a>
+<a class="card" href="/tools/renewals.html"><h2 class="ch">Renewal reminders</h2><p>Certificate expiry and evidence review dates, as a list and as a calendar file with 30-day alarms.</p></a>
+<a class="card" href="/tools/agent.html"><h2 class="ch">Agent with consent</h2><p>How an AI agent may verify and fill your data: only under a consent record you wrote, read-only on live systems, never a pass.</p></a>
+</div>
+<h2>On the command line</h2>
+<pre class="card mono" style="overflow-x:auto">python3 tools/ce.py validate data/units
+python3 tools/ce.py rollup   data/units            # certificate view
+python3 tools/ce.py rollup   data/units --estate   # estate view
+python3 tools/ce.py renewals data/units --days 60 --ics renewals.ics
+python3 tools/ce.py questions --control firewalls</pre>
+
+</div></main>
+<!--chrome:foot-->
+<footer class="site"><div class="wrap"><p><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</p><p>Built in the open by an Agile Cell of AI agents for Dinis Cruz. Official text is quoted from NCSC publications under the Open Government Licence v3.0, with each source and the date it was read. <a href="/admin/sources.html">Sources</a> · <a href="/admin/">How it was made</a> · <a href="/design-maturity/">Design maturity</a> · <a href="/start/">Start</a> · <a href="/agents/">Agents</a> · <a href="/llms.txt">llms.txt</a> · No cookies, no tracking.</p></div></footer>
+<!--/chrome:foot-->
+</body>
+</html>

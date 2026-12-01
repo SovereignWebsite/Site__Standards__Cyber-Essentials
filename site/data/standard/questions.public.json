@@ -1,0 +1,2199 @@
+{
+ "contract_version": "cyber-essentials.cell/questions-public/v1",
+ "question_set": {
+  "name": "Danzell",
+  "version": "16",
+  "requirements_version": "3.3",
+  "valid_from": "2026-04-27",
+  "source_url": "https://iasme.co.uk/cyber-essentials/free-download-of-self-assessment-questions/",
+  "read_on": "2026-12-01",
+  "question_count": 106,
+  "text_policy": "Question wording is IASME's and is not reproduced here. Download the official booklet from IASME and import it into your own fork with tools/import_questions.py.",
+  "topic_policy": "Topics, evidence hints and dependency conditions are the cell's own words. Requirement links point at NCSC Requirements v3.3 nodes (Crown copyright, OGL v3.0) and are editorial."
+ },
+ "sections": [
+  {
+   "id": "qs/A1",
+   "title": "Your Company",
+   "control": null
+  },
+  {
+   "id": "qs/A2",
+   "title": "Scope of Assessment",
+   "control": null
+  },
+  {
+   "id": "qs/A3",
+   "title": "Insurance",
+   "control": null
+  },
+  {
+   "id": "qs/A4",
+   "title": "Firewalls",
+   "control": "firewalls"
+  },
+  {
+   "id": "qs/A5",
+   "title": "Secure Configuration",
+   "control": "secure-configuration"
+  },
+  {
+   "id": "qs/A6",
+   "title": "Security Update Management",
+   "control": "security-update-management"
+  },
+  {
+   "id": "qs/A7",
+   "title": "User Access Control",
+   "control": "user-access-control"
+  },
+  {
+   "id": "qs/A8",
+   "title": "Malware Protection",
+   "control": "malware-protection"
+  }
+ ],
+ "questions": [
+  {
+   "id": "qs/A1.1",
+   "number": "A1.1",
+   "section": "qs/A1",
+   "topic": "Legal name of the applying entity as it will be printed on the certificate",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-applicant"
+   ],
+   "evidence_hint": "Certificate of incorporation or official registration record showing the exact legal name."
+  },
+  {
+   "id": "qs/A1.2",
+   "number": "A1.2",
+   "section": "qs/A1",
+   "topic": "Legal form of the applicant, picked from a fixed list of codes",
+   "answer_type": "single_choice",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-applicant"
+   ],
+   "evidence_hint": "Registration record showing the legal form."
+  },
+  {
+   "id": "qs/A1.3",
+   "number": "A1.3",
+   "section": "qs/A1",
+   "topic": "Total headcount, counting volunteers, contractors and anyone else with data access",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-organisational-data"
+   ],
+   "evidence_hint": "HR or payroll headcount including volunteers, agency staff and contractors with data access, dated."
+  },
+  {
+   "id": "qs/A1.4",
+   "number": "A1.4",
+   "section": "qs/A1",
+   "topic": "Company, charity or other registry number of the applicant",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-applicant"
+   ],
+   "evidence_hint": "Companies House (or equivalent) record, or DUNS number where no registry number exists."
+  },
+  {
+   "id": "qs/A1.5",
+   "number": "A1.5",
+   "section": "qs/A1",
+   "topic": "Registered office of the applicant",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-applicant"
+   ],
+   "evidence_hint": "Registry extract showing the registered office address."
+  },
+  {
+   "id": "qs/A1.5.1",
+   "number": "A1.5.1",
+   "section": "qs/A1",
+   "topic": "Other working sites where they differ from the registered office",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "List of operating sites (excluding home workers' addresses)."
+  },
+  {
+   "id": "qs/A1.6",
+   "number": "A1.6",
+   "section": "qs/A1",
+   "topic": "Whether further legal entities share this one certification",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-scope"
+   ],
+   "evidence_hint": "Group structure chart showing which entities are in scope."
+  },
+  {
+   "id": "qs/A1.6.1",
+   "number": "A1.6.1",
+   "section": "qs/A1",
+   "topic": "Registry details for each additional entity covered",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-scope"
+   ],
+   "evidence_hint": "Registry extracts for each additional entity, and confirmation the signing board member can represent them all.",
+   "depends_on": {
+    "question": "qs/A1.6",
+    "when": "yes"
+   }
+  },
+  {
+   "id": "qs/A1.7",
+   "number": "A1.7",
+   "section": "qs/A1",
+   "topic": "Sector or industry the organisation mainly works in",
+   "answer_type": "single_choice",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "None needed beyond the chosen sector."
+  },
+  {
+   "id": "qs/A1.8",
+   "number": "A1.8",
+   "section": "qs/A1",
+   "topic": "Public web address of the organisation",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "None needed."
+  },
+  {
+   "id": "qs/A1.9",
+   "number": "A1.9",
+   "section": "qs/A1",
+   "topic": "First certification or renewal of an earlier certificate",
+   "answer_type": "single_choice",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Previous certificate number and date, if a renewal."
+  },
+  {
+   "id": "qs/A1.10",
+   "number": "A1.10",
+   "section": "qs/A1",
+   "topic": "Main drivers for certifying, such as contracts, grants, regulators or insurance",
+   "answer_type": "multi_choice",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Contract clause, tender or insurer letter that requires CE, if any (not protectively marked)."
+  },
+  {
+   "id": "qs/A1.10.1",
+   "number": "A1.10.1",
+   "section": "qs/A1",
+   "topic": "Customer whose contract calls for certification",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Name of contracting organisation, if not confidential.",
+   "depends_on": {
+    "question": "qs/A1.10",
+    "when": "commercial contract reason chosen"
+   }
+  },
+  {
+   "id": "qs/A1.10.2",
+   "number": "A1.10.2",
+   "section": "qs/A1",
+   "topic": "Public sector buyer and contract reference behind the application",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Contract number and contracting authority.",
+   "depends_on": {
+    "question": "qs/A1.10",
+    "when": "government contract reason chosen"
+   }
+  },
+  {
+   "id": "qs/A1.10.3",
+   "number": "A1.10.3",
+   "section": "qs/A1",
+   "topic": "Funding body whose grant calls for certification",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Grant award letter.",
+   "depends_on": {
+    "question": "qs/A1.10",
+    "when": "grant reason chosen"
+   }
+  },
+  {
+   "id": "qs/A1.10.4",
+   "number": "A1.10.4",
+   "section": "qs/A1",
+   "topic": "Regulator that expects certification",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Regulator name and the rule that requires CE.",
+   "depends_on": {
+    "question": "qs/A1.10",
+    "when": "regulator reason chosen"
+   }
+  },
+  {
+   "id": "qs/A1.10.5",
+   "number": "A1.10.5",
+   "section": "qs/A1",
+   "topic": "Free-text explanation for a driver not in the list",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Short free-text reason.",
+   "depends_on": {
+    "question": "qs/A1.10",
+    "when": "other reason chosen"
+   }
+  },
+  {
+   "id": "qs/A1.11",
+   "number": "A1.11",
+   "section": "qs/A1",
+   "topic": "Confirmation that the NCSC requirements document has been read",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/intro-responsibility"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-applicant"
+   ],
+   "evidence_hint": "Record that the responsible person read Requirements for IT Infrastructure v3.3 (date read)."
+  },
+  {
+   "id": "qs/A1.12",
+   "number": "A1.12",
+   "section": "qs/A1",
+   "topic": "Use of an NCSC-assured adviser during preparation",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Name of the assured Cyber Advisor and date of contact, if used."
+  },
+  {
+   "id": "qs/A1.13",
+   "number": "A1.13",
+   "section": "qs/A1",
+   "topic": "Consent to breach follow-up contact from the delivery partner and its partners",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "None needed (consent choice)."
+  },
+  {
+   "id": "qs/A1.14",
+   "number": "A1.14",
+   "section": "qs/A1",
+   "topic": "Channel through which the organisation first learned of the scheme",
+   "answer_type": "single_choice",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "None needed."
+  },
+  {
+   "id": "qs/A1.15",
+   "number": "A1.15",
+   "section": "qs/A1",
+   "topic": "Consent to research contact from the delivery partner",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "None needed (consent choice)."
+  },
+  {
+   "id": "qs/A1.16",
+   "number": "A1.16",
+   "section": "qs/A1",
+   "topic": "Registration with the NCSC Early Warning notification service",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "NCSC Early Warning registration confirmation, if signed up."
+  },
+  {
+   "id": "qs/A2.1",
+   "number": "A2.1",
+   "section": "qs/A2",
+   "topic": "Choice between whole-organisation scope and a partial scope",
+   "answer_type": "single_choice",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-overview-01",
+    "ce-req/scope-overview-02",
+    "ce-req/scope-overview-04"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-scope",
+    "ce-req/term-sub-set"
+   ],
+   "evidence_hint": "Scope statement and network diagram showing any excluded sub-sets."
+  },
+  {
+   "id": "qs/A2.2",
+   "number": "A2.2",
+   "section": "qs/A2",
+   "topic": "Written boundary statement for a partial scope",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-overview-01",
+    "ce-req/scope-overview-04"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-scope",
+    "ce-req/term-sub-set"
+   ],
+   "evidence_hint": "Written scope description matching the network diagram.",
+   "depends_on": {
+    "question": "qs/A2.1",
+    "when": "partial scope"
+   }
+  },
+  {
+   "id": "qs/A2.2.1",
+   "number": "A2.2.1",
+   "section": "qs/A2",
+   "topic": "Networks left out of scope by segregating them as a sub-set",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-overview-02",
+    "ce-req/scope-overview-04"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-sub-set",
+    "ce-req/term-scope"
+   ],
+   "evidence_hint": "Description of each excluded network and why it is excluded.",
+   "depends_on": {
+    "question": "qs/A2.1",
+    "when": "partial scope"
+   }
+  },
+  {
+   "id": "qs/A2.2.2",
+   "number": "A2.2.2",
+   "section": "qs/A2",
+   "topic": "Technical means, such as firewall or VLAN, separating each sub-set",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/scope-overview-02"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-sub-set",
+    "ce-req/term-boundary-firewall"
+   ],
+   "evidence_hint": "Firewall or VLAN configuration showing the segregation of each sub-set.",
+   "depends_on": {
+    "question": "qs/A2.1",
+    "when": "partial scope"
+   }
+  },
+  {
+   "id": "qs/A2.3",
+   "number": "A2.3",
+   "section": "qs/A2",
+   "topic": "Mapping of in-scope networks onto the sites listed earlier",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-overview-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-scope"
+   ],
+   "evidence_hint": "Site list mapped to the in-scope networks."
+  },
+  {
+   "id": "qs/A2.3.1",
+   "number": "A2.3.1",
+   "section": "qs/A2",
+   "topic": "Whether each site has its own internet link",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-overview-05",
+    "ce-req/scope-overview-05-02"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-scope"
+   ],
+   "evidence_hint": "List of internet connections per site."
+  },
+  {
+   "id": "qs/A2.3.2",
+   "number": "A2.3.2",
+   "section": "qs/A2",
+   "topic": "How sites without their own internet link are joined up",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-overview-05",
+    "ce-req/scope-overview-05-03"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-scope"
+   ],
+   "evidence_hint": "Diagram of inter-site links.",
+   "depends_on": {
+    "question": "qs/A2.3.1",
+    "when": "no"
+   }
+  },
+  {
+   "id": "qs/A2.4",
+   "number": "A2.4",
+   "section": "qs/A2",
+   "topic": "Register of networks inside the scope boundary, including wireless",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-overview-01",
+    "ce-req/scope-overview-05",
+    "ce-req/scope-wireless",
+    "ce-req/scope-wireless-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-scope"
+   ],
+   "evidence_hint": "Network register: name, location, purpose (no IP addresses)."
+  },
+  {
+   "id": "qs/A2.4.1",
+   "number": "A2.4.1",
+   "section": "qs/A2",
+   "topic": "Number of staff working from home or remotely",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-home-working-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-devices"
+   ],
+   "evidence_hint": "Count of staff permitted to work remotely, from HR or IT records."
+  },
+  {
+   "id": "qs/A2.4.2",
+   "number": "A2.4.2",
+   "section": "qs/A2",
+   "topic": "Remote access path: home router, issued router or corporate VPN",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-home-working-01",
+    "ce-req/scope-home-working-02",
+    "ce-req/scope-home-working-03",
+    "ce-req/scope-home-working-04"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-corporate-vpn",
+    "ce-req/term-software-firewall",
+    "ce-req/term-organisational-data",
+    "ce-req/term-organisational-service"
+   ],
+   "evidence_hint": "Description of remote access method (home router, business router, VPN)."
+  },
+  {
+   "id": "qs/A2.5",
+   "number": "A2.5",
+   "section": "qs/A2",
+   "topic": "Make, model and count of in-scope routers and firewalls",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/scope-overview-05-03",
+    "ce-req/scope-home-working-02",
+    "ce-req/ctl-firewalls-req-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-boundary-firewall",
+    "ce-req/term-devices"
+   ],
+   "evidence_hint": "Asset register entries for every router and firewall: make, model, quantity."
+  },
+  {
+   "id": "qs/A2.5.1",
+   "number": "A2.5.1",
+   "section": "qs/A2",
+   "topic": "Network devices that create sub-set segregation in a partial scope",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/scope-overview-02"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-sub-set",
+    "ce-req/term-devices"
+   ],
+   "evidence_hint": "Make and model of devices that create each sub-set.",
+   "depends_on": {
+    "question": "qs/A2.1",
+    "when": "partial scope"
+   }
+  },
+  {
+   "id": "qs/A2.6",
+   "number": "A2.6",
+   "section": "qs/A2",
+   "topic": "Counts and operating systems of computers and virtual desktops, BYOD included",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-overview-06",
+    "ce-req/scope-byod-01",
+    "ce-req/scope-third-party-devices-01",
+    "ce-req/scope-third-party-devices-table-02"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-devices"
+   ],
+   "evidence_hint": "Asset register summary of laptops, desktops and virtual desktops with make, OS edition and feature version (including BYOD); ESU subscription proof for any Windows 10."
+  },
+  {
+   "id": "qs/A2.6.1",
+   "number": "A2.6.1",
+   "section": "qs/A2",
+   "topic": "Count, make and operating system of thin client devices",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-overview-06"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-thin-client",
+    "ce-req/term-devices"
+   ],
+   "evidence_hint": "Asset register summary of thin clients with make and OS."
+  },
+  {
+   "id": "qs/A2.7",
+   "number": "A2.7",
+   "section": "qs/A2",
+   "topic": "Physical and virtual servers, hypervisors and VDI hosts with their operating systems",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-overview-05"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-servers",
+    "ce-req/term-devices"
+   ],
+   "evidence_hint": "Server and hypervisor inventory with OS versions."
+  },
+  {
+   "id": "qs/A2.8",
+   "number": "A2.8",
+   "section": "qs/A2",
+   "topic": "Counts and operating systems of tablets and phones, personal ones included",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-byod-01",
+    "ce-req/scope-byod-02",
+    "ce-req/scope-overview-06"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-devices"
+   ],
+   "evidence_hint": "Inventory of tablets and phones (corporate and BYOD) with make and OS version."
+  },
+  {
+   "id": "qs/A2.9",
+   "number": "A2.9",
+   "section": "qs/A2",
+   "topic": "Register of third-party cloud services, whether IaaS, PaaS or SaaS",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/scope-overview-07",
+    "ce-req/scope-cloud-01",
+    "ce-req/scope-cloud-02",
+    "ce-req/scope-cloud-iaas",
+    "ce-req/scope-cloud-paas",
+    "ce-req/scope-cloud-saas",
+    "ce-req/scope-cloud-03"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-cloud-service",
+    "ce-req/term-iaas",
+    "ce-req/term-paas",
+    "ce-req/term-saas"
+   ],
+   "evidence_hint": "Cloud service register (IaaS, PaaS, SaaS, including social media accounts)."
+  },
+  {
+   "id": "qs/A2.10",
+   "number": "A2.10",
+   "section": "qs/A2",
+   "topic": "Named internal person accountable for in-scope IT",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [
+    "ce-req/intro-responsibility",
+    "ce-req/scope-third-party-accounts-02"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-applicant"
+   ],
+   "evidence_hint": "Name and role of the internal person responsible for IT (not the outsourced provider)."
+  },
+  {
+   "id": "qs/A3.1",
+   "number": "A3.1",
+   "section": "qs/A3",
+   "topic": "Eligibility for the bundled cyber insurance: home base and turnover",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Latest accounts showing turnover; head office address."
+  },
+  {
+   "id": "qs/A3.2",
+   "number": "A3.2",
+   "section": "qs/A3",
+   "topic": "Opt-in or opt-out decision for the bundled cyber insurance",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Board decision to opt in or out.",
+   "depends_on": {
+    "question": "qs/A3.1",
+    "when": "yes"
+   }
+  },
+  {
+   "id": "qs/A3.3",
+   "number": "A3.3",
+   "section": "qs/A3",
+   "topic": "Mailbox that should receive the insurance policy documents",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [],
+   "requirements": [],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Monitored mailbox for insurance documents.",
+   "depends_on": {
+    "question": "qs/A3.2",
+    "when": "yes"
+   }
+  },
+  {
+   "id": "qs/A4.1",
+   "number": "A4.1",
+   "section": "qs/A4",
+   "topic": "Boundary firewalls sitting between internal devices and the internet",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-01"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-01"
+   ],
+   "terms": [
+    "ce-req/term-boundary-firewall",
+    "ce-req/term-devices"
+   ],
+   "evidence_hint": "Network diagram showing firewalls at each internet boundary; device list."
+  },
+  {
+   "id": "qs/A4.1.1",
+   "number": "A4.1.1",
+   "section": "qs/A4",
+   "topic": "Host-based firewalls switched on across computers and servers",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-01",
+    "ce-req/ctl-firewalls-req-03",
+    "ce-req/scope-home-working-03"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-software-firewall"
+   ],
+   "evidence_hint": "Policy or MDM/GPO report showing the host firewall is on for every computer and server."
+  },
+  {
+   "id": "qs/A4.1.2",
+   "number": "A4.1.2",
+   "section": "qs/A4",
+   "topic": "Operating systems shipped without a built-in host firewall",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-software-firewall"
+   ],
+   "evidence_hint": "List of any OS without a built-in firewall, with justification.",
+   "depends_on": {
+    "question": "qs/A4.1.1",
+    "when": "no"
+   }
+  },
+  {
+   "id": "qs/A4.2",
+   "number": "A4.2",
+   "section": "qs/A4",
+   "topic": "Factory admin passwords replaced on routers and boundary firewalls",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "firewalls",
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-02-01"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-01"
+   ],
+   "terms": [
+    "ce-req/term-boundary-firewall",
+    "ce-req/term-administrative-accounts",
+    "ce-req/term-password-based-authentication"
+   ],
+   "evidence_hint": "Change record showing default admin passwords were changed on each router/firewall."
+  },
+  {
+   "id": "qs/A4.2.1",
+   "number": "A4.2.1",
+   "section": "qs/A4",
+   "topic": "Procedure followed when setting or changing firewall admin credentials",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-02-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-administrative-accounts",
+    "ce-req/term-password-based-authentication"
+   ],
+   "evidence_hint": "Written steps for rotating the firewall admin credential, with a named owner."
+  },
+  {
+   "id": "qs/A4.3",
+   "number": "A4.3",
+   "section": "qs/A4",
+   "topic": "How the firewall admin login is secured: password strength, MFA or passwordless",
+   "answer_type": "single_choice",
+   "auto_fail": false,
+   "controls": [
+    "firewalls",
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-02-01",
+    "ce-req/ctl-user-access-control-req-06",
+    "ce-req/ctl-user-access-control-req-06-01",
+    "ce-req/ctl-user-access-control-req-06-02",
+    "ce-req/ctl-user-access-control-req-06-03"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-mfa",
+    "ce-req/term-passwordless-authentication",
+    "ce-req/term-password-based-authentication"
+   ],
+   "evidence_hint": "Screenshot or config export of the firewall admin authentication settings."
+  },
+  {
+   "id": "qs/A4.4",
+   "number": "A4.4",
+   "section": "qs/A4",
+   "topic": "Replacing firewall credentials after a known or suspected compromise",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "firewalls",
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-08",
+    "ce-req/ctl-firewalls-req-02-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-administrative-accounts"
+   ],
+   "evidence_hint": "Incident procedure covering firewall password change on suspected compromise."
+  },
+  {
+   "id": "qs/A4.5",
+   "number": "A4.5",
+   "section": "qs/A4",
+   "topic": "Overall process for managing firewall configuration and changes",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-02",
+    "ce-req/ctl-firewalls-req-02-04",
+    "ce-req/ctl-firewalls-req-02-05"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-boundary-firewall"
+   ],
+   "evidence_hint": "Firewall change management procedure."
+  },
+  {
+   "id": "qs/A4.6",
+   "number": "A4.6",
+   "section": "qs/A4",
+   "topic": "Periodic review of firewall rules within the past year",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-02-05",
+    "ce-req/ctl-firewalls-req-02-04"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-boundary-firewall"
+   ],
+   "evidence_hint": "Dated record of the last firewall rule review (within 12 months) and who did it."
+  },
+  {
+   "id": "qs/A4.7",
+   "number": "A4.7",
+   "section": "qs/A4",
+   "topic": "Whether unauthenticated inbound traffic gets through the firewall",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-02-03"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-01"
+   ],
+   "terms": [
+    "ce-req/term-boundary-firewall"
+   ],
+   "evidence_hint": "Firewall rule export showing default deny for unauthenticated inbound traffic."
+  },
+  {
+   "id": "qs/A4.8",
+   "number": "A4.8",
+   "section": "qs/A4",
+   "topic": "Sign-off and record keeping for each permitted inbound rule",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-02-04"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-01"
+   ],
+   "terms": [
+    "ce-req/term-boundary-firewall"
+   ],
+   "evidence_hint": "Register of allowed inbound rules, each with business need and authoriser sign-off."
+  },
+  {
+   "id": "qs/A4.9",
+   "number": "A4.9",
+   "section": "qs/A4",
+   "topic": "Whether the firewall admin interface is reachable from the internet",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-02-02"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-01"
+   ],
+   "terms": [
+    "ce-req/term-boundary-firewall"
+   ],
+   "evidence_hint": "Config showing whether the admin interface is reachable from the internet."
+  },
+  {
+   "id": "qs/A4.10",
+   "number": "A4.10",
+   "section": "qs/A4",
+   "topic": "Recorded business need for internet-facing firewall administration",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "firewalls"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-02-02"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-boundary-firewall"
+   ],
+   "evidence_hint": "Documented business need for internet-facing admin access.",
+   "depends_on": {
+    "question": "qs/A4.9",
+    "when": "yes"
+   }
+  },
+  {
+   "id": "qs/A4.11",
+   "number": "A4.11",
+   "section": "qs/A4",
+   "topic": "Safeguard on internet-facing firewall admin: MFA, or allow list with managed passwords",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "firewalls",
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-firewalls-req-02-02",
+    "ce-req/ctl-firewalls-req-02-02-01",
+    "ce-req/ctl-firewalls-req-02-02-02"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-01"
+   ],
+   "terms": [
+    "ce-req/term-mfa",
+    "ce-req/term-boundary-firewall"
+   ],
+   "evidence_hint": "Config showing MFA or an IP allow list plus managed passwords on the admin interface.",
+   "depends_on": {
+    "question": "qs/A4.9",
+    "when": "yes"
+   }
+  },
+  {
+   "id": "qs/A5.1",
+   "number": "A5.1",
+   "section": "qs/A5",
+   "topic": "Removal or disabling of unused software and services on devices and cloud",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "secure-configuration"
+   ],
+   "requirements": [
+    "ce-req/ctl-secure-configuration-req-01",
+    "ce-req/ctl-secure-configuration-req-01-03"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-software",
+    "ce-req/term-devices",
+    "ce-req/term-cloud-service"
+   ],
+   "evidence_hint": "Software baseline/build standard and periodic review record of installed apps and services."
+  },
+  {
+   "id": "qs/A5.2",
+   "number": "A5.2",
+   "section": "qs/A5",
+   "topic": "Only needed, actively used accounts on devices and cloud services",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "secure-configuration",
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-secure-configuration-req-01-01",
+    "ce-req/ctl-user-access-control-req-01-03"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-administrative-accounts",
+    "ce-req/term-devices",
+    "ce-req/term-cloud-service"
+   ],
+   "evidence_hint": "Account review record across devices and cloud services."
+  },
+  {
+   "id": "qs/A5.3",
+   "number": "A5.3",
+   "section": "qs/A5",
+   "topic": "Factory account passwords replaced on end-user devices and servers",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "secure-configuration",
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-secure-configuration-req-01-02"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-password-based-authentication",
+    "ce-req/term-devices"
+   ],
+   "evidence_hint": "Build checklist showing default passwords changed; password policy settings."
+  },
+  {
+   "id": "qs/A5.4",
+   "number": "A5.4",
+   "section": "qs/A5",
+   "topic": "Internet-facing services the organisation runs that hold non-public data",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "secure-configuration"
+   ],
+   "requirements": [
+    "ce-req/ctl-secure-configuration-req-01-05"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-01"
+   ],
+   "terms": [
+    "ce-req/term-organisational-data",
+    "ce-req/term-organisational-service"
+   ],
+   "evidence_hint": "List of externally reachable services that hold non-public data."
+  },
+  {
+   "id": "qs/A5.5",
+   "number": "A5.5",
+   "section": "qs/A5",
+   "topic": "Authentication method guarding those internet-facing services",
+   "answer_type": "single_choice",
+   "auto_fail": false,
+   "controls": [
+    "secure-configuration",
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-secure-configuration-req-01-05",
+    "ce-req/ctl-user-access-control-req-02",
+    "ce-req/ctl-user-access-control-req-06"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-01"
+   ],
+   "terms": [
+    "ce-req/term-mfa",
+    "ce-req/term-passwordless-authentication",
+    "ce-req/term-password-based-authentication"
+   ],
+   "evidence_hint": "Authentication configuration of each external service.",
+   "depends_on": {
+    "question": "qs/A5.4",
+    "when": "yes"
+   }
+  },
+  {
+   "id": "qs/A5.6",
+   "number": "A5.6",
+   "section": "qs/A5",
+   "topic": "Resetting external-service credentials after a suspected compromise",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "secure-configuration",
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-08"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-password-based-authentication"
+   ],
+   "evidence_hint": "Procedure for resetting external-service passwords on suspected compromise."
+  },
+  {
+   "id": "qs/A5.7",
+   "number": "A5.7",
+   "section": "qs/A5",
+   "topic": "Guessing-attack defence on external services that do not use MFA",
+   "answer_type": "single_choice",
+   "auto_fail": false,
+   "controls": [
+    "secure-configuration",
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-05",
+    "ce-req/ctl-user-access-control-req-05-02",
+    "ce-req/ctl-user-access-control-req-05-03"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-01"
+   ],
+   "terms": [
+    "ce-req/term-password-based-authentication"
+   ],
+   "evidence_hint": "Lockout or throttling settings of each external service not using MFA.",
+   "depends_on": {
+    "question": "qs/A5.5",
+    "when": "an external service does not use MFA"
+   }
+  },
+  {
+   "id": "qs/A5.8",
+   "number": "A5.8",
+   "section": "qs/A5",
+   "topic": "Auto-run and silent execution of downloaded or imported files switched off",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "secure-configuration"
+   ],
+   "requirements": [
+    "ce-req/ctl-secure-configuration-req-01-04"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-03"
+   ],
+   "terms": [
+    "ce-req/term-software"
+   ],
+   "evidence_hint": "GPO/MDM setting or screenshot showing auto-run disabled or set to prompt."
+  },
+  {
+   "id": "qs/A5.9",
+   "number": "A5.9",
+   "section": "qs/A5",
+   "topic": "Lock on devices used in person, before installed software can be reached",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "secure-configuration"
+   ],
+   "requirements": [
+    "ce-req/ctl-secure-configuration-req-01-06",
+    "ce-req/ctl-secure-configuration-req-02"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-device-unlocking",
+    "ce-req/term-devices"
+   ],
+   "evidence_hint": "MDM/GPO policy enforcing screen lock with biometric, password or PIN."
+  },
+  {
+   "id": "qs/A5.10",
+   "number": "A5.10",
+   "section": "qs/A5",
+   "topic": "Unlock method, credential length and guessing limits for devices",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "secure-configuration"
+   ],
+   "requirements": [
+    "ce-req/ctl-secure-configuration-req-02",
+    "ce-req/ctl-secure-configuration-req-03",
+    "ce-req/ctl-secure-configuration-req-03-01",
+    "ce-req/ctl-secure-configuration-req-03-02",
+    "ce-req/ctl-secure-configuration-req-04",
+    "ce-req/ctl-secure-configuration-req-05"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-device-unlocking"
+   ],
+   "evidence_hint": "Device unlock policy (method, PIN length at least 6 where PIN only unlocks the device, lockout or throttling)."
+  },
+  {
+   "id": "qs/A6.1",
+   "number": "A6.1",
+   "section": "qs/A6",
+   "topic": "Vendor support status of every operating system and firmware in use",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01",
+    "ce-req/ctl-security-update-mgmt-req-01-01"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-02"
+   ],
+   "terms": [
+    "ce-req/term-licensed-and-supported",
+    "ce-req/term-software",
+    "ce-req/term-vulnerability-fixes"
+   ],
+   "evidence_hint": "OS and firmware inventory with vendor support end dates; ESU proof if applicable."
+  },
+  {
+   "id": "qs/A6.2",
+   "number": "A6.2",
+   "section": "qs/A6",
+   "topic": "Supplier support for all other installed software",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01",
+    "ce-req/ctl-security-update-mgmt-req-01-01"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-02"
+   ],
+   "terms": [
+    "ce-req/term-licensed-and-supported",
+    "ce-req/term-software"
+   ],
+   "evidence_hint": "Software inventory with vendor support status."
+  },
+  {
+   "id": "qs/A6.2.1",
+   "number": "A6.2.1",
+   "section": "qs/A6",
+   "topic": "Inventory of web browsers in use",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-software"
+   ],
+   "evidence_hint": "Browser names and versions from the inventory."
+  },
+  {
+   "id": "qs/A6.2.2",
+   "number": "A6.2.2",
+   "section": "qs/A6",
+   "topic": "Inventory of malware protection products in use",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management",
+    "malware-protection"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-01",
+    "ce-req/ctl-malware-protection-req-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-software",
+    "ce-req/term-malware"
+   ],
+   "evidence_hint": "Malware protection product names and versions."
+  },
+  {
+   "id": "qs/A6.2.3",
+   "number": "A6.2.3",
+   "section": "qs/A6",
+   "topic": "Mail client software present on endpoints and servers",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-software"
+   ],
+   "evidence_hint": "Email application names and versions."
+  },
+  {
+   "id": "qs/A6.2.4",
+   "number": "A6.2.4",
+   "section": "qs/A6",
+   "topic": "Productivity suites used to produce documents and other business data",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-software",
+    "ce-req/term-organisational-data"
+   ],
+   "evidence_hint": "Office application names and versions."
+  },
+  {
+   "id": "qs/A6.3",
+   "number": "A6.3",
+   "section": "qs/A6",
+   "topic": "Licence and vendor support gaps among in-scope software and cloud services",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-licensed-and-supported",
+    "ce-req/term-cloud-service"
+   ],
+   "evidence_hint": "Licence records and support status for all in-scope software and cloud services."
+  },
+  {
+   "id": "qs/A6.3.1",
+   "number": "A6.3.1",
+   "section": "qs/A6",
+   "topic": "Named items that are unlicensed or out of support",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-01",
+    "ce-req/ctl-security-update-mgmt-req-01-02"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-licensed-and-supported"
+   ],
+   "evidence_hint": "List of any unlicensed or unsupported items.",
+   "depends_on": {
+    "question": "qs/A6.3",
+    "when": "yes"
+   }
+  },
+  {
+   "id": "qs/A6.4",
+   "number": "A6.4",
+   "section": "qs/A6",
+   "topic": "Fourteen-day deadline for serious operating system and network firmware fixes",
+   "answer_type": "yes_no",
+   "auto_fail": true,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-04",
+    "ce-req/ctl-security-update-mgmt-req-01-04-01",
+    "ce-req/ctl-security-update-mgmt-req-01-04-02",
+    "ce-req/ctl-security-update-mgmt-req-01-04-03",
+    "ce-req/ctl-security-update-mgmt-req-02"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-02"
+   ],
+   "terms": [
+    "ce-req/term-vulnerability-fixes",
+    "ce-req/term-vulnerabilities",
+    "ce-req/term-software"
+   ],
+   "evidence_hint": "Patch reports showing high/critical OS and firmware fixes applied within 14 days of release."
+  },
+  {
+   "id": "qs/A6.4.1",
+   "number": "A6.4.1",
+   "section": "qs/A6",
+   "topic": "Automatic updating for operating systems",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-03"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-software"
+   ],
+   "evidence_hint": "MDM/GPO/WSUS settings showing OS auto-update enabled."
+  },
+  {
+   "id": "qs/A6.4.2",
+   "number": "A6.4.2",
+   "section": "qs/A6",
+   "topic": "Manual route for timely OS and firmware fixes where automation is off",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-04",
+    "ce-req/ctl-security-update-mgmt-req-01-03"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-vulnerability-fixes"
+   ],
+   "evidence_hint": "Manual patch procedure and log for systems without auto-update."
+  },
+  {
+   "id": "qs/A6.5",
+   "number": "A6.5",
+   "section": "qs/A6",
+   "topic": "Fourteen-day deadline for serious application and extension fixes",
+   "answer_type": "yes_no",
+   "auto_fail": true,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-04",
+    "ce-req/ctl-security-update-mgmt-req-01-04-01",
+    "ce-req/ctl-security-update-mgmt-req-01-04-02",
+    "ce-req/ctl-security-update-mgmt-req-01-04-03",
+    "ce-req/ctl-security-update-mgmt-req-02"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-02"
+   ],
+   "terms": [
+    "ce-req/term-vulnerability-fixes",
+    "ce-req/term-vulnerabilities",
+    "ce-req/term-software"
+   ],
+   "evidence_hint": "Application patch reports showing high/critical fixes applied within 14 days."
+  },
+  {
+   "id": "qs/A6.5.1",
+   "number": "A6.5.1",
+   "section": "qs/A6",
+   "topic": "Automatic updating for applications",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-03"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-software"
+   ],
+   "evidence_hint": "Settings showing application auto-update enabled."
+  },
+  {
+   "id": "qs/A6.5.2",
+   "number": "A6.5.2",
+   "section": "qs/A6",
+   "topic": "Manual route for timely application fixes where automation is off",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-04"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-vulnerability-fixes"
+   ],
+   "evidence_hint": "Manual application patch procedure and log."
+  },
+  {
+   "id": "qs/A6.6",
+   "number": "A6.6",
+   "section": "qs/A6",
+   "topic": "Removal of software that has reached end of vendor support",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-02"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-02"
+   ],
+   "terms": [
+    "ce-req/term-licensed-and-supported",
+    "ce-req/term-software"
+   ],
+   "evidence_hint": "Removal records for end-of-life software."
+  },
+  {
+   "id": "qs/A6.7",
+   "number": "A6.7",
+   "section": "qs/A6",
+   "topic": "Isolating business-critical unsupported software in an internet-blocked sub-set",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "security-update-management"
+   ],
+   "requirements": [
+    "ce-req/ctl-security-update-mgmt-req-01-02",
+    "ce-req/scope-overview-02"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-sub-set",
+    "ce-req/term-licensed-and-supported"
+   ],
+   "evidence_hint": "Description of the isolated sub-set (no internet access) holding any unsupported software, or a declaration that none is used."
+  },
+  {
+   "id": "qs/A7.1",
+   "number": "A7.1",
+   "section": "qs/A7",
+   "topic": "Approval step before any user account is created",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01",
+    "ce-req/ctl-user-access-control-req-01-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Joiner procedure and approval records for new accounts."
+  },
+  {
+   "id": "qs/A7.2",
+   "number": "A7.2",
+   "section": "qs/A7",
+   "topic": "Individual credentials for every user and admin login; no sharing",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01-02"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-administrative-accounts"
+   ],
+   "evidence_hint": "Account list showing one named account per person; no shared logins."
+  },
+  {
+   "id": "qs/A7.3",
+   "number": "A7.3",
+   "section": "qs/A7",
+   "topic": "Disabling or deleting accounts belonging to people who have left",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01-03"
+   ],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Leaver procedure and disablement records."
+  },
+  {
+   "id": "qs/A7.4",
+   "number": "A7.4",
+   "section": "qs/A7",
+   "topic": "Least privilege: each person's access matches their present role",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01",
+    "ce-req/ctl-user-access-control-req-01-06"
+   ],
+   "ceplus_tests": [],
+   "terms": [],
+   "evidence_hint": "Role-based access matrix and mover procedure."
+  },
+  {
+   "id": "qs/A7.5",
+   "number": "A7.5",
+   "section": "qs/A7",
+   "topic": "Approval route for granting administrator rights",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01",
+    "ce-req/ctl-user-access-control-req-01-01"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-administrative-accounts"
+   ],
+   "evidence_hint": "Admin access approval procedure and approvals by a senior person."
+  },
+  {
+   "id": "qs/A7.6",
+   "number": "A7.6",
+   "section": "qs/A7",
+   "topic": "Dedicated accounts kept solely for administrative work",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01-05"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-05"
+   ],
+   "terms": [
+    "ce-req/term-administrative-accounts"
+   ],
+   "evidence_hint": "List showing separate admin and user accounts, including cloud admins."
+  },
+  {
+   "id": "qs/A7.7",
+   "number": "A7.7",
+   "section": "qs/A7",
+   "topic": "Keeping admin accounts away from email, web browsing and daily work",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01-05"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-05"
+   ],
+   "terms": [
+    "ce-req/term-administrative-accounts"
+   ],
+   "evidence_hint": "Policy or technical control stopping admin accounts browsing or using email; training record."
+  },
+  {
+   "id": "qs/A7.8",
+   "number": "A7.8",
+   "section": "qs/A7",
+   "topic": "Register of who holds administrator accounts",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01",
+    "ce-req/ctl-user-access-control-req-01-06"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-administrative-accounts"
+   ],
+   "evidence_hint": "Register of administrator accounts."
+  },
+  {
+   "id": "qs/A7.9",
+   "number": "A7.9",
+   "section": "qs/A7",
+   "topic": "Regular review of who keeps administrative access",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01-06"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-administrative-accounts"
+   ],
+   "evidence_hint": "Dated admin access reviews and removals."
+  },
+  {
+   "id": "qs/A7.10",
+   "number": "A7.10",
+   "section": "qs/A7",
+   "topic": "Guessing-attack defence on password systems, including passwordless fallbacks",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-05",
+    "ce-req/ctl-user-access-control-req-05-01",
+    "ce-req/ctl-user-access-control-req-05-02",
+    "ce-req/ctl-user-access-control-req-05-03"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-password-based-authentication",
+    "ce-req/term-mfa",
+    "ce-req/term-passwordless-authentication"
+   ],
+   "evidence_hint": "Lockout/throttling or MFA settings for each password-protected system."
+  },
+  {
+   "id": "qs/A7.11",
+   "number": "A7.11",
+   "section": "qs/A7",
+   "topic": "Technical enforcement of password length, deny lists or MFA",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-06",
+    "ce-req/ctl-user-access-control-req-06-01",
+    "ce-req/ctl-user-access-control-req-06-02",
+    "ce-req/ctl-user-access-control-req-06-03",
+    "ce-req/ctl-user-access-control-req-03"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-password-based-authentication",
+    "ce-req/term-mfa"
+   ],
+   "evidence_hint": "Password policy settings (MFA, 12-character minimum, or 8-character minimum with deny list)."
+  },
+  {
+   "id": "qs/A7.12",
+   "number": "A7.12",
+   "section": "qs/A7",
+   "topic": "Helping staff choose unique, strong passwords and store them safely",
+   "answer_type": "text",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-07",
+    "ce-req/ctl-user-access-control-req-07-01",
+    "ce-req/ctl-user-access-control-req-07-02",
+    "ce-req/ctl-user-access-control-req-07-03",
+    "ce-req/ctl-user-access-control-req-07-04",
+    "ce-req/ctl-user-access-control-req-07-05"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-password-based-authentication"
+   ],
+   "evidence_hint": "Staff password guidance, training records, password manager provision."
+  },
+  {
+   "id": "qs/A7.13",
+   "number": "A7.13",
+   "section": "qs/A7",
+   "topic": "Response process for suspected credential or account compromise",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-08"
+   ],
+   "ceplus_tests": [],
+   "terms": [
+    "ce-req/term-password-based-authentication"
+   ],
+   "evidence_hint": "Procedure for prompt password change on suspected compromise."
+  },
+  {
+   "id": "qs/A7.14",
+   "number": "A7.14",
+   "section": "qs/A7",
+   "topic": "Whether each cloud service offers MFA at all",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01-04"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-04"
+   ],
+   "terms": [
+    "ce-req/term-mfa",
+    "ce-req/term-cloud-service"
+   ],
+   "evidence_hint": "Cloud service register showing MFA availability for each service."
+  },
+  {
+   "id": "qs/A7.15",
+   "number": "A7.15",
+   "section": "qs/A7",
+   "topic": "Cloud services that offer no MFA option whatsoever",
+   "answer_type": "text",
+   "auto_fail": true,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01-04"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-04"
+   ],
+   "terms": [
+    "ce-req/term-mfa",
+    "ce-req/term-cloud-service"
+   ],
+   "evidence_hint": "List of cloud services with no MFA option and evidence that none is offered.",
+   "depends_on": {
+    "question": "qs/A7.14",
+    "when": "no"
+   }
+  },
+  {
+   "id": "qs/A7.16",
+   "number": "A7.16",
+   "section": "qs/A7",
+   "topic": "MFA enforced for every cloud service administrator",
+   "answer_type": "yes_no",
+   "auto_fail": true,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01-04",
+    "ce-req/ctl-user-access-control-req-02"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-04"
+   ],
+   "terms": [
+    "ce-req/term-mfa",
+    "ce-req/term-cloud-service",
+    "ce-req/term-administrative-accounts"
+   ],
+   "evidence_hint": "MFA enforcement report for every cloud admin account."
+  },
+  {
+   "id": "qs/A7.17",
+   "number": "A7.17",
+   "section": "qs/A7",
+   "topic": "MFA enforced for every ordinary cloud service user",
+   "answer_type": "yes_no",
+   "auto_fail": true,
+   "controls": [
+    "user-access-control"
+   ],
+   "requirements": [
+    "ce-req/ctl-user-access-control-req-01-04",
+    "ce-req/ctl-user-access-control-req-02"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-04"
+   ],
+   "terms": [
+    "ce-req/term-mfa",
+    "ce-req/term-cloud-service"
+   ],
+   "evidence_hint": "MFA enforcement report for every cloud user account."
+  },
+  {
+   "id": "qs/A8.1",
+   "number": "A8.1",
+   "section": "qs/A8",
+   "topic": "Which malware defence, anti-malware or allow listing, covers each device type",
+   "answer_type": "multi_choice",
+   "auto_fail": false,
+   "controls": [
+    "malware-protection"
+   ],
+   "requirements": [
+    "ce-req/ctl-malware-protection-req-01",
+    "ce-req/ctl-malware-protection-req-02",
+    "ce-req/ctl-malware-protection-req-03"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-03"
+   ],
+   "terms": [
+    "ce-req/term-malware",
+    "ce-req/term-devices"
+   ],
+   "evidence_hint": "Per device type, which mechanism is used (anti-malware and/or allow listing)."
+  },
+  {
+   "id": "qs/A8.2",
+   "number": "A8.2",
+   "section": "qs/A8",
+   "topic": "Anti-malware kept current and stopping malware once detected",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "malware-protection"
+   ],
+   "requirements": [
+    "ce-req/ctl-malware-protection-req-02",
+    "ce-req/ctl-malware-protection-req-02-01",
+    "ce-req/ctl-malware-protection-req-02-02",
+    "ce-req/ctl-malware-protection-req-02-03"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-03"
+   ],
+   "terms": [
+    "ce-req/term-malware"
+   ],
+   "evidence_hint": "Anti-malware console report showing updates and on-detection blocking.",
+   "depends_on": {
+    "question": "qs/A8.1",
+    "when": "anti-malware option chosen"
+   }
+  },
+  {
+   "id": "qs/A8.3",
+   "number": "A8.3",
+   "section": "qs/A8",
+   "topic": "Anti-malware web protection against malicious sites",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "malware-protection"
+   ],
+   "requirements": [
+    "ce-req/ctl-malware-protection-req-02",
+    "ce-req/ctl-malware-protection-req-02-04"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-03"
+   ],
+   "terms": [
+    "ce-req/term-malware"
+   ],
+   "evidence_hint": "Setting showing malicious website blocking (for example SmartScreen or web protection).",
+   "depends_on": {
+    "question": "qs/A8.1",
+    "when": "anti-malware option chosen"
+   }
+  },
+  {
+   "id": "qs/A8.4",
+   "number": "A8.4",
+   "section": "qs/A8",
+   "topic": "Blocking installation of unsigned or badly signed applications",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "malware-protection"
+   ],
+   "requirements": [
+    "ce-req/ctl-malware-protection-req-03",
+    "ce-req/ctl-malware-protection-req-03-02"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-03"
+   ],
+   "terms": [
+    "ce-req/term-malware",
+    "ce-req/term-software"
+   ],
+   "evidence_hint": "MDM/OS policy preventing unsigned app installs; no rooted or jailbroken devices.",
+   "depends_on": {
+    "question": "qs/A8.1",
+    "when": "allow listing option chosen"
+   }
+  },
+  {
+   "id": "qs/A8.5",
+   "number": "A8.5",
+   "section": "qs/A8",
+   "topic": "Organisation-approved application list and how it is kept current",
+   "answer_type": "yes_no",
+   "auto_fail": false,
+   "controls": [
+    "malware-protection"
+   ],
+   "requirements": [
+    "ce-req/ctl-malware-protection-req-03",
+    "ce-req/ctl-malware-protection-req-03-01",
+    "ce-req/ctl-malware-protection-req-03-02"
+   ],
+   "ceplus_tests": [
+    "ceplus/tc-03"
+   ],
+   "terms": [
+    "ce-req/term-software"
+   ],
+   "evidence_hint": "Current approved application list and approval records, covering BYOD.",
+   "depends_on": {
+    "question": "qs/A8.1",
+    "when": "allow listing option chosen"
+   }
+  }
+ ]
+}

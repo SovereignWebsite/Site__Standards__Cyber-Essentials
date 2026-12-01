@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta property="og:site_name" content="Cyber Essentials, as data">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent with consent</title>
+<meta name="description" content="How an AI agent may verify and fill your Cyber Essentials data: only under a consent record you wrote, read-only on live systems, never a pass.">
+<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/tools/agent.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agent with consent">
+<meta property="og:description" content="How an AI agent may verify and fill your Cyber Essentials data: only under a consent record you wrote, read-only on live systems, never a pass.">
+<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/tools/agent.html">
+<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:alt" content="Cyber Essentials, unit by unit: an independent, forkable tool">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Agent with consent">
+<meta name="twitter:description" content="How an AI agent may verify and fill your Cyber Essentials data: only under a consent record you wrote, read-only on live systems, never a pass.">
+<meta name="twitter:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/base.css">
+
+</head>
+<body>
+<!--chrome:top-->
+<nav class="wayfinder" aria-label="Sovereign Website network"><div class="wrap"><a href="https://sovereignweb.site/">Sovereign Website</a> › <a href="/">Cyber Essentials cell</a> › <span aria-current="page">tools › agent</span><span class="wf-r"><a href="/tools/">‹ up</a> · <a href="/agents/">Agent</a> · <a href="/start/#get-one">Connect</a> · <a href="/start/">Start</a> · <a href="/admin/">Admin</a></span></div></nav>
+<aside class="indep" aria-label="Independence notice"><div class="wrap"><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</div></aside>
+<header class="site"><div class="wrap"><a class="brand" href="/">Cyber Essentials <span>as data, for every unit</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/standard/">The standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/" aria-current="page">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">For consultants</a><a href="/studio/">Film</a><a href="/admin/">How it was made</a><a href="/start/">Start</a></nav></div></header>
+<!--/chrome:top-->
+<main><div class="wrap">
+
+<h1>An agent may help, on your terms</h1>
+<p class="lede">Most of Cyber Essentials is keeping a spreadsheet true: which devices, which accounts, which updates, which evidence. An agent is good at that. It works only inside your own fork or vault, and only under a consent record you wrote.</p>
+<figure class="card">
+<svg viewBox="0 0 720 170" role="img" aria-labelledby="ag-t" style="width:100%"><title id="ag-t">Flow: the owner writes a consent record; the agent reads exports, writes evidence and proposes a change; the owner reviews and merges</title>
+<defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+<g font-size="13" text-anchor="middle" fill="var(--fg)">
+<rect x="10" y="50" width="130" height="64" rx="10" fill="var(--card)" stroke="var(--fg)" stroke-width="2"/><text x="75" y="78">Owner writes</text><text x="75" y="96">consent record</text>
+<rect x="200" y="50" width="130" height="64" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="2"/><text x="265" y="78">Agent reads</text><text x="265" y="96">exports (read-only)</text>
+<rect x="390" y="50" width="130" height="64" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="2"/><text x="455" y="78">Agent writes</text><text x="455" y="96">evidence, proposes</text>
+<rect x="580" y="50" width="130" height="64" rx="10" fill="var(--card)" stroke="var(--fg)" stroke-width="2"/><text x="645" y="78">Owner reviews</text><text x="645" y="96">and merges</text>
+</g>
+<g stroke="var(--muted)" stroke-width="2" fill="none"><path d="M140 82H198" marker-end="url(#a2)"/><path d="M330 82H388" marker-end="url(#a2)"/><path d="M520 82H578" marker-end="url(#a2)"/></g>
+<text x="360" y="150" text-anchor="middle" font-size="12" fill="var(--muted)">never: change a live system · send data out · mark a control met by itself · report a pass</text>
+</svg></figure>
+<h2>The seven rules</h2>
+<ol>
+<li>No consent record, no access. The record names the unit, what may be read, what may be written, and an end date.</li>
+<li>Read-only on live systems. The agent reads exports you give it, or read-only scopes you set up.</li>
+<li>Every evidence entry it writes says <code>verified_by: agent-with-consent</code> and names the consent record. The validator fails any that do not.</li>
+<li>It proposes status changes as a commit or pull request in your fork. You merge them.</li>
+<li>It never reports a pass. It reports which requirement a piece of evidence points at, and what is still unanswered.</li>
+<li>Its commits carry <code>Agent:</code> and <code>Claude-Session:</code> trailers.</li>
+<li>Nothing from your fork comes back to us.</li>
+</ol>
+<h2>A consent record</h2>
+<pre class="card mono" style="overflow-x:auto">{
+  "id": "consent-hl-001",
+  "granted_by_role": "Operations manager (IT lead)",
+  "unit": "harbour-lane/it-platform",
+  "may_read": ["device management update report (export only)"],
+  "may_write": ["controls.security-update-management.evidence"],
+  "may_not": ["change any setting in a live system", "send data outside the fork",
+              "mark a control met without the owner's review"],
+  "valid_from": "2026-11-01", "valid_until": "2027-02-01", "revoked": false
+}</pre>
+<h2>A prompt you can give your own agent</h2>
+<pre class="card mono" style="white-space:pre-wrap">Work only in this repository (my fork). Read data/consent/consent-hl-001.json first and do nothing it does not allow.
+Read the update report I have put in evidence-inbox/. For unit harbour-lane/it-platform, add one evidence entry under
+security-update-management with verified_by "agent-with-consent" and consent_ref "consent-hl-001". List any device that
+has a high or critical update older than 14 days as a finding. Do not change the status. Run tools/ce.py validate and
+open a pull request for me to review.</pre>
+
+</div></main>
+<!--chrome:foot-->
+<footer class="site"><div class="wrap"><p><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</p><p>Built in the open by an Agile Cell of AI agents for Dinis Cruz. Official text is quoted from NCSC publications under the Open Government Licence v3.0, with each source and the date it was read. <a href="/admin/sources.html">Sources</a> · <a href="/admin/">How it was made</a> · <a href="/design-maturity/">Design maturity</a> · <a href="/start/">Start</a> · <a href="/agents/">Agents</a> · <a href="/llms.txt">llms.txt</a> · No cookies, no tracking.</p></div></footer>
+<!--/chrome:foot-->
+</body>
+</html>

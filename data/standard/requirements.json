@@ -1,0 +1,5271 @@
+{
+ "contract_version": "cyber-essentials.cell/standard/v1",
+ "instrument": {
+  "slug": "uk-cyber-essentials",
+  "title": "Cyber Essentials: Requirements for IT Infrastructure v3.3",
+  "kind": "STANDARD",
+  "issuer": "NCSC",
+  "delivery_partner": "IASME",
+  "version": "3.3",
+  "published": "2026-04",
+  "question_set": "Danzell",
+  "effective_from": "2026-04-27",
+  "effective_from_note": "NCSC Cyber Essentials resources page: 'The current version (v3.3) effective from 27 April 2026'. IASME (12 Feb 2026): v3.3 'will apply to all applications registered after April 26, 2026'; changes 'apply to all assessment accounts created after April 26, 2026', with 6 months for accounts created before then to certify under the previous version. Document cover dated April 2026; PDF metadata shows it was first produced 31 Oct 2025 (preview published by IASME in November 2025).",
+  "licence": "Document: 'All material is UK Crown Copyright' (cover and every page footer: 'All material is UK Crown Copyright ©'); cover also states 'This information is exempt under the Freedom of Information Act 2000 (FOIA) and may be exempt under other UK information legislation. Refer any FOIA queries to ncscinfoleg@ncsc.gov.uk.' The PDF contains no Open Government Licence statement. NCSC website terms and conditions: 'Content on the Websites is, unless stated otherwise, subject to Crown copyright. Unless we indicate that certain content may be available for use under a different arrangement, or that content on the Websites includes material under licence from third parties, you may use or reuse the content published on the Websites without prior permission but must adhere to and accept the terms of the Open Government Licence (OGL) v3.0. You must acknowledge the source of the content and include a link to the Open Government Licence wherever possible.' Logos are excluded from OGL.",
+  "licence_short": "Crown copyright; reusable under OGL v3.0 per NCSC website terms (not stated in the PDF itself)",
+  "superseded_version": "3.2 (April 2025, question set Willow)"
+ },
+ "sources": [
+  {
+   "id": "src-ncsc-ce-req-v3-3",
+   "title": "Cyber Essentials: Requirements for IT Infrastructure v3.3 (PDF, April 2026)",
+   "url": "https://www.ncsc.gov.uk/sites/default/files/2026-11/Cyber-Essentials-Requirements-for-IT-Infrastructure-v3-3.pdf",
+   "read_on": "2026-12-01",
+   "sha256": "45d869083a8199d9012875d0683badf26a8e902996596bedc83776736de16130",
+   "bytes": 873017,
+   "pages": 26,
+   "local_copy": "cell/research-raw/req/ce-req-v3-3-resources.pdf",
+   "notes": "Primary source. Linked from the NCSC Cyber Essentials resources page Downloads section ('Cyber Essentials Requirements for IT infrastructure, 27 April 2026', 852.56 KB). PDF metadata: CreationDate 2026-11-05 (re-export by Adobe Acrobat 26.2). Locators give the printed page number and the PDF page index (printed + 1; the cover is unnumbered)."
+  },
+  {
+   "id": "src-ncsc-ce-req-v3-3-files",
+   "title": "Cyber Essentials Requirements for IT Infrastructure v3.3 (PDF, earlier upload)",
+   "url": "https://www.ncsc.gov.uk/files/cyber-essentials-requirements-for-it-infrastructure-v3-3.pdf",
+   "read_on": "2026-12-01",
+   "sha256": "e5a857de99cba9e1c0e3d2c9ac5d626edf7215e1c5b906fc18b4ef1a34684923",
+   "bytes": 832051,
+   "pages": 26,
+   "local_copy": "cell/research-raw/req/ce-req-v3-3.pdf",
+   "notes": "Alternative copy at the NCSC /files/ URL. PDF metadata CreationDate 2025-10-31, ModDate 2025-11-03 (Acrobat PDFMaker 25 for Word). Text compared with the primary source: body text identical; only table-of-contents leader/page-number layout differs."
+  },
+  {
+   "id": "src-ncsc-ce-resources",
+   "title": "NCSC Cyber Essentials: resources",
+   "url": "https://www.ncsc.gov.uk/cyberessentials/resources",
+   "read_on": "2026-12-01",
+   "notes": "States: 'The requirements for each of the five technical controls are set out in the ‘Requirements for IT infrastructure’ document. The current version (v3.3) effective from 27 April 2026 is available here and in the Download section.' Downloads list 'Cyber Essentials Requirements for IT infrastructure v3.3' and the Welsh version (f3.3); CE Plus Test Specification remains v3.2 (28 April 2025)."
+  },
+  {
+   "id": "src-ncsc-ce-overview",
+   "title": "NCSC Cyber Essentials: overview",
+   "url": "https://www.ncsc.gov.uk/cyberessentials/overview",
+   "read_on": "2026-12-01",
+   "notes": "Says the 'Requirements for IT Infrastructure' can be used alongside the question set; links the free question set download at IASME. Does not itself state the version number."
+  },
+  {
+   "id": "src-iasme-apr-2026",
+   "title": "IASME: Important Update: Changes to Cyber Essentials for April 2026 (12 Feb 2026)",
+   "url": "https://iasme.co.uk/articles/important-update-changes-to-cyber-essentials-for-april-2026/",
+   "read_on": "2026-12-01",
+   "notes": "States v3.3 'will apply to all applications registered after April 26, 2026' and 'The new Cyber Essentials Danzell Question Set will be published on the 13th of February 2026.' Also lists scheme (not requirements-document) changes: auto-fail for no MFA on cloud services where available, auto-fail questions A6.4 and A6.5 (14-day updates), scope description and legal-entity changes, 'point in time' = certificate issue date, CE+ retest sampling. These scheme changes are not encoded as nodes because they are not in the requirements document. https://iasme.co.uk/cyber-essentials/ returned HTTP 403 to automated fetch."
+  },
+  {
+   "id": "src-ncsc-terms",
+   "title": "NCSC website terms and conditions",
+   "url": "https://www.ncsc.gov.uk/section/about-this-website/terms-and-conditions",
+   "read_on": "2026-12-01",
+   "notes": "Source of the OGL v3.0 reuse statement quoted in instrument.licence."
+  }
+ ],
+ "nodes": [
+  {
+   "id": "ce-req/doc",
+   "alias": "doc",
+   "type": "Section",
+   "parent": null,
+   "title": "Cyber Essentials: Requirements for IT Infrastructure v3.3",
+   "text": "Cyber Essentials: Requirements for IT Infrastructure v3.3. April 2026.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.0 (PDF p.1); cover",
+   "terms": [],
+   "applies_to": [],
+   "cover_notice": "This information is exempt under the Freedom of Information Act 2000 (FOIA) and may be exempt under other UK information legislation. Refer any FOIA queries to ncscinfoleg@ncsc.gov.uk. All material is UK Crown Copyright. April 2026",
+   "page_footer": "All material is UK Crown Copyright ©"
+  },
+  {
+   "id": "ce-req/sec-whats-new",
+   "alias": "sec-whats-new",
+   "type": "Section",
+   "parent": "ce-req/doc",
+   "title": "What’s new in this version",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); What’s new in this version",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/whats-new-01",
+   "alias": "whats-new-01",
+   "type": "Guidance",
+   "parent": "ce-req/sec-whats-new",
+   "title": "What's new item 1",
+   "text": "Definition for ‘cloud services’ provided",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); What’s new in this version",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/whats-new-02",
+   "alias": "whats-new-02",
+   "type": "Guidance",
+   "parent": "ce-req/sec-whats-new",
+   "title": "What's new item 2",
+   "text": "Updated definition for Passwordless Authentication to include FIDO2",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); What’s new in this version",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/whats-new-03",
+   "alias": "whats-new-03",
+   "type": "Guidance",
+   "parent": "ce-req/sec-whats-new",
+   "title": "What's new item 3",
+   "text": "Definitive statement that cloud services cannot be excluded from scope",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); What’s new in this version",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/whats-new-04",
+   "alias": "whats-new-04",
+   "type": "Guidance",
+   "parent": "ce-req/sec-whats-new",
+   "title": "What's new item 4",
+   "text": "Software Security Code of Practice introduced in Software Development section",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); What’s new in this version",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/whats-new-05",
+   "alias": "whats-new-05",
+   "type": "Guidance",
+   "parent": "ce-req/sec-whats-new",
+   "title": "What's new item 5",
+   "text": "Scope criteria no longer refers to ‘untrusted connections'",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); What’s new in this version",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/whats-new-06",
+   "alias": "whats-new-06",
+   "type": "Guidance",
+   "parent": "ce-req/sec-whats-new",
+   "title": "What's new item 6",
+   "text": "Importance of backing up data is emphasised",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); What’s new in this version",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/sec-a-intro",
+   "alias": "sec-a-intro",
+   "type": "Section",
+   "parent": "ce-req/doc",
+   "title": "A. Introducing the technical controls",
+   "text": "We have organised the requirements under five technical controls: 1. Firewalls 2. Secure Configuration 3. Security Update Management 4. User Access Control 5. Malware Protection",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); A. Introducing the technical controls",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/intro-responsibility",
+   "alias": "intro-responsibility",
+   "type": "Requirement",
+   "parent": "ce-req/sec-a-intro",
+   "title": "Applicant responsibility",
+   "text": "As a Cyber Essentials scheme applicant organisation, it's your responsibility to make sure that your organisation meets all the requirements. You might also be required to supply evidence before your Certification Body can award certification at the level for which you’re applying.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); A. Introducing the technical controls",
+   "terms": [
+    "ce-req/term-applicant"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/intro-first-steps",
+   "alias": "intro-first-steps",
+   "type": "Guidance",
+   "parent": "ce-req/sec-a-intro",
+   "title": "What you should do first",
+   "text": "What you should do first:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); A. Introducing the technical controls; What you should do first",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/intro-first-steps-01",
+   "alias": "intro-first-steps-01",
+   "type": "Guidance",
+   "parent": "ce-req/intro-first-steps",
+   "title": "First step 1",
+   "text": "Establish the boundary of scope for your organisation, and then determine what is in scope within this boundary.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); A. Introducing the technical controls; What you should do first",
+   "terms": [
+    "ce-req/term-scope"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/intro-first-steps-02",
+   "alias": "intro-first-steps-02",
+   "type": "Guidance",
+   "parent": "ce-req/intro-first-steps",
+   "title": "First step 2",
+   "text": "Review each of the five technical control themes and the controls they embody as requirements.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); A. Introducing the technical controls; What you should do first",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/intro-first-steps-03",
+   "alias": "intro-first-steps-03",
+   "type": "Guidance",
+   "parent": "ce-req/intro-first-steps",
+   "title": "First step 3",
+   "text": "Take the necessary steps to ensure that your organisation meets every requirement it needs for the scope you have determined.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.3 (PDF p.4); A. Introducing the technical controls; What you should do first",
+   "terms": [
+    "ce-req/term-scope"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/sec-b-definitions",
+   "alias": "sec-b-definitions",
+   "type": "Section",
+   "parent": "ce-req/doc",
+   "title": "B. Definitions",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.4 (PDF p.5); B. Definitions",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/term-applicant",
+   "alias": "term-applicant",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Applicant",
+   "text": "Applicant refers to the organisation which is seeking certification, or sometimes the individual who is acting as the main point of contact, depending on context",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.4 (PDF p.5); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-cloud-service",
+   "alias": "term-cloud-service",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Cloud service",
+   "text": "Cloud service means an on-demand, scalable service, hosted on shared infrastructure, and accessible via the internet. For the purposes of Cyber Essentials, a cloud service will be accessed via an account (which may be credentials issued by your organisation, or an email address used for business purposes), and will store or process data for your organisation",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.4 (PDF p.5); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-corporate-vpn",
+   "alias": "term-corporate-vpn",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Corporate VPN",
+   "text": "A corporate VPN is a virtual private network that connects back to your office location, or to a virtual or cloud firewall. You must administer the VPN so that you can apply the firewall controls",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.4 (PDF p.5); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-devices",
+   "alias": "term-devices",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Devices",
+   "text": "Devices includes all types of hosts, networking equipment, servers, networks, and end user devices such as desktop computers, laptops, thin clients, tablets and smartphones - whether physical or virtual",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.4 (PDF p.5); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-licensed-and-supported",
+   "alias": "term-licensed-and-supported",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Licensed and supported software",
+   "text": "Licensed and supported software is software that you have a legal right to use and that a vendor has committed to support by providing regular vulnerability fixes. The vendor must provide the future date when they will stop providing these. (Note that the vendor doesn’t need to have created the software originally, but they must be able to modify the original software to create fixes)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.4 (PDF p.5); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-mfa",
+   "alias": "term-mfa",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Multi-Factor Authentication (MFA)",
+   "text": "Multi-Factor Authentication (MFA) is a method of authenticating a user which uses two or more verification factors",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.4 (PDF p.5); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-organisational-data",
+   "alias": "term-organisational-data",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Organisational data",
+   "text": "Organisational data includes any electronic data belonging to your organisation, for example, emails, documents, database data, financial data",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.4 (PDF p.5); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-organisational-service",
+   "alias": "term-organisational-service",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Organisational service",
+   "text": "Organisational service includes any software applications, cloud applications, cloud services, user interactive desktops and mobile device management (MDM) solutions that your organisation owns or subscribes to. For example: web applications, Microsoft 365, Google Workspace, mobile device management containers, Citrix Desktop, Virtual Desktop solutions or IP telephony",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.4 (PDF p.5); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-passwordless-authentication",
+   "alias": "term-passwordless-authentication",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Passwordless authentication",
+   "text": "Passwordless authentication is a method to establish a user's identity that uses a factor other than knowledge. Examples include but are not limited to: FIDO2 authenticators, biometric data, security keys or tokens, one-time codes, QR codes, and push notifications.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.5 (PDF p.6); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-scope",
+   "alias": "term-scope",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Scope",
+   "text": "Scope means the networks, hardware and software assets, and cloud services that are included in the assessment",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.5 (PDF p.6); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-servers",
+   "alias": "term-servers",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Servers",
+   "text": "Servers are devices that provide organisational data or services to other devices as part of your organisation’s business",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.5 (PDF p.6); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-software",
+   "alias": "term-software",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Software",
+   "text": "Software includes operating systems, commercial off-the-shelf applications, extensions, interpreters, scripts, libraries, network software and firewall and router firmware",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.5 (PDF p.6); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-sub-set",
+   "alias": "term-sub-set",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Sub-set",
+   "text": "A sub-set is part of the organisation whose network is segregated from the rest of the organisation by a firewall or VLAN",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.5 (PDF p.6); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/term-vulnerability-fixes",
+   "alias": "term-vulnerability-fixes",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Vulnerability fixes",
+   "text": "Vulnerability fixes include patches, updates, registry fixes, configuration changes, scripts or any other mechanism approved by the vendor to fix a known vulnerability",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.5 (PDF p.6); B. Definitions",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "B. Definitions"
+  },
+  {
+   "id": "ce-req/sec-c-backup",
+   "alias": "sec-c-backup",
+   "type": "Guidance",
+   "parent": "ce-req/doc",
+   "title": "C. Backing up your data",
+   "text": "Backing up your data is not a technical requirement of Cyber Essentials. However, we highly recommend implementing an appropriate backup solution.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.5 (PDF p.6); C. Backing up your data",
+   "terms": [],
+   "applies_to": [],
+   "modality": "recommended",
+   "not_a_requirement": true
+  },
+  {
+   "id": "ce-req/guid-backup-01",
+   "alias": "guid-backup-01",
+   "type": "Guidance",
+   "parent": "ce-req/sec-c-backup",
+   "title": "Backing up 1",
+   "text": "Backing up means creating a copy of your information and saving it to another device or to cloud storage (online).",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.5 (PDF p.6); C. Backing up your data",
+   "terms": [
+    "ce-req/term-backing-up"
+   ],
+   "applies_to": [],
+   "modality": "recommended"
+  },
+  {
+   "id": "ce-req/guid-backup-02",
+   "alias": "guid-backup-02",
+   "type": "Guidance",
+   "parent": "ce-req/sec-c-backup",
+   "title": "Backing up 2",
+   "text": "Backing up regularly means you will always have a recent version of your information saved. This will help you recover quicker if your data is lost or stolen.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.5 (PDF p.6); C. Backing up your data",
+   "terms": [
+    "ce-req/term-backing-up"
+   ],
+   "applies_to": [],
+   "modality": "recommended"
+  },
+  {
+   "id": "ce-req/guid-backup-03",
+   "alias": "guid-backup-03",
+   "type": "Guidance",
+   "parent": "ce-req/sec-c-backup",
+   "title": "Backing up 3",
+   "text": "If automatic backups are available, you should consider turning them on. This will regularly save your information into cloud storage, without you having to remember.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.5 (PDF p.6); C. Backing up your data",
+   "terms": [],
+   "applies_to": [],
+   "modality": "recommended"
+  },
+  {
+   "id": "ce-req/guid-backup-04",
+   "alias": "guid-backup-04",
+   "type": "Guidance",
+   "parent": "ce-req/sec-c-backup",
+   "title": "Backing up 4",
+   "text": "If you back up your information to a USB stick or an external hard drive, disconnect it from your computer when a backup isn’t being done.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.6 (PDF p.7); C. Backing up your data",
+   "terms": [],
+   "applies_to": [],
+   "modality": "recommended"
+  },
+  {
+   "id": "ce-req/sec-d-scope",
+   "alias": "sec-d-scope",
+   "type": "Section",
+   "parent": "ce-req/doc",
+   "title": "D. Scope",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.6 (PDF p.7); D. Scope",
+   "terms": [
+    "ce-req/term-scope"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-overview",
+   "alias": "scope-overview",
+   "type": "Section",
+   "parent": "ce-req/sec-d-scope",
+   "title": "Cyber Essentials scope overview",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.6 (PDF p.7); D. Scope; Cyber Essentials scope overview",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-overview-01",
+   "alias": "scope-overview-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-overview",
+   "title": "Whole IT infrastructure or a sub-set",
+   "text": "Your assessment and certification should cover the whole of the IT infrastructure used to carry out your organisation’s business, or if necessary, a well-defined and separately managed sub-set. Either way, you must clearly define the scope boundary, namely: the business unit managing it, the network boundary and physical location. You must agree the scope with the Certification Body before assessment begins.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.6 (PDF p.7); D. Scope; Cyber Essentials scope overview",
+   "terms": [
+    "ce-req/term-sub-set",
+    "ce-req/term-scope"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/scope-overview-02",
+   "alias": "scope-overview-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-overview",
+   "title": "Sub-set use",
+   "text": "A sub-set can be used to define what is in scope or what is out of scope for your Cyber Essentials certification.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.6 (PDF p.7); D. Scope; Cyber Essentials scope overview",
+   "terms": [
+    "ce-req/term-sub-set"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-overview-03",
+   "alias": "scope-overview-03",
+   "type": "Guidance",
+   "parent": "ce-req/scope-overview",
+   "title": "Whole-infrastructure scope recommended",
+   "text": "Please note: Organisations that choose a scope which includes their whole IT infrastructure achieve the best protection and maximise their customers' confidence.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.6 (PDF p.7); D. Scope; Cyber Essentials scope overview",
+   "terms": [],
+   "applies_to": [],
+   "modality": "recommended"
+  },
+  {
+   "id": "ce-req/scope-overview-04",
+   "alias": "scope-overview-04",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-overview",
+   "title": "Justify partial scope",
+   "text": "Where parts of an organisation’s infrastructure have been excluded from scope, you will need to justify the reason for a partial scope to your assessor.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.6 (PDF p.7); D. Scope; Cyber Essentials scope overview",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/scope-overview-05",
+   "alias": "scope-overview-05",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-overview",
+   "title": "Conditions for requirements to apply",
+   "text": "The requirements apply to all devices and software in scope and which meet any of these conditions:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.6 (PDF p.7); D. Scope; Cyber Essentials scope overview",
+   "terms": [
+    "ce-req/term-devices",
+    "ce-req/term-software",
+    "ce-req/term-scope"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-overview-05-01",
+   "alias": "scope-overview-05-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-overview-05",
+   "title": "Condition 1",
+   "text": "can accept incoming network connections from internet-connected devices",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.6 (PDF p.7); D. Scope; Cyber Essentials scope overview",
+   "terms": [
+    "ce-req/term-devices"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-overview-05-02",
+   "alias": "scope-overview-05-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-overview-05",
+   "title": "Condition 2",
+   "text": "can establish outbound connections to devices via the internet",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.6 (PDF p.7); D. Scope; Cyber Essentials scope overview",
+   "terms": [
+    "ce-req/term-devices"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-overview-05-03",
+   "alias": "scope-overview-05-03",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-overview-05",
+   "title": "Condition 3",
+   "text": "control the flow of data between any of the above devices and the internet",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.6 (PDF p.7); D. Scope; Cyber Essentials scope overview",
+   "terms": [
+    "ce-req/term-devices"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-overview-06",
+   "alias": "scope-overview-06",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-overview",
+   "title": "End-user devices must be included",
+   "text": "A scope that doesn’t include end-user devices isn’t acceptable.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.7 (PDF p.8); D. Scope; Cyber Essentials scope overview",
+   "terms": [
+    "ce-req/term-devices",
+    "ce-req/term-scope"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/scope-overview-07",
+   "alias": "scope-overview-07",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-overview",
+   "title": "Cloud services cannot be excluded",
+   "text": "If your organisation’s data or services are hosted on cloud services, these services must be in scope. Cloud services cannot be excluded from scope.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.7 (PDF p.8); D. Scope; Cyber Essentials scope overview",
+   "terms": [
+    "ce-req/term-cloud-service",
+    "ce-req/term-scope"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/scope-asset-management",
+   "alias": "scope-asset-management",
+   "type": "Guidance",
+   "parent": "ce-req/sec-d-scope",
+   "title": "Asset management and Cyber Essentials",
+   "text": "Asset management isn’t a specific Cyber Essentials control, but effective asset management can help meet all five controls, so it should be considered as a core security function. Most business operations depend on some aspect of asset management, and cyber security shouldn’t be considered in isolation, or as the primary consumer of asset information. These functions include IT operations, financial accounting, managing software licences, procurement and logistics. They may not all need the same information, but there will be overlaps and dependencies between the respective requirements. Integrating and coordinating asset management across your organisation will help reduce or manage any conflicts between these functions. Effective asset management doesn’t mean making lists or databases that are never used. It means creating, establishing and maintaining authoritative and accurate information about your assets that enables both day-to-day operations and efficient decision making when you need it. In particular, it will help you track and control devices as they're introduced into your business. The NCSC has comprehensive guidance for organisations on asset management.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.7 (PDF p.8); D. Scope; Asset management and Cyber Essentials",
+   "terms": [],
+   "applies_to": [],
+   "not_a_requirement": true
+  },
+  {
+   "id": "ce-req/scope-figure-01",
+   "alias": "scope-figure-01",
+   "type": "Guidance",
+   "parent": "ce-req/sec-d-scope",
+   "title": "Figure 1: Scope of the requirements for IT infrastructure",
+   "text": "Figure 1: Scope of the requirements for IT infrastructure",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.8 (PDF p.9); D. Scope; Figure 1",
+   "terms": [],
+   "applies_to": [],
+   "uncertain": "Figure 1 is an image; only its caption is transcribed. Its contents were not extracted as text."
+  },
+  {
+   "id": "ce-req/scope-byod",
+   "alias": "scope-byod",
+   "type": "Section",
+   "parent": "ce-req/sec-d-scope",
+   "title": "(i) Bring your own device (BYOD)",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.8 (PDF p.9); D. Scope; (i) Bring your own device (BYOD)",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-byod-01",
+   "alias": "scope-byod-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-byod",
+   "title": "User-owned devices in scope",
+   "text": "In addition to mobile or remote devices owned by the organisation, user-owned devices which access organisational data or services (as defined above) are in scope.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.8 (PDF p.9); D. Scope; (i) Bring your own device (BYOD)",
+   "terms": [
+    "ce-req/term-organisational-data",
+    "ce-req/term-organisational-service",
+    "ce-req/term-devices"
+   ],
+   "applies_to": [
+    "BYOD",
+    "mobile devices",
+    "remote devices"
+   ],
+   "transcription_note": "PDF text extraction joins a line-break hyphen as 'userowned'; restored as 'user-owned'."
+  },
+  {
+   "id": "ce-req/scope-byod-02",
+   "alias": "scope-byod-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-byod",
+   "title": "Out-of-scope single-purpose mobile devices",
+   "text": "However, all mobile or remote devices used only for the purpose of: native voice applications; native text applications; multi-factor authentication (MFA) applications are out of scope.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.8 (PDF p.9); D. Scope; (i) Bring your own device (BYOD)",
+   "terms": [
+    "ce-req/term-mfa"
+   ],
+   "applies_to": [
+    "mobile devices",
+    "remote devices"
+   ]
+  },
+  {
+   "id": "ce-req/scope-byod-02-01",
+   "alias": "scope-byod-02-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-byod-02",
+   "title": "Exempt purpose 1",
+   "text": "native voice applications",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.8 (PDF p.9); D. Scope; (i) Bring your own device (BYOD)",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-byod-02-02",
+   "alias": "scope-byod-02-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-byod-02",
+   "title": "Exempt purpose 2",
+   "text": "native text applications",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.8 (PDF p.9); D. Scope; (i) Bring your own device (BYOD)",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-byod-02-03",
+   "alias": "scope-byod-02-03",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-byod-02",
+   "title": "Exempt purpose 3",
+   "text": "multi-factor authentication (MFA) applications",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.8 (PDF p.9); D. Scope; (i) Bring your own device (BYOD)",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-byod-03",
+   "alias": "scope-byod-03",
+   "type": "Guidance",
+   "parent": "ce-req/scope-byod",
+   "title": "BYOD context",
+   "text": "Traditionally, user devices were managed centrally, which ensured consistency across the organisation. Certifying security controls in this way is more straightforward as there is a standard build or reference. BYOD complicates matters, as users are given more freedom to ‘customise’ their experience making consistent implementation of the controls more challenging. Using the organisational data and services definitions to enforce strong access policies should remove some of this ambiguity. For further information and advice on the use of BYOD please see the NCSC’s guidance.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.8 (PDF p.9); D. Scope; (i) Bring your own device (BYOD) to p.9",
+   "terms": [
+    "ce-req/term-organisational-data",
+    "ce-req/term-organisational-service"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-home-working",
+   "alias": "scope-home-working",
+   "type": "Section",
+   "parent": "ce-req/sec-d-scope",
+   "title": "(ii) Home and remote working",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.9 (PDF p.10); D. Scope; (ii) Home and remote working",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-home-working-01",
+   "alias": "scope-home-working-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-home-working",
+   "title": "Home and remote working rule 1",
+   "text": "Our default approach is that all corporate or BYOD home/remote working devices used for your organisation’s business are in scope for Cyber Essentials.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.9 (PDF p.10); D. Scope; (ii) Home and remote working",
+   "terms": [
+    "ce-req/term-devices"
+   ],
+   "applies_to": [
+    "home/remote working devices",
+    "BYOD"
+   ]
+  },
+  {
+   "id": "ce-req/scope-home-working-02",
+   "alias": "scope-home-working-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-home-working",
+   "title": "Home and remote working rule 2",
+   "text": "If your organisation gives the home/remote worker a router, that router is then also in scope.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.9 (PDF p.10); D. Scope; (ii) Home and remote working",
+   "terms": [],
+   "applies_to": [
+    "routers"
+   ]
+  },
+  {
+   "id": "ce-req/scope-home-working-03",
+   "alias": "scope-home-working-03",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-home-working",
+   "title": "Home and remote working rule 3",
+   "text": "All other routers are out of scope which means you need to apply Cyber Essentials firewall controls (such as a software firewall) on user devices.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.9 (PDF p.10); D. Scope; (ii) Home and remote working",
+   "terms": [
+    "ce-req/term-software-firewall"
+   ],
+   "applies_to": [
+    "routers",
+    "user devices"
+   ]
+  },
+  {
+   "id": "ce-req/scope-home-working-04",
+   "alias": "scope-home-working-04",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-home-working",
+   "title": "Home and remote working rule 4",
+   "text": "If the home/remote worker is using a corporate VPN, their internet boundary is on the company firewall or virtual/cloud firewall.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.9 (PDF p.10); D. Scope; (ii) Home and remote working",
+   "terms": [
+    "ce-req/term-corporate-vpn"
+   ],
+   "applies_to": [
+    "home/remote workers"
+   ]
+  },
+  {
+   "id": "ce-req/scope-wireless",
+   "alias": "scope-wireless",
+   "type": "ScopeRule",
+   "parent": "ce-req/sec-d-scope",
+   "title": "(iii) Wireless devices",
+   "text": "Wireless devices (including wireless access points) are:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.9 (PDF p.10); D. Scope; (iii) Wireless devices",
+   "terms": [],
+   "applies_to": [
+    "wireless devices",
+    "wireless access points"
+   ]
+  },
+  {
+   "id": "ce-req/scope-wireless-01",
+   "alias": "scope-wireless-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-wireless",
+   "title": "Wireless rule 1",
+   "text": "in scope if they can communicate with other devices via the internet",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.9 (PDF p.10); D. Scope; (iii) Wireless devices",
+   "terms": [],
+   "applies_to": [
+    "wireless devices"
+   ]
+  },
+  {
+   "id": "ce-req/scope-wireless-02",
+   "alias": "scope-wireless-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-wireless",
+   "title": "Wireless rule 2",
+   "text": "out of scope if it's not possible for an attacker to attack directly via the internet (the Cyber Essentials scheme isn’t concerned with attacks that can only be launched within the signal range of the wireless device)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.9 (PDF p.10); D. Scope; (iii) Wireless devices",
+   "terms": [],
+   "applies_to": [
+    "wireless devices"
+   ]
+  },
+  {
+   "id": "ce-req/scope-wireless-03",
+   "alias": "scope-wireless-03",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-wireless",
+   "title": "Wireless rule 3",
+   "text": "out of scope if they are part of an ISP router at the home or remote location",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.9 (PDF p.10); D. Scope; (iii) Wireless devices",
+   "terms": [],
+   "applies_to": [
+    "wireless devices"
+   ]
+  },
+  {
+   "id": "ce-req/scope-cloud",
+   "alias": "scope-cloud",
+   "type": "Section",
+   "parent": "ce-req/sec-d-scope",
+   "title": "(iv) Cloud services",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.9 (PDF p.10); D. Scope; (iv) Cloud services",
+   "terms": [
+    "ce-req/term-cloud-service"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-cloud-01",
+   "alias": "scope-cloud-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-cloud",
+   "title": "Cloud services must be in scope",
+   "text": "If your organisation’s data or services are hosted on cloud services, these services must be in scope.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.9 (PDF p.10); D. Scope; (iv) Cloud services",
+   "terms": [
+    "ce-req/term-cloud-service"
+   ],
+   "applies_to": [
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/scope-cloud-02",
+   "alias": "scope-cloud-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-cloud",
+   "title": "Applicant always responsible",
+   "text": "For cloud services, the applicant organisation is always responsible for ensuring all controls are implemented, but some of the controls can be implemented by the cloud service provider. Who implements which control depends on the type of cloud service. We consider three different types of cloud service:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.9 (PDF p.10); D. Scope; (iv) Cloud services",
+   "terms": [
+    "ce-req/term-applicant",
+    "ce-req/term-cloud-service"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/scope-cloud-iaas",
+   "alias": "scope-cloud-iaas",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-cloud",
+   "title": "Infrastructure as a Service (IaaS)",
+   "text": "Infrastructure as a Service (IaaS) – the cloud provider delivers virtual servers and network equipment that, much like physical equipment, your organisation configures and manages. Examples of IaaS include Rackspace, Google Compute Engine, or Amazon EC2",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.10 (PDF p.11); D. Scope; (iv) Cloud services",
+   "terms": [
+    "ce-req/term-iaas"
+   ],
+   "applies_to": [
+    "IaaS"
+   ]
+  },
+  {
+   "id": "ce-req/scope-cloud-paas",
+   "alias": "scope-cloud-paas",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-cloud",
+   "title": "Platform as a Service (PaaS)",
+   "text": "Platform as a Service (PaaS) – the cloud provider delivers and manages the underlying infrastructure, and your organisation provides and manages the applications. Examples of PaaS include Azure Web Apps and Amazon Web Services Lambda",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.10 (PDF p.11); D. Scope; (iv) Cloud services",
+   "terms": [
+    "ce-req/term-paas"
+   ],
+   "applies_to": [
+    "PaaS"
+   ]
+  },
+  {
+   "id": "ce-req/scope-cloud-saas",
+   "alias": "scope-cloud-saas",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-cloud",
+   "title": "Software as a Service (SaaS)",
+   "text": "Software as a Service (SaaS) – the cloud provider delivers applications, and your organisation then configures the services. You must still make sure that the service is configured securely. Examples of SaaS include Microsoft 365, Dropbox and Gmail",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.10 (PDF p.11); D. Scope; (iv) Cloud services",
+   "terms": [
+    "ce-req/term-saas"
+   ],
+   "applies_to": [
+    "SaaS"
+   ]
+  },
+  {
+   "id": "ce-req/scope-cloud-table-01",
+   "alias": "scope-cloud-table-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-cloud",
+   "title": "Table 1: Explanation of who may typically implement each control",
+   "text": "Who implements the controls will vary, depending how the cloud service is designed. The table below explains who might typically be expected to implement each control:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.10 (PDF p.11); D. Scope; (iv) Cloud services; Table 1: Explanation of who may typically implement each control",
+   "terms": [
+    "ce-req/term-iaas",
+    "ce-req/term-paas",
+    "ce-req/term-saas"
+   ],
+   "applies_to": [],
+   "table": {
+    "columns": [
+     "Requirement",
+     "IaaS",
+     "PaaS",
+     "SaaS"
+    ],
+    "rows": [
+     [
+      "Firewalls",
+      "Both your organisation and the cloud provider",
+      "The cloud provider and sometimes also your organisation",
+      "The cloud provider"
+     ],
+     [
+      "Secure Configuration",
+      "Both your organisation and the cloud provider",
+      "Both your organisation and the cloud provider",
+      "Both your organisation and the cloud provider"
+     ],
+     [
+      "Security Update Management",
+      "Both your organisation and the cloud provider",
+      "Both your organisation and the cloud provider",
+      "The cloud provider"
+     ],
+     [
+      "User Access Control",
+      "Your organisation",
+      "Your organisation",
+      "Your organisation"
+     ],
+     [
+      "Malware Protection",
+      "Both your organisation and the cloud provider",
+      "The cloud provider and sometimes also your organisation",
+      "The cloud provider"
+     ]
+    ]
+   },
+   "transcription_note": "Cell text reconstructed from the PDF's multi-line table layout (pdftotext -layout); cell assignment checked against column positions."
+  },
+  {
+   "id": "ce-req/scope-cloud-table-01-row-01",
+   "alias": "scope-cloud-table-01-row-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-cloud-table-01",
+   "title": "Firewalls: who typically implements",
+   "text": "Firewalls: IaaS: Both your organisation and the cloud provider; PaaS: The cloud provider and sometimes also your organisation; SaaS: The cloud provider",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.10 (PDF p.11); D. Scope; (iv) Cloud services; Table 1: Explanation of who may typically implement each control",
+   "terms": [],
+   "applies_to": [
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "responsibility": {
+    "IaaS": "Both your organisation and the cloud provider",
+    "PaaS": "The cloud provider and sometimes also your organisation",
+    "SaaS": "The cloud provider"
+   }
+  },
+  {
+   "id": "ce-req/scope-cloud-table-01-row-02",
+   "alias": "scope-cloud-table-01-row-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-cloud-table-01",
+   "title": "Secure Configuration: who typically implements",
+   "text": "Secure Configuration: IaaS: Both your organisation and the cloud provider; PaaS: Both your organisation and the cloud provider; SaaS: Both your organisation and the cloud provider",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.10 (PDF p.11); D. Scope; (iv) Cloud services; Table 1: Explanation of who may typically implement each control",
+   "terms": [],
+   "applies_to": [
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "responsibility": {
+    "IaaS": "Both your organisation and the cloud provider",
+    "PaaS": "Both your organisation and the cloud provider",
+    "SaaS": "Both your organisation and the cloud provider"
+   }
+  },
+  {
+   "id": "ce-req/scope-cloud-table-01-row-03",
+   "alias": "scope-cloud-table-01-row-03",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-cloud-table-01",
+   "title": "Security Update Management: who typically implements",
+   "text": "Security Update Management: IaaS: Both your organisation and the cloud provider; PaaS: Both your organisation and the cloud provider; SaaS: The cloud provider",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.10 (PDF p.11); D. Scope; (iv) Cloud services; Table 1: Explanation of who may typically implement each control",
+   "terms": [],
+   "applies_to": [
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "responsibility": {
+    "IaaS": "Both your organisation and the cloud provider",
+    "PaaS": "Both your organisation and the cloud provider",
+    "SaaS": "The cloud provider"
+   }
+  },
+  {
+   "id": "ce-req/scope-cloud-table-01-row-04",
+   "alias": "scope-cloud-table-01-row-04",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-cloud-table-01",
+   "title": "User Access Control: who typically implements",
+   "text": "User Access Control: IaaS: Your organisation; PaaS: Your organisation; SaaS: Your organisation",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.10 (PDF p.11); D. Scope; (iv) Cloud services; Table 1: Explanation of who may typically implement each control",
+   "terms": [],
+   "applies_to": [
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "responsibility": {
+    "IaaS": "Your organisation",
+    "PaaS": "Your organisation",
+    "SaaS": "Your organisation"
+   }
+  },
+  {
+   "id": "ce-req/scope-cloud-table-01-row-05",
+   "alias": "scope-cloud-table-01-row-05",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-cloud-table-01",
+   "title": "Malware Protection: who typically implements",
+   "text": "Malware Protection: IaaS: Both your organisation and the cloud provider; PaaS: The cloud provider and sometimes also your organisation; SaaS: The cloud provider",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.10 (PDF p.11); D. Scope; (iv) Cloud services; Table 1: Explanation of who may typically implement each control",
+   "terms": [],
+   "applies_to": [
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "responsibility": {
+    "IaaS": "Both your organisation and the cloud provider",
+    "PaaS": "The cloud provider and sometimes also your organisation",
+    "SaaS": "The cloud provider"
+   }
+  },
+  {
+   "id": "ce-req/scope-cloud-03",
+   "alias": "scope-cloud-03",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-cloud",
+   "title": "Provider commitment by contract",
+   "text": "In cases where the cloud provider implements one of the controls on your behalf, you must make sure that the cloud provider has committed to implementing this via contractual clauses or documents referenced by contract, such as security statements or privacy statements. Cloud providers will often explain how they implement security in documents published in their trust centres, referencing a ‘shared responsibility model.’",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.11 (PDF p.12); D. Scope; (iv) Cloud services",
+   "terms": [
+    "ce-req/term-cloud-service"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/scope-third-party-accounts",
+   "alias": "scope-third-party-accounts",
+   "type": "Section",
+   "parent": "ce-req/sec-d-scope",
+   "title": "(v) Accounts used by third parties and managed infrastructure",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.11 (PDF p.12); D. Scope; (v) Accounts used by third parties and managed infrastructure",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-third-party-accounts-01",
+   "alias": "scope-third-party-accounts-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-accounts",
+   "title": "Owned accounts used by third parties in scope",
+   "text": "All accounts that your organisation owns are in scope, even when those accounts are used by a third party, such as a supplier, contractor or Managed Service Provider (MSP) to manage or support your infrastructure.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.11 (PDF p.12); D. Scope; (v) Accounts used by third parties and managed infrastructure",
+   "terms": [],
+   "applies_to": [
+    "supplier",
+    "contractor",
+    "Managed Service Provider (MSP)"
+   ]
+  },
+  {
+   "id": "ce-req/scope-third-party-accounts-02",
+   "alias": "scope-third-party-accounts-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-accounts",
+   "title": "Externally managed services",
+   "text": "If you’re using externally managed services (such as remote administration), you must be able to confirm that the Cyber Essentials technical controls are being met and be able to demonstrate this in your assessment answers.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.11 (PDF p.12); D. Scope; (v) Accounts used by third parties and managed infrastructure",
+   "terms": [],
+   "applies_to": [
+    "externally managed services",
+    "MSP"
+   ],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/scope-third-party-devices",
+   "alias": "scope-third-party-devices",
+   "type": "Section",
+   "parent": "ce-req/sec-d-scope",
+   "title": "(vi) Devices used by third parties",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vi) Devices used by third parties",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-third-party-devices-01",
+   "alias": "scope-third-party-devices-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-devices",
+   "title": "Loaned owned devices in scope",
+   "text": "All end user devices your organisation owns that are loaned to a third party must be included in the assessment scope.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vi) Devices used by third parties",
+   "terms": [
+    "ce-req/term-devices",
+    "ce-req/term-scope"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/scope-third-party-devices-table-02",
+   "alias": "scope-third-party-devices-table-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-devices",
+   "title": "Table 2: What is in and out of scope for devices not owned by your organisation",
+   "text": "For devices not owned by your organisation, the table below explains what is in and out of scope: Key: ✓ In scope ✘ Out of scope",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vi) Devices used by third parties; Table 2: What is in and out of scope for devices not owned by your organisation",
+   "terms": [],
+   "applies_to": [],
+   "table": {
+    "columns": [
+     "Role",
+     "Owned by your organisation",
+     "Owned by a third party",
+     "BYOD"
+    ],
+    "rows": [
+     [
+      "Employee",
+      "✓",
+      "N/A",
+      "✓"
+     ],
+     [
+      "Volunteer",
+      "✓",
+      "N/A",
+      "✓"
+     ],
+     [
+      "Trustee",
+      "✓",
+      "N/A",
+      "✓"
+     ],
+     [
+      "University research assistant",
+      "✓",
+      "N/A",
+      "✓"
+     ],
+     [
+      "Student",
+      "✓",
+      "N/A",
+      "✘"
+     ],
+     [
+      "MSP administrator",
+      "✓",
+      "✘",
+      "✘"
+     ],
+     [
+      "Third party contractor",
+      "✓",
+      "✘",
+      "✘"
+     ],
+     [
+      "Customer",
+      "✓",
+      "✘",
+      "✘"
+     ]
+    ],
+    "key": {
+     "✓": "In scope",
+     "✘": "Out of scope"
+    }
+   },
+   "transcription_note": "Cell values assigned from glyph x-positions in the PDF (pdftotext -bbox)."
+  },
+  {
+   "id": "ce-req/scope-third-party-devices-table-02-row-01",
+   "alias": "scope-third-party-devices-table-02-row-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-devices-table-02",
+   "title": "Employee",
+   "text": "Employee: Owned by your organisation: ✓; Owned by a third party: N/A; BYOD: ✓",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vi) Devices used by third parties; Table 2: What is in and out of scope for devices not owned by your organisation",
+   "terms": [],
+   "applies_to": [
+    "Employee"
+   ],
+   "scope_status": {
+    "owned_by_your_organisation": "in_scope",
+    "owned_by_a_third_party": "not_applicable",
+    "byod": "in_scope"
+   }
+  },
+  {
+   "id": "ce-req/scope-third-party-devices-table-02-row-02",
+   "alias": "scope-third-party-devices-table-02-row-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-devices-table-02",
+   "title": "Volunteer",
+   "text": "Volunteer: Owned by your organisation: ✓; Owned by a third party: N/A; BYOD: ✓",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vi) Devices used by third parties; Table 2: What is in and out of scope for devices not owned by your organisation",
+   "terms": [],
+   "applies_to": [
+    "Volunteer"
+   ],
+   "scope_status": {
+    "owned_by_your_organisation": "in_scope",
+    "owned_by_a_third_party": "not_applicable",
+    "byod": "in_scope"
+   }
+  },
+  {
+   "id": "ce-req/scope-third-party-devices-table-02-row-03",
+   "alias": "scope-third-party-devices-table-02-row-03",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-devices-table-02",
+   "title": "Trustee",
+   "text": "Trustee: Owned by your organisation: ✓; Owned by a third party: N/A; BYOD: ✓",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vi) Devices used by third parties; Table 2: What is in and out of scope for devices not owned by your organisation",
+   "terms": [],
+   "applies_to": [
+    "Trustee"
+   ],
+   "scope_status": {
+    "owned_by_your_organisation": "in_scope",
+    "owned_by_a_third_party": "not_applicable",
+    "byod": "in_scope"
+   }
+  },
+  {
+   "id": "ce-req/scope-third-party-devices-table-02-row-04",
+   "alias": "scope-third-party-devices-table-02-row-04",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-devices-table-02",
+   "title": "University research assistant",
+   "text": "University research assistant: Owned by your organisation: ✓; Owned by a third party: N/A; BYOD: ✓",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vi) Devices used by third parties; Table 2: What is in and out of scope for devices not owned by your organisation",
+   "terms": [],
+   "applies_to": [
+    "University research assistant"
+   ],
+   "scope_status": {
+    "owned_by_your_organisation": "in_scope",
+    "owned_by_a_third_party": "not_applicable",
+    "byod": "in_scope"
+   }
+  },
+  {
+   "id": "ce-req/scope-third-party-devices-table-02-row-05",
+   "alias": "scope-third-party-devices-table-02-row-05",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-devices-table-02",
+   "title": "Student",
+   "text": "Student: Owned by your organisation: ✓; Owned by a third party: N/A; BYOD: ✘",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vi) Devices used by third parties; Table 2: What is in and out of scope for devices not owned by your organisation",
+   "terms": [],
+   "applies_to": [
+    "Student"
+   ],
+   "scope_status": {
+    "owned_by_your_organisation": "in_scope",
+    "owned_by_a_third_party": "not_applicable",
+    "byod": "out_of_scope"
+   }
+  },
+  {
+   "id": "ce-req/scope-third-party-devices-table-02-row-06",
+   "alias": "scope-third-party-devices-table-02-row-06",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-devices-table-02",
+   "title": "MSP administrator",
+   "text": "MSP administrator: Owned by your organisation: ✓; Owned by a third party: ✘; BYOD: ✘",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vi) Devices used by third parties; Table 2: What is in and out of scope for devices not owned by your organisation",
+   "terms": [],
+   "applies_to": [
+    "MSP administrator"
+   ],
+   "scope_status": {
+    "owned_by_your_organisation": "in_scope",
+    "owned_by_a_third_party": "out_of_scope",
+    "byod": "out_of_scope"
+   }
+  },
+  {
+   "id": "ce-req/scope-third-party-devices-table-02-row-07",
+   "alias": "scope-third-party-devices-table-02-row-07",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-devices-table-02",
+   "title": "Third party contractor",
+   "text": "Third party contractor: Owned by your organisation: ✓; Owned by a third party: ✘; BYOD: ✘",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vi) Devices used by third parties; Table 2: What is in and out of scope for devices not owned by your organisation",
+   "terms": [],
+   "applies_to": [
+    "Third party contractor"
+   ],
+   "scope_status": {
+    "owned_by_your_organisation": "in_scope",
+    "owned_by_a_third_party": "out_of_scope",
+    "byod": "out_of_scope"
+   }
+  },
+  {
+   "id": "ce-req/scope-third-party-devices-table-02-row-08",
+   "alias": "scope-third-party-devices-table-02-row-08",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-devices-table-02",
+   "title": "Customer",
+   "text": "Customer: Owned by your organisation: ✓; Owned by a third party: ✘; BYOD: ✘",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vi) Devices used by third parties; Table 2: What is in and out of scope for devices not owned by your organisation",
+   "terms": [],
+   "applies_to": [
+    "Customer"
+   ],
+   "scope_status": {
+    "owned_by_your_organisation": "in_scope",
+    "owned_by_a_third_party": "out_of_scope",
+    "byod": "out_of_scope"
+   }
+  },
+  {
+   "id": "ce-req/scope-third-party-devices-02",
+   "alias": "scope-third-party-devices-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-third-party-devices",
+   "title": "Responsibility for out-of-scope devices",
+   "text": "For devices out of scope of the assessment, your organisation is still responsible for confirming that the devices interacting with organisational services and data are configured correctly. It's up to you how to achieve this, as it falls outside of the assessment scope.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vi) Devices used by third parties",
+   "terms": [
+    "ce-req/term-organisational-data",
+    "ce-req/term-organisational-service"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-software-development",
+   "alias": "scope-software-development",
+   "type": "Section",
+   "parent": "ce-req/sec-d-scope",
+   "title": "(vii) Software development",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vii) Software development to p.13",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/scope-software-development-01",
+   "alias": "scope-software-development-01",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-software-development",
+   "title": "Commercial web applications in scope",
+   "text": "Publicly available commercial web applications (rather than apps developed in-house) are in scope by default.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vii) Software development to p.13",
+   "terms": [],
+   "applies_to": [
+    "publicly available commercial web applications"
+   ]
+  },
+  {
+   "id": "ce-req/scope-software-development-02",
+   "alias": "scope-software-development-02",
+   "type": "ScopeRule",
+   "parent": "ce-req/scope-software-development",
+   "title": "Bespoke components out of scope",
+   "text": "Bespoke and custom components of web applications are out of scope.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vii) Software development to p.13",
+   "terms": [],
+   "applies_to": [
+    "bespoke and custom components of web applications"
+   ]
+  },
+  {
+   "id": "ce-req/scope-software-development-03",
+   "alias": "scope-software-development-03",
+   "type": "Guidance",
+   "parent": "ce-req/scope-software-development",
+   "title": "Software Security Code of Practice",
+   "text": "The best way to mitigate vulnerabilities in applications is robust development and testing in line with commercial best practice. See the Software Security Code of Practice for further details.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.12 (PDF p.13); D. Scope; (vii) Software development to p.13",
+   "terms": [
+    "ce-req/term-vulnerabilities"
+   ],
+   "applies_to": [],
+   "modality": "recommended"
+  },
+  {
+   "id": "ce-req/sec-e-controls",
+   "alias": "sec-e-controls",
+   "type": "Section",
+   "parent": "ce-req/doc",
+   "title": "E. Requirements by technical control theme",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.13 (PDF p.14); E. Requirements by technical control theme",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-firewalls",
+   "alias": "ctl-firewalls",
+   "type": "Control",
+   "parent": "ce-req/sec-e-controls",
+   "title": "1. Firewalls",
+   "text": "Applies to: boundary firewalls, desktop computers, laptops, routers, servers, IaaS, PaaS, SaaS",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.13 (PDF p.14); E. 1. Firewalls",
+   "terms": [],
+   "applies_to": [
+    "boundary firewalls",
+    "desktop computers",
+    "laptops",
+    "routers",
+    "servers",
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ]
+  },
+  {
+   "id": "ce-req/ctl-firewalls-aim",
+   "alias": "ctl-firewalls-aim",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-firewalls",
+   "title": "Aim",
+   "text": "To make sure that only secure and necessary network services can be accessed from the internet.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.13 (PDF p.14); E. 1. Firewalls; Aim",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-firewalls-intro",
+   "alias": "ctl-firewalls-intro",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-firewalls",
+   "title": "Introduction",
+   "text": "All devices run network services to allow them to communicate with other devices and services. By restricting access to these services, you reduce your exposure to attacks. You can do this using firewalls or network devices with firewall functionality. For cloud services, you can achieve this using data flow policies. A boundary firewall is a network device which can restrict the inbound and outbound network traffic to services on its network of computers and mobile devices. It can help protect against cyber attacks by implementing restrictions, known as ‘firewall rules,’ which can allow or block traffic depending on its source, destination and type of communication protocol. Alternatively, if your organisation doesn't control the network to which a device connects, you must configure a software firewall on the device. This works in the same way as a boundary firewall but only protects the single device on which it’s configured. This approach allows for more tailored rules and means that the rules apply to the device wherever it's used. But you should note that this creates a greater administrative overhead when managing firewall rules.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.13 (PDF p.14); E. 1. Firewalls; Introduction",
+   "terms": [
+    "ce-req/term-boundary-firewall",
+    "ce-req/term-software-firewall",
+    "ce-req/term-devices",
+    "ce-req/term-cloud-service"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-firewalls-req-01",
+   "alias": "ctl-firewalls-req-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-firewalls",
+   "title": "Protect every in-scope device with a firewall",
+   "text": "You must protect every device in scope with a correctly configured firewall (or network device with firewall functionality).",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.14 (PDF p.15); E. 1. Firewalls; Requirements",
+   "terms": [
+    "ce-req/term-devices",
+    "ce-req/term-scope"
+   ],
+   "applies_to": [
+    "boundary firewalls",
+    "desktop computers",
+    "laptops",
+    "routers",
+    "servers",
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-firewalls-info-01",
+   "alias": "ctl-firewalls-info-01",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-firewalls",
+   "title": "Information: pre-installed software firewalls",
+   "text": "Information: Most desktop and laptop operating systems now come with a software firewall pre-installed, we advise that these are turned on in preference to a third-party firewall application.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.14 (PDF p.15); E. 1. Firewalls; Requirements",
+   "terms": [
+    "ce-req/term-software-firewall"
+   ],
+   "applies_to": [
+    "desktop computers",
+    "laptops"
+   ],
+   "modality": "recommended"
+  },
+  {
+   "id": "ce-req/ctl-firewalls-req-02",
+   "alias": "ctl-firewalls-req-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-firewalls",
+   "title": "For all firewalls, your organisation must",
+   "text": "For all firewalls (or network devices with firewall functionality), your organisation must:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.14 (PDF p.15); E. 1. Firewalls; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-firewalls-req-02-01",
+   "alias": "ctl-firewalls-req-02-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-firewalls-req-02",
+   "title": "Change default administrative passwords",
+   "text": "change default administrative passwords to a strong and unique password (see password-based authentication) – or disable remote administrative access entirely",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.14 (PDF p.15); E. 1. Firewalls; Requirements",
+   "terms": [
+    "ce-req/term-administrative-accounts"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-firewalls-req-02-02",
+   "alias": "ctl-firewalls-req-02-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-firewalls-req-02",
+   "title": "Protect the administrative interface",
+   "text": "prevent access to the administrative interface (used to manage firewall configuration) from the internet, unless there is a clear and documented business need, and the interface is protected by one of the following controls:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.14 (PDF p.15); E. 1. Firewalls; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-firewalls-req-02-03",
+   "alias": "ctl-firewalls-req-02-03",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-firewalls-req-02",
+   "title": "Block unauthenticated inbound connections",
+   "text": "block unauthenticated inbound connections by default",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.14 (PDF p.15); E. 1. Firewalls; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-firewalls-req-02-04",
+   "alias": "ctl-firewalls-req-02-04",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-firewalls-req-02",
+   "title": "Approve and document inbound rules",
+   "text": "ensure inbound firewall rules are approved and documented by an authorised person, and include the business need in the documentation",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.14 (PDF p.15); E. 1. Firewalls; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-firewalls-req-02-05",
+   "alias": "ctl-firewalls-req-02-05",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-firewalls-req-02",
+   "title": "Remove unnecessary rules",
+   "text": "remove or disable unnecessary firewall rules, when they are no longer needed",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.14 (PDF p.15); E. 1. Firewalls; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-firewalls-req-02-02-01",
+   "alias": "ctl-firewalls-req-02-02-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-firewalls-req-02-02",
+   "title": "Admin interface protection option 1",
+   "text": "multi-factor authentication (see MFA details below)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.14 (PDF p.15); E. 1. Firewalls; Requirements",
+   "terms": [
+    "ce-req/term-mfa"
+   ],
+   "applies_to": [],
+   "modality": "must",
+   "alternative_of": "ce-req/ctl-firewalls-req-02-02"
+  },
+  {
+   "id": "ce-req/ctl-firewalls-req-02-02-02",
+   "alias": "ctl-firewalls-req-02-02-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-firewalls-req-02-02",
+   "title": "Admin interface protection option 2",
+   "text": "an IP allow list that limits access to a small range of trusted addresses combined with a properly managed password authentication approach",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.14 (PDF p.15); E. 1. Firewalls; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must",
+   "alternative_of": "ce-req/ctl-firewalls-req-02-02"
+  },
+  {
+   "id": "ce-req/ctl-firewalls-req-03",
+   "alias": "ctl-firewalls-req-03",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-firewalls",
+   "title": "Software firewall on untrusted networks",
+   "text": "Make sure you use a software firewall on devices which are used on untrusted networks, such as public wifi hotspots.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.14 (PDF p.15); E. 1. Firewalls; Requirements",
+   "terms": [
+    "ce-req/term-software-firewall",
+    "ce-req/term-devices"
+   ],
+   "applies_to": [],
+   "modality": "must",
+   "uncertain": "Imperative 'Make sure' without 'must'; treated as mandatory. Note 'What's new' says scope criteria no longer refer to 'untrusted connections', but this firewall requirement still refers to 'untrusted networks'."
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration",
+   "alias": "ctl-secure-configuration",
+   "type": "Control",
+   "parent": "ce-req/sec-e-controls",
+   "title": "2. Secure Configuration",
+   "text": "Applies to: servers, desktop computers, laptops, tablets, mobile phones, thin clients, IaaS, PaaS, SaaS",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.15 (PDF p.16); E. 2. Secure Configuration",
+   "terms": [],
+   "applies_to": [
+    "servers",
+    "desktop computers",
+    "laptops",
+    "tablets",
+    "mobile phones",
+    "thin clients",
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ]
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-aim",
+   "alias": "ctl-secure-configuration-aim",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-secure-configuration",
+   "title": "Aim",
+   "text": "Ensure that computers and network devices are properly configured to: reduce vulnerabilities; provide only the services required to fulfil their role",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.15 (PDF p.16); E. 2. Secure Configuration; Aim",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-intro",
+   "alias": "ctl-secure-configuration-intro",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-secure-configuration",
+   "title": "Introduction",
+   "text": "The default configurations of computers and network devices aren’t always secure. Standard out-of-the-box configurations often include one or more weak points such as: an administrative account with a pre-set, publicly known default password or without multi-factor authentication enabled; pre-enabled but unnecessary user accounts (sometimes with special access privileges); pre-installed but unnecessary applications or services. These default installations can allow attackers to gain unauthorised access to your organisation’s sensitive information. But by applying some simple technical controls when installing computers and network devices, you can minimise vulnerabilities and protect against common types of attack.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.15 (PDF p.16); E. 2. Secure Configuration; Introduction",
+   "terms": [
+    "ce-req/term-administrative-accounts",
+    "ce-req/term-mfa"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-01",
+   "alias": "ctl-secure-configuration-req-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-secure-configuration",
+   "title": "Computers and network devices",
+   "text": "Your organisation must proactively manage your computers and network devices. You must regularly:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.15 (PDF p.16); E. 2. Secure Configuration; Requirements; Computers and network devices",
+   "terms": [],
+   "applies_to": [
+    "servers",
+    "desktop computers",
+    "laptops",
+    "tablets",
+    "mobile phones",
+    "thin clients",
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-01-01",
+   "alias": "ctl-secure-configuration-req-01-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-secure-configuration-req-01",
+   "title": "Remove unnecessary user accounts",
+   "text": "remove and disable unnecessary user accounts (such as guest accounts and administrative accounts that won’t be used)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.15 (PDF p.16); E. 2. Secure Configuration; Requirements; Computers and network devices",
+   "terms": [
+    "ce-req/term-administrative-accounts"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-01-02",
+   "alias": "ctl-secure-configuration-req-01-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-secure-configuration-req-01",
+   "title": "Change default or guessable passwords",
+   "text": "change any default or guessable account passwords (see password-based authentication)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Requirements; Computers and network devices",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-01-03",
+   "alias": "ctl-secure-configuration-req-01-03",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-secure-configuration-req-01",
+   "title": "Remove unnecessary software",
+   "text": "remove or disable unnecessary software (including applications, system utilities and network services)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Requirements; Computers and network devices",
+   "terms": [
+    "ce-req/term-software"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-01-04",
+   "alias": "ctl-secure-configuration-req-01-04",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-secure-configuration-req-01",
+   "title": "Disable auto-run",
+   "text": "disable any auto-run feature which allows file execution without user authorisation (such as when they are downloaded)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Requirements; Computers and network devices",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-01-05",
+   "alias": "ctl-secure-configuration-req-01-05",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-secure-configuration-req-01",
+   "title": "Authenticate users before access",
+   "text": "ensure users are authenticated before allowing them access to organisational data or services",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Requirements; Computers and network devices",
+   "terms": [
+    "ce-req/term-organisational-data",
+    "ce-req/term-organisational-service"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-01-06",
+   "alias": "ctl-secure-configuration-req-01-06",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-secure-configuration-req-01",
+   "title": "Device locking controls",
+   "text": "ensure appropriate device locking controls (see ‘device unlocking’, below) for users that are physically present",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Requirements; Computers and network devices",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/sc-device-unlocking",
+   "alias": "sc-device-unlocking",
+   "type": "Section",
+   "parent": "ce-req/ctl-secure-configuration",
+   "title": "Device unlocking credentials",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Requirements; Device unlocking credentials",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-02",
+   "alias": "ctl-secure-configuration-req-02",
+   "type": "Requirement",
+   "parent": "ce-req/sc-device-unlocking",
+   "title": "Credential before access to device services",
+   "text": "If a device requires a user’s physical presence to access a device’s services (such as logging on to a laptop or unlocking a mobile phone), a credential such as a biometric, password or PIN must be in place before a user can gain access to the services.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Requirements; Device unlocking credentials",
+   "terms": [
+    "ce-req/term-devices"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-03",
+   "alias": "ctl-secure-configuration-req-03",
+   "type": "Requirement",
+   "parent": "ce-req/sc-device-unlocking",
+   "title": "Protect against brute-force attacks",
+   "text": "You must protect your chosen authentication method (which can be biometric authentication, password or PIN) against brute-force attacks. When it's possible to configure, you should apply one of the following:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Requirements; Device unlocking credentials",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-03-01",
+   "alias": "ctl-secure-configuration-req-03-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-secure-configuration-req-03",
+   "title": "Brute-force protection option 1",
+   "text": "‘throttling' the rate of attempts, so that the length of time the user must wait between attempts increases with each unsuccessful attempt. You should allow no more than 10 guesses in 5 minutes",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Requirements; Device unlocking credentials",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should",
+   "alternative_of": "ce-req/ctl-secure-configuration-req-03"
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-03-02",
+   "alias": "ctl-secure-configuration-req-03-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-secure-configuration-req-03",
+   "title": "Brute-force protection option 2",
+   "text": "locking devices after no more than 10 unsuccessful attempts",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Requirements; Device unlocking credentials",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should",
+   "alternative_of": "ce-req/ctl-secure-configuration-req-03"
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-04",
+   "alias": "ctl-secure-configuration-req-04",
+   "type": "Requirement",
+   "parent": "ce-req/sc-device-unlocking",
+   "title": "Vendor default where not configurable",
+   "text": "When the vendor doesn't allow you to configure the above, use the vendor’s default setting.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Requirements; Device unlocking credentials",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-secure-configuration-req-05",
+   "alias": "ctl-secure-configuration-req-05",
+   "type": "Requirement",
+   "parent": "ce-req/sc-device-unlocking",
+   "title": "Manage credential quality",
+   "text": "Technical controls must be used to manage the quality of credentials. If credentials are just to unlock a device, use a minimum password or PIN length of at least 6 characters. When the device unlocking credentials are also used for authentication, you must apply the full password requirements to the credentials described in User Access Controls.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Requirements; Device unlocking credentials",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt",
+   "alias": "ctl-security-update-mgmt",
+   "type": "Control",
+   "parent": "ce-req/sec-e-controls",
+   "title": "3. Security Update Management",
+   "text": "Applies to: servers, desktop computers, laptops, tablets, mobile phones, firewalls, routers, IaaS, PaaS, SaaS",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.17 (PDF p.18); E. 3. Security Update Management",
+   "terms": [],
+   "applies_to": [
+    "servers",
+    "desktop computers",
+    "laptops",
+    "tablets",
+    "mobile phones",
+    "firewalls",
+    "routers",
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ]
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-aim",
+   "alias": "ctl-security-update-mgmt-aim",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-security-update-mgmt",
+   "title": "Aim",
+   "text": "Ensure that devices and software are not vulnerable to known security issues for which fixes are available.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.17 (PDF p.18); E. 3. Security Update Management; Aim",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-intro",
+   "alias": "ctl-security-update-mgmt-intro",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-security-update-mgmt",
+   "title": "Introduction",
+   "text": "Any device that runs software can contain security flaws, known as vulnerabilities. Vulnerabilities are regularly discovered in all sorts of software. Once discovered, malicious individuals or groups move quickly to misuse (or ‘exploit’) vulnerabilities to attack computers and networks. Product vendors provide fixes for vulnerabilities identified in products that they still support, in the form of patches, security updates, registry fixes, scripts, configuration changes or any other mechanism prescribed by the vendor to fix a known vulnerability. These may be made available to customers immediately or on a regular release schedule (perhaps monthly).",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.17 (PDF p.18); E. 3. Security Update Management; Introduction",
+   "terms": [
+    "ce-req/term-vulnerabilities",
+    "ce-req/term-vulnerability-fixes"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-req-01",
+   "alias": "ctl-security-update-mgmt-req-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-security-update-mgmt",
+   "title": "Keep all in-scope software up to date",
+   "text": "You must make sure that all software in scope is kept up to date. All software on in-scope devices must:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.17 (PDF p.18); E. 3. Security Update Management; Requirements",
+   "terms": [
+    "ce-req/term-software",
+    "ce-req/term-scope"
+   ],
+   "applies_to": [
+    "servers",
+    "desktop computers",
+    "laptops",
+    "tablets",
+    "mobile phones",
+    "firewalls",
+    "routers",
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "alias": "ctl-security-update-mgmt-req-01-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-security-update-mgmt-req-01",
+   "title": "Licensed and supported",
+   "text": "be licensed and supported",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.17 (PDF p.18); E. 3. Security Update Management; Requirements",
+   "terms": [
+    "ce-req/term-licensed-and-supported"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-req-01-02",
+   "alias": "ctl-security-update-mgmt-req-01-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-security-update-mgmt-req-01",
+   "title": "Remove unsupported software",
+   "text": "be removed from devices when it becomes unsupported, or removed from scope by using a defined sub-set that prevents all traffic to or from the internet",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.17 (PDF p.18); E. 3. Security Update Management; Requirements",
+   "terms": [
+    "ce-req/term-sub-set"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-req-01-03",
+   "alias": "ctl-security-update-mgmt-req-01-03",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-security-update-mgmt-req-01",
+   "title": "Automatic updates",
+   "text": "have automatic updates enabled where possible",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.17 (PDF p.18); E. 3. Security Update Management; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "alias": "ctl-security-update-mgmt-req-01-04",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-security-update-mgmt-req-01",
+   "title": "Update within 14 days",
+   "text": "be updated, including vulnerability fixes, within 14 days* of release, where:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.17 (PDF p.18); E. 3. Security Update Management; Requirements",
+   "terms": [
+    "ce-req/term-vulnerability-fixes"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-req-01-04-01",
+   "alias": "ctl-security-update-mgmt-req-01-04-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "title": "14-day trigger condition 1",
+   "text": "the update fixes vulnerabilities described by the vendor as ‘critical’ or ‘high risk’",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.17 (PDF p.18); E. 3. Security Update Management; Requirements",
+   "terms": [
+    "ce-req/term-vulnerabilities"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-req-01-04-02",
+   "alias": "ctl-security-update-mgmt-req-01-04-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "title": "14-day trigger condition 2",
+   "text": "the update addresses vulnerabilities with a CVSS v3 base score of 7 or above",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.18 (PDF p.19); E. 3. Security Update Management; Requirements",
+   "terms": [
+    "ce-req/term-vulnerabilities"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-req-01-04-03",
+   "alias": "ctl-security-update-mgmt-req-01-04-03",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "title": "14-day trigger condition 3",
+   "text": "there are no details of the level of vulnerabilities that the update fixes provided by the vendor",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.18 (PDF p.19); E. 3. Security Update Management; Requirements",
+   "terms": [
+    "ce-req/term-vulnerabilities"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-note-01",
+   "alias": "ctl-security-update-mgmt-note-01",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-security-update-mgmt",
+   "title": "Please note: apply all updates within 14 days",
+   "text": "Please note: For optimum security we strongly recommend (but it’s not mandatory) that all released updates are applied within 14 days of release.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.18 (PDF p.19); E. 3. Security Update Management; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "recommended"
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-note-02",
+   "alias": "ctl-security-update-mgmt-note-02",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-security-update-mgmt",
+   "title": "Footnote *: 14 days rationale",
+   "text": "*It's important that updates are applied as soon as possible. 14 days is considered a reasonable period to be able to implement this requirement. Any longer would constitute a serious security risk while a shorter period may not be practical.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.18 (PDF p.19); E. 3. Security Update Management; Requirements",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-info-01",
+   "alias": "ctl-security-update-mgmt-info-01",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-security-update-mgmt",
+   "title": "Information: CVSS severity",
+   "text": "Information: If the vendor uses different terms to describe the severity of vulnerabilities, see the precise definition in the Common Vulnerability Scoring System (CVSS). For the purposes of the Cyber Essentials scheme, ‘critical’ or ‘high risk’ vulnerabilities are those with a CVSS v3 base score of 7 or above, or are identified by the vendor as 'critical or high risk'.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.18 (PDF p.19); E. 3. Security Update Management; Requirements",
+   "terms": [
+    "ce-req/term-vulnerabilities"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-security-update-mgmt-req-02",
+   "alias": "ctl-security-update-mgmt-req-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-security-update-mgmt",
+   "title": "Caution: combined updates",
+   "text": "Caution: Some vendors release security updates for multiple issues with differing severity levels as a single update. If such an update covers any ‘critical’ or ‘high risk’ issues then it must be installed within 14 days.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.18 (PDF p.19); E. 3. Security Update Management; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control",
+   "alias": "ctl-user-access-control",
+   "type": "Control",
+   "parent": "ce-req/sec-e-controls",
+   "title": "4. User Access Control",
+   "text": "Applies to: servers, desktop computers, laptops, tablets, mobile phones, IaaS, PaaS, SaaS",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.18 (PDF p.19); E. 4. User Access Control",
+   "terms": [],
+   "applies_to": [
+    "servers",
+    "desktop computers",
+    "laptops",
+    "tablets",
+    "mobile phones",
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ]
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-aim",
+   "alias": "ctl-user-access-control-aim",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-user-access-control",
+   "title": "Aim",
+   "text": "Ensure that user accounts: are assigned to authorised individuals only; provide access to only those applications, computers and networks that the user needs to carry out their role",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.18 (PDF p.19); E. 4. User Access Control; Aim",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-intro",
+   "alias": "ctl-user-access-control-intro",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-user-access-control",
+   "title": "Introduction",
+   "text": "Every active user account in your organisation facilitates access to devices and applications, and to sensitive business information. By making sure that only authorised individuals have user accounts, and that they're only granted as much access as they need to carry out their role, you reduce the risk of information being stolen or damaged. Compared to normal user accounts, accounts with special access privileges have enhanced access to devices, applications and information. If these accounts are compromised, an attacker could take advantage of their greater access to corrupt information on a large scale, disrupt business processes or gain unauthorised access to other devices in the organisation. Administrative accounts are especially highly privileged, for example. These accounts typically allow the user to: execute software that can make significant and security-related changes to the operating system; make changes to the operating system for some or all users; create new accounts and allocate privileges. All types of administrators will have this kind of account, including domain administrators and local administrators. This is important because if a user opens a malicious URL or email attachment, the malware would typically be executed with the same privilege level of the user’s account. This is why it’s important to take special care allocating and using privileged accounts.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.19 (PDF p.20); E. 4. User Access Control; Introduction",
+   "terms": [
+    "ce-req/term-administrative-accounts",
+    "ce-req/term-malware"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-example",
+   "alias": "ctl-user-access-control-example",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-user-access-control",
+   "title": "Example: Jody",
+   "text": "Example: Jody is logged in with an administrative account. If Jody opens a malicious URL or email attachment, any associated malware is likely to acquire administrative privileges. Unfortunately, this is exactly what happens. Using Jody’s administrative privileges, a type of malware known as ransomware encrypts all of the data on the network and then demands a ransom. The ransomware was able to encrypt far more data than would have been possible with standard user privileges, making the problem that much more serious.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.19 (PDF p.20); E. 4. User Access Control; Introduction",
+   "terms": [
+    "ce-req/term-administrative-accounts",
+    "ce-req/term-malware"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-01",
+   "alias": "ctl-user-access-control-req-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control",
+   "title": "Control of user accounts and privileges",
+   "text": "Your organisation must be in control of your user accounts and the access privileges that allow access to your organisational data and services. It’s important to note that this also includes third party accounts – for example, accounts used by your support services. You also need to understand how user accounts authenticate and manage the authentication accordingly. This means your organisation must:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.20 (PDF p.21); E. 4. User Access Control; Requirements",
+   "terms": [
+    "ce-req/term-organisational-data",
+    "ce-req/term-organisational-service"
+   ],
+   "applies_to": [
+    "servers",
+    "desktop computers",
+    "laptops",
+    "tablets",
+    "mobile phones",
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-01-01",
+   "alias": "ctl-user-access-control-req-01-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-01",
+   "title": "Account creation and approval process",
+   "text": "have in place a process to create and approve user accounts",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.20 (PDF p.21); E. 4. User Access Control; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-01-02",
+   "alias": "ctl-user-access-control-req-01-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-01",
+   "title": "Unique credentials",
+   "text": "authenticate users with unique credentials before granting access to applications or devices",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.20 (PDF p.21); E. 4. User Access Control; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-01-03",
+   "alias": "ctl-user-access-control-req-01-03",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-01",
+   "title": "Remove unneeded accounts",
+   "text": "remove or disable user accounts when they’re no longer required (for example, when a user leaves the organisation or after a defined period of account inactivity)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.20 (PDF p.21); E. 4. User Access Control; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-01-04",
+   "alias": "ctl-user-access-control-req-01-04",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-01",
+   "title": "Implement MFA",
+   "text": "implement MFA, where available – authentication to cloud services must always use MFA",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.20 (PDF p.21); E. 4. User Access Control; Requirements",
+   "terms": [
+    "ce-req/term-mfa",
+    "ce-req/term-cloud-service"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-01-05",
+   "alias": "ctl-user-access-control-req-01-05",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-01",
+   "title": "Separate administrative accounts",
+   "text": "use separate accounts to perform administrative activities only (no emailing, web browsing or other standard user activities that may expose administrative privileges to avoidable risks)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.20 (PDF p.21); E. 4. User Access Control; Requirements",
+   "terms": [
+    "ce-req/term-administrative-accounts"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-01-06",
+   "alias": "ctl-user-access-control-req-01-06",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-01",
+   "title": "Remove unneeded special privileges",
+   "text": "remove or disable special access privileges when no longer required (when a member of staff changes role, for example)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.20 (PDF p.21); E. 4. User Access Control; Requirements",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/uac-passwordless",
+   "alias": "uac-passwordless",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-user-access-control",
+   "title": "Passwordless authentication",
+   "text": "Passwordless authentication is a method of verifying identity without using traditional passwords. Common examples of passwordless authentication include:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.20 (PDF p.21); E. 4. User Access Control; Passwordless authentication",
+   "terms": [
+    "ce-req/term-passwordless-authentication"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/uac-passwordless-01",
+   "alias": "uac-passwordless-01",
+   "type": "Guidance",
+   "parent": "ce-req/uac-passwordless",
+   "title": "Passkeys",
+   "text": "Passkeys: Passwordless login technology based on public-key cryptography used to securely authenticate a user. This includes FIDO2 authenticators which are considered as Passkeys. FIDO2 authenticators are regarded as MFA because user authentication is performed. FIDO2 is a set of standards that define cryptographic authentication using public key credentials and protocols to provide more secure alternatives to passwords for accessing online services",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.20 (PDF p.21); E. 4. User Access Control; Passwordless authentication",
+   "terms": [
+    "ce-req/term-passkeys",
+    "ce-req/term-fido2",
+    "ce-req/term-mfa"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/uac-passwordless-02",
+   "alias": "uac-passwordless-02",
+   "type": "Guidance",
+   "parent": "ce-req/uac-passwordless",
+   "title": "Biometric authentication",
+   "text": "Biometric authentication: Uses biological traits of the user such as fingerprints or facial features to confirm their identity",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Passwordless authentication",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/uac-passwordless-03",
+   "alias": "uac-passwordless-03",
+   "type": "Guidance",
+   "parent": "ce-req/uac-passwordless",
+   "title": "Security keys or tokens",
+   "text": "Security keys or tokens: Physical hardware devices such as USB security keys or smart cards",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Passwordless authentication",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/uac-passwordless-04",
+   "alias": "uac-passwordless-04",
+   "type": "Guidance",
+   "parent": "ce-req/uac-passwordless",
+   "title": "Push notifications",
+   "text": "Push notifications: A prompt on a smartphone to approve or deny a login attempt",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Passwordless authentication",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/uac-passwordless-05",
+   "alias": "uac-passwordless-05",
+   "type": "Guidance",
+   "parent": "ce-req/uac-passwordless",
+   "title": "One-time codes",
+   "text": "One-time codes: Temporary codes are sent via email, SMS, or a mobile app",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Passwordless authentication",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/uac-passwordless-06",
+   "alias": "uac-passwordless-06",
+   "type": "Guidance",
+   "parent": "ce-req/uac-passwordless",
+   "title": "Benefit",
+   "text": "This helps to avoid many of the problems with traditional passwords which can be forgotten, stolen, or brute-forced.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Passwordless authentication",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/uac-mfa",
+   "alias": "uac-mfa",
+   "type": "Section",
+   "parent": "ce-req/ctl-user-access-control",
+   "title": "Multi-factor authentication (MFA)",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Multi-factor authentication (MFA)",
+   "terms": [
+    "ce-req/term-mfa"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-02",
+   "alias": "ctl-user-access-control-req-02",
+   "type": "Requirement",
+   "parent": "ce-req/uac-mfa",
+   "title": "Use MFA for admin and internet-accessible accounts",
+   "text": "As well as providing an extra layer of security for passwords that aren’t protected by the other technical controls, you should always use multi-factor authentication to give administrative accounts extra security, and accounts that are accessible from the internet.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Multi-factor authentication (MFA)",
+   "terms": [
+    "ce-req/term-mfa",
+    "ce-req/term-administrative-accounts"
+   ],
+   "applies_to": [],
+   "modality": "should",
+   "transcription_note": "PDF text extraction joins a line-break hyphen as 'multifactor'; restored as 'multi-factor'."
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-03",
+   "alias": "ctl-user-access-control-req-03",
+   "type": "Requirement",
+   "parent": "ce-req/uac-mfa",
+   "title": "MFA password element length",
+   "text": "The password element of the multi-factor authentication approach must have a password length of at least 8 characters, with no maximum length restrictions.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Multi-factor authentication (MFA)",
+   "terms": [
+    "ce-req/term-mfa"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-04",
+   "alias": "ctl-user-access-control-req-04",
+   "type": "Guidance",
+   "parent": "ce-req/uac-mfa",
+   "title": "Four types of additional factor",
+   "text": "There are four types of additional factor to consider:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Multi-factor authentication (MFA)",
+   "terms": [
+    "ce-req/term-mfa"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-04-01",
+   "alias": "ctl-user-access-control-req-04-01",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-user-access-control-req-04",
+   "title": "Additional factor type 1",
+   "text": "a managed/enterprise device",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Multi-factor authentication (MFA)",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-04-02",
+   "alias": "ctl-user-access-control-req-04-02",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-user-access-control-req-04",
+   "title": "Additional factor type 2",
+   "text": "an app on a trusted device",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Multi-factor authentication (MFA)",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-04-03",
+   "alias": "ctl-user-access-control-req-04-03",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-user-access-control-req-04",
+   "title": "Additional factor type 3",
+   "text": "a physically separate token",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Multi-factor authentication (MFA)",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-04-04",
+   "alias": "ctl-user-access-control-req-04-04",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-user-access-control-req-04",
+   "title": "Additional factor type 4",
+   "text": "a known or trusted account",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Multi-factor authentication (MFA)",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/uac-mfa-usability",
+   "alias": "uac-mfa-usability",
+   "type": "Guidance",
+   "parent": "ce-req/uac-mfa",
+   "title": "Usable and accessible factors",
+   "text": "Additional factors should be chosen so that they are usable and accessible. You might need to carry out user testing to decide what is best for your users. For more information see NCSC’s guidance on MFA.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Multi-factor authentication (MFA)",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should"
+  },
+  {
+   "id": "ce-req/uac-mfa-info-sms",
+   "alias": "uac-mfa-info-sms",
+   "type": "Guidance",
+   "parent": "ce-req/uac-mfa",
+   "title": "Information: SMS",
+   "text": "Information: SMS is not the most secure type of MFA but still offers a huge advantage over not using any MFA at all. Any multi-factor authentication is better than not having it at all. However, if there are alternatives available that will work for your situation, we recommend you use these instead of SMS.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.21 (PDF p.22); E. 4. User Access Control; Multi-factor authentication (MFA) to p.22",
+   "terms": [
+    "ce-req/term-mfa"
+   ],
+   "applies_to": [],
+   "modality": "recommended"
+  },
+  {
+   "id": "ce-req/uac-password-based",
+   "alias": "uac-password-based",
+   "type": "Section",
+   "parent": "ce-req/ctl-user-access-control",
+   "title": "Password-based authentication",
+   "text": "All user accounts require the user to authenticate. Where authentication is carried out using a password, you should put in place the following protective measures:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-05",
+   "alias": "ctl-user-access-control-req-05",
+   "type": "Requirement",
+   "parent": "ce-req/uac-password-based",
+   "title": "Protect against brute-force guessing",
+   "text": "Passwords are protected against brute-force password guessing by implementing at least one of:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should",
+   "uncertain": "The section lead-in says 'you should put in place the following protective measures', so these are recorded with modality 'should'. Cyber Essentials assessment practice may treat them as required; the document itself does not use 'must' here."
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-05-01",
+   "alias": "ctl-user-access-control-req-05-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-05",
+   "title": "Brute-force protection option 1",
+   "text": "multi-factor authentication (see above)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [
+    "ce-req/term-mfa"
+   ],
+   "applies_to": [],
+   "modality": "should",
+   "alternative_of": "ce-req/ctl-user-access-control-req-05"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-05-02",
+   "alias": "ctl-user-access-control-req-05-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-05",
+   "title": "Brute-force protection option 2",
+   "text": "‘throttling' the rate of attempts, so that the length of time the user must wait between attempts increases with each unsuccessful attempt. You should allow no more than 10 guesses in 5 minutes",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should",
+   "alternative_of": "ce-req/ctl-user-access-control-req-05"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-05-03",
+   "alias": "ctl-user-access-control-req-05-03",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-05",
+   "title": "Brute-force protection option 3",
+   "text": "locking devices after no more than 10 unsuccessful attempts",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should",
+   "alternative_of": "ce-req/ctl-user-access-control-req-05"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-06",
+   "alias": "ctl-user-access-control-req-06",
+   "type": "Requirement",
+   "parent": "ce-req/uac-password-based",
+   "title": "Technical controls for password quality",
+   "text": "Use technical controls to manage the quality of passwords. This will include one of the following:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should",
+   "uncertain": "The section lead-in says 'you should put in place the following protective measures', so these are recorded with modality 'should'. Cyber Essentials assessment practice may treat them as required; the document itself does not use 'must' here."
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-06-01",
+   "alias": "ctl-user-access-control-req-06-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-06",
+   "title": "Password quality option 1",
+   "text": "Using multi-factor authentication (see above)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [
+    "ce-req/term-mfa"
+   ],
+   "applies_to": [],
+   "modality": "should",
+   "alternative_of": "ce-req/ctl-user-access-control-req-06"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-06-02",
+   "alias": "ctl-user-access-control-req-06-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-06",
+   "title": "Password quality option 2",
+   "text": "A minimum password length of at least 12 characters, with no maximum length restrictions",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should",
+   "alternative_of": "ce-req/ctl-user-access-control-req-06"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-06-03",
+   "alias": "ctl-user-access-control-req-06-03",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-06",
+   "title": "Password quality option 3",
+   "text": "A minimum password length of at least 8 characters, with no maximum length restrictions and use automatic blocking of common passwords using a deny list",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should",
+   "alternative_of": "ce-req/ctl-user-access-control-req-06"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-07",
+   "alias": "ctl-user-access-control-req-07",
+   "type": "Requirement",
+   "parent": "ce-req/uac-password-based",
+   "title": "Support users to choose unique passwords",
+   "text": "Support users to choose unique passwords for their work accounts by:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should",
+   "uncertain": "The section lead-in says 'you should put in place the following protective measures', so these are recorded with modality 'should'. Cyber Essentials assessment practice may treat them as required; the document itself does not use 'must' here."
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-07-01",
+   "alias": "ctl-user-access-control-req-07-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-07",
+   "title": "User support measure 1",
+   "text": "educating people about avoiding common passwords, such as a pet's name, common keyboard patterns or passwords they have used elsewhere. This could include teaching people to use the password generator feature built into some password managers",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-07-02",
+   "alias": "ctl-user-access-control-req-07-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-07",
+   "title": "User support measure 2",
+   "text": "encouraging people to choose longer passwords by promoting the use of multiple words (a minimum of three) to create a password (such as the NCSC’s guidance on using three random words)",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-07-03",
+   "alias": "ctl-user-access-control-req-07-03",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-07",
+   "title": "User support measure 3",
+   "text": "providing usable secure storage for passwords (for example a password manager or secure locked cabinet) with clear information about how and when it can be used",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.23 (PDF p.24); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-07-04",
+   "alias": "ctl-user-access-control-req-07-04",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-07",
+   "title": "User support measure 4",
+   "text": "not enforcing regular password expiry",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.23 (PDF p.24); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-07-05",
+   "alias": "ctl-user-access-control-req-07-05",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-user-access-control-req-07",
+   "title": "User support measure 5",
+   "text": "not enforcing password complexity requirements",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.23 (PDF p.24); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should"
+  },
+  {
+   "id": "ce-req/ctl-user-access-control-req-08",
+   "alias": "ctl-user-access-control-req-08",
+   "type": "Requirement",
+   "parent": "ce-req/uac-password-based",
+   "title": "Process to change compromised passwords",
+   "text": "You should also make sure there is an established process in place to change passwords promptly if you know or suspect a password or account has been compromised.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.23 (PDF p.24); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "modality": "should"
+  },
+  {
+   "id": "ce-req/ctl-malware-protection",
+   "alias": "ctl-malware-protection",
+   "type": "Control",
+   "parent": "ce-req/sec-e-controls",
+   "title": "5. Malware protection",
+   "text": "Applies to: Servers, desktop computers, laptops, tablets, mobile phones, IaaS, PaaS, SaaS",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.23 (PDF p.24); E. 5. Malware protection",
+   "terms": [],
+   "applies_to": [
+    "servers",
+    "desktop computers",
+    "laptops",
+    "tablets",
+    "mobile phones",
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ]
+  },
+  {
+   "id": "ce-req/ctl-malware-protection-aim",
+   "alias": "ctl-malware-protection-aim",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-malware-protection",
+   "title": "Aim",
+   "text": "To restrict execution of known malware and untrusted software, from causing damage or accessing data.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.23 (PDF p.24); E. 5. Malware protection; Aim",
+   "terms": [
+    "ce-req/term-malware"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-malware-protection-intro",
+   "alias": "ctl-malware-protection-intro",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-malware-protection",
+   "title": "Introduction",
+   "text": "Malware, such as computer viruses, worms and ransomware, is software that has been written and distributed deliberately to perform malicious actions. Potential sources include: malicious email attachments, downloads (including those from application stores), and direct installation of unauthorised software. If a system is infected, your organisation is likely to suffer from problems like malfunctioning systems, data loss, or onward infection that goes unseen until it causes harm elsewhere. You can largely avoid the potential for harm by: preventing malware from being delivered to devices; preventing malware from running on devices",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.23 (PDF p.24); E. 5. Malware protection; Introduction",
+   "terms": [
+    "ce-req/term-malware"
+   ],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-malware-protection-example",
+   "alias": "ctl-malware-protection-example",
+   "type": "Guidance",
+   "parent": "ce-req/ctl-malware-protection",
+   "title": "Example: Acme Corporation",
+   "text": "Example: Acme Corporation implements code signing alongside a rule that allows only vetted applications from the device application store to execute on devices. Unsigned and unapproved applications will not run on devices. The fact that users can only install trusted (allow-listed) applications leads to a reduced risk of malware infection.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.23 (PDF p.24); E. 5. Malware protection; Introduction to p.24",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/ctl-malware-protection-req-01",
+   "alias": "ctl-malware-protection-req-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-malware-protection",
+   "title": "Active malware protection on all in-scope devices",
+   "text": "You must make sure that a malware protection mechanism is active on all devices in scope. For each device, you must use at least one of the options listed below. In most modern products these options are built into the software supplied. Alternatively, you can purchase products from a third-party provider. In all cases the software must be active, kept up to date in accordance with the vendor’s instructions, and configured to work as detailed below:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.24 (PDF p.25); E. 5. Malware protection; Requirements",
+   "terms": [
+    "ce-req/term-devices",
+    "ce-req/term-scope",
+    "ce-req/term-malware"
+   ],
+   "applies_to": [
+    "servers",
+    "desktop computers",
+    "laptops",
+    "tablets",
+    "mobile phones",
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "modality": "must",
+   "transcription_note": "PDF text extraction joins a line-break hyphen as 'thirdparty'; restored as 'third-party'."
+  },
+  {
+   "id": "ce-req/ctl-malware-protection-req-02",
+   "alias": "ctl-malware-protection-req-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-malware-protection-req-01",
+   "title": "Anti-malware software",
+   "text": "Anti-malware software (option for in scope devices running Windows or MacOS including servers, desktop computers, laptops) If you use anti-malware software to protect your device it must be configured to:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.24 (PDF p.25); E. 5. Malware protection; Requirements; Anti-malware software",
+   "terms": [],
+   "applies_to": [
+    "devices running Windows or MacOS",
+    "servers",
+    "desktop computers",
+    "laptops"
+   ],
+   "modality": "must",
+   "alternative_of": "ce-req/ctl-malware-protection-req-01"
+  },
+  {
+   "id": "ce-req/ctl-malware-protection-req-02-01",
+   "alias": "ctl-malware-protection-req-02-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-malware-protection-req-02",
+   "title": "Anti-malware configuration 1",
+   "text": "be updated in line with vendor recommendations",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.24 (PDF p.25); E. 5. Malware protection; Requirements; Anti-malware software",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-malware-protection-req-02-02",
+   "alias": "ctl-malware-protection-req-02-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-malware-protection-req-02",
+   "title": "Anti-malware configuration 2",
+   "text": "prevent malware from running",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.24 (PDF p.25); E. 5. Malware protection; Requirements; Anti-malware software",
+   "terms": [
+    "ce-req/term-malware"
+   ],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-malware-protection-req-02-03",
+   "alias": "ctl-malware-protection-req-02-03",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-malware-protection-req-02",
+   "title": "Anti-malware configuration 3",
+   "text": "prevent the execution of malicious code",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.24 (PDF p.25); E. 5. Malware protection; Requirements; Anti-malware software",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-malware-protection-req-02-04",
+   "alias": "ctl-malware-protection-req-02-04",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-malware-protection-req-02",
+   "title": "Anti-malware configuration 4",
+   "text": "prevent connections to malicious websites over the internet",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.24 (PDF p.25); E. 5. Malware protection; Requirements; Anti-malware software",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-malware-protection-req-03",
+   "alias": "ctl-malware-protection-req-03",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-malware-protection-req-01",
+   "title": "Application allow listing",
+   "text": "Application allow listing (option for all in scope devices) Only approved applications, restricted by code signing, are allowed to execute on devices. You must:",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.24 (PDF p.25); E. 5. Malware protection; Requirements; Application allow listing",
+   "terms": [],
+   "applies_to": [
+    "all in scope devices"
+   ],
+   "modality": "must",
+   "alternative_of": "ce-req/ctl-malware-protection-req-01"
+  },
+  {
+   "id": "ce-req/ctl-malware-protection-req-03-01",
+   "alias": "ctl-malware-protection-req-03-01",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-malware-protection-req-03",
+   "title": "Allow listing requirement 1",
+   "text": "actively approve such applications before deploying them to devices",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.24 (PDF p.25); E. 5. Malware protection; Requirements; Application allow listing",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/ctl-malware-protection-req-03-02",
+   "alias": "ctl-malware-protection-req-03-02",
+   "type": "Requirement",
+   "parent": "ce-req/ctl-malware-protection-req-03",
+   "title": "Allow listing requirement 2",
+   "text": "maintain a current list of approved applications, users must not be able to install any application that is unsigned or has an invalid signature",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.24 (PDF p.25); E. 5. Malware protection; Requirements; Application allow listing",
+   "terms": [],
+   "applies_to": [],
+   "modality": "must"
+  },
+  {
+   "id": "ce-req/sec-f-further-guidance",
+   "alias": "sec-f-further-guidance",
+   "type": "Section",
+   "parent": "ce-req/doc",
+   "title": "F. Further guidance",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.25 (PDF p.26); F. Further guidance",
+   "terms": [],
+   "applies_to": []
+  },
+  {
+   "id": "ce-req/guid-zero-trust",
+   "alias": "guid-zero-trust",
+   "type": "Guidance",
+   "parent": "ce-req/sec-f-further-guidance",
+   "title": "Zero trust and Cyber Essentials",
+   "text": "Network architecture is changing. More services are moving to the cloud and use of Software as a Service (SaaS) continues to grow. At the same time, many organisations are embracing flexible working, which means lots of different device types may connect to your systems from many locations. It's also increasingly common for organisations to share data with their partners and guest users, which requires more granular access control policies. Zero trust architecture is designed to cope with these changing conditions by enabling an improved user experience for remote access and data sharing. A zero trust architecture is an approach to system design where inherent trust in the network is removed. Instead the network is assumed to be hostile, and each access request is verified based on an access policy. Confidence in a request is achieved by building context, which relies on strong authentication, authorisation, device health, and value of the data being accessed. As organisations move towards zero trust architecture models, we have considered it in this context, and are confident that implementing the technical controls doesn't prevent you using a zero trust architecture as defined by the NCSC guidance.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.25 (PDF p.26); F. Further guidance; Zero trust and Cyber Essentials",
+   "terms": [
+    "ce-req/term-zero-trust-architecture",
+    "ce-req/term-saas"
+   ],
+   "applies_to": [],
+   "not_a_requirement": true
+  },
+  {
+   "id": "ce-req/term-backing-up",
+   "alias": "term-backing-up",
+   "type": "Definition",
+   "parent": "ce-req/sec-c-backup",
+   "title": "Backing up",
+   "text": "Backing up means creating a copy of your information and saving it to another device or to cloud storage (online).",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.5 (PDF p.6); C. Backing up your data",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (not listed in B. Definitions)"
+  },
+  {
+   "id": "ce-req/term-iaas",
+   "alias": "term-iaas",
+   "type": "Definition",
+   "parent": "ce-req/scope-cloud",
+   "title": "Infrastructure as a Service (IaaS)",
+   "text": "Infrastructure as a Service (IaaS) – the cloud provider delivers virtual servers and network equipment that, much like physical equipment, your organisation configures and manages. Examples of IaaS include Rackspace, Google Compute Engine, or Amazon EC2",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.10 (PDF p.11); D. Scope; (iv) Cloud services",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (not listed in B. Definitions)"
+  },
+  {
+   "id": "ce-req/term-paas",
+   "alias": "term-paas",
+   "type": "Definition",
+   "parent": "ce-req/scope-cloud",
+   "title": "Platform as a Service (PaaS)",
+   "text": "Platform as a Service (PaaS) – the cloud provider delivers and manages the underlying infrastructure, and your organisation provides and manages the applications. Examples of PaaS include Azure Web Apps and Amazon Web Services Lambda",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.10 (PDF p.11); D. Scope; (iv) Cloud services",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (not listed in B. Definitions)"
+  },
+  {
+   "id": "ce-req/term-saas",
+   "alias": "term-saas",
+   "type": "Definition",
+   "parent": "ce-req/scope-cloud",
+   "title": "Software as a Service (SaaS)",
+   "text": "Software as a Service (SaaS) – the cloud provider delivers applications, and your organisation then configures the services. You must still make sure that the service is configured securely. Examples of SaaS include Microsoft 365, Dropbox and Gmail",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.10 (PDF p.11); D. Scope; (iv) Cloud services",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (not listed in B. Definitions)"
+  },
+  {
+   "id": "ce-req/term-boundary-firewall",
+   "alias": "term-boundary-firewall",
+   "type": "Definition",
+   "parent": "ce-req/ctl-firewalls",
+   "title": "Boundary firewall",
+   "text": "A boundary firewall is a network device which can restrict the inbound and outbound network traffic to services on its network of computers and mobile devices. It can help protect against cyber attacks by implementing restrictions, known as ‘firewall rules,’ which can allow or block traffic depending on its source, destination and type of communication protocol.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.13 (PDF p.14); E. 1. Firewalls; Introduction",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (not listed in B. Definitions)"
+  },
+  {
+   "id": "ce-req/term-software-firewall",
+   "alias": "term-software-firewall",
+   "type": "Definition",
+   "parent": "ce-req/ctl-firewalls",
+   "title": "Software firewall",
+   "text": "Alternatively, if your organisation doesn't control the network to which a device connects, you must configure a software firewall on the device. This works in the same way as a boundary firewall but only protects the single device on which it’s configured.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.13 (PDF p.14); E. 1. Firewalls; Introduction",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (not listed in B. Definitions)"
+  },
+  {
+   "id": "ce-req/term-vulnerabilities",
+   "alias": "term-vulnerabilities",
+   "type": "Definition",
+   "parent": "ce-req/ctl-security-update-mgmt",
+   "title": "Vulnerabilities",
+   "text": "Any device that runs software can contain security flaws, known as vulnerabilities.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.17 (PDF p.18); E. 3. Security Update Management; Introduction",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (not listed in B. Definitions)"
+  },
+  {
+   "id": "ce-req/term-administrative-accounts",
+   "alias": "term-administrative-accounts",
+   "type": "Definition",
+   "parent": "ce-req/ctl-user-access-control",
+   "title": "Administrative accounts",
+   "text": "Administrative accounts are especially highly privileged, for example. These accounts typically allow the user to: execute software that can make significant and security-related changes to the operating system; make changes to the operating system for some or all users; create new accounts and allocate privileges. All types of administrators will have this kind of account, including domain administrators and local administrators.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.19 (PDF p.20); E. 4. User Access Control; Introduction",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (not listed in B. Definitions)"
+  },
+  {
+   "id": "ce-req/term-passkeys",
+   "alias": "term-passkeys",
+   "type": "Definition",
+   "parent": "ce-req/uac-passwordless",
+   "title": "Passkeys",
+   "text": "Passkeys: Passwordless login technology based on public-key cryptography used to securely authenticate a user. This includes FIDO2 authenticators which are considered as Passkeys. FIDO2 authenticators are regarded as MFA because user authentication is performed.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.20 (PDF p.21); E. 4. User Access Control; Passwordless authentication",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (not listed in B. Definitions)"
+  },
+  {
+   "id": "ce-req/term-fido2",
+   "alias": "term-fido2",
+   "type": "Definition",
+   "parent": "ce-req/uac-passwordless",
+   "title": "FIDO2",
+   "text": "FIDO2 is a set of standards that define cryptographic authentication using public key credentials and protocols to provide more secure alternatives to passwords for accessing online services",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.20 (PDF p.21); E. 4. User Access Control; Passwordless authentication",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (not listed in B. Definitions)"
+  },
+  {
+   "id": "ce-req/term-malware",
+   "alias": "term-malware",
+   "type": "Definition",
+   "parent": "ce-req/ctl-malware-protection",
+   "title": "Malware",
+   "text": "Malware, such as computer viruses, worms and ransomware, is software that has been written and distributed deliberately to perform malicious actions.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.23 (PDF p.24); E. 5. Malware protection; Introduction",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (not listed in B. Definitions)"
+  },
+  {
+   "id": "ce-req/term-zero-trust-architecture",
+   "alias": "term-zero-trust-architecture",
+   "type": "Definition",
+   "parent": "ce-req/guid-zero-trust",
+   "title": "Zero trust architecture",
+   "text": "A zero trust architecture is an approach to system design where inherent trust in the network is removed. Instead the network is assumed to be hostile, and each access request is verified based on an access policy. Confidence in a request is achieved by building context, which relies on strong authentication, authorisation, device health, and value of the data being accessed.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.25 (PDF p.26); F. Further guidance; Zero trust and Cyber Essentials",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (not listed in B. Definitions)"
+  },
+  {
+   "id": "ce-req/term-thin-client",
+   "alias": "term-thin-client",
+   "type": "Definition",
+   "parent": "ce-req/sec-b-definitions",
+   "title": "Thin client",
+   "text": "",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.4 (PDF p.5); B. Definitions (term used in 'Devices' definition; p.15 'Applies to' list)",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "not defined in v3.3",
+   "uncertain": "'Thin client' is not defined in v3.3. It appears only within the 'Devices' definition and in the Secure Configuration 'Applies to' list. Placeholder node with empty text; no definition invented."
+  },
+  {
+   "id": "ce-req/term-device-unlocking",
+   "alias": "term-device-unlocking",
+   "type": "Definition",
+   "parent": "ce-req/sc-device-unlocking",
+   "title": "Device unlocking credentials",
+   "text": "If a device requires a user’s physical presence to access a device’s services (such as logging on to a laptop or unlocking a mobile phone), a credential such as a biometric, password or PIN must be in place before a user can gain access to the services.",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.16 (PDF p.17); E. 2. Secure Configuration; Device unlocking credentials",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (subsection heading, not listed in B. Definitions)",
+   "uncertain": "Not a formal definition in v3.3; text is the opening sentence of the 'Device unlocking credentials' subsection, duplicated from ctl-secure-configuration-req-02."
+  },
+  {
+   "id": "ce-req/term-password-based-authentication",
+   "alias": "term-password-based-authentication",
+   "type": "Definition",
+   "parent": "ce-req/uac-password-based",
+   "title": "Password-based authentication",
+   "text": "Where authentication is carried out using a password",
+   "source": "src-ncsc-ce-req-v3-3",
+   "locator": "p.22 (PDF p.23); E. 4. User Access Control; Password-based authentication",
+   "terms": [],
+   "applies_to": [],
+   "defined_in": "inline (subsection heading, not listed in B. Definitions)",
+   "uncertain": "Not a formal definition in v3.3; text is the qualifying phrase from the 'Password-based authentication' subsection."
+  }
+ ],
+ "edges": [
+  {
+   "from": "ce-req/doc",
+   "to": "ce-req/sec-whats-new",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-whats-new",
+   "to": "ce-req/whats-new-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-whats-new",
+   "to": "ce-req/whats-new-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-whats-new",
+   "to": "ce-req/whats-new-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-whats-new",
+   "to": "ce-req/whats-new-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-whats-new",
+   "to": "ce-req/whats-new-05",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-whats-new",
+   "to": "ce-req/whats-new-06",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/doc",
+   "to": "ce-req/sec-a-intro",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-a-intro",
+   "to": "ce-req/intro-responsibility",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-a-intro",
+   "to": "ce-req/intro-first-steps",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/intro-first-steps",
+   "to": "ce-req/intro-first-steps-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/intro-first-steps",
+   "to": "ce-req/intro-first-steps-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/intro-first-steps",
+   "to": "ce-req/intro-first-steps-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/doc",
+   "to": "ce-req/sec-b-definitions",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-applicant",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-applicant",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-cloud-service",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-cloud-service",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-corporate-vpn",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-corporate-vpn",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-devices",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-devices",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-licensed-and-supported",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-licensed-and-supported",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-mfa",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-mfa",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-organisational-data",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-organisational-data",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-organisational-service",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-organisational-service",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-passwordless-authentication",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-passwordless-authentication",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-scope",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-scope",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-servers",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-servers",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-software",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-software",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-sub-set",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-sub-set",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-vulnerability-fixes",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-vulnerability-fixes",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/term-cloud-service",
+   "to": "ce-req/term-organisational-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/term-servers",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/term-servers",
+   "to": "ce-req/term-organisational-data",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/term-servers",
+   "to": "ce-req/term-organisational-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/term-licensed-and-supported",
+   "to": "ce-req/term-vulnerability-fixes",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/term-passwordless-authentication",
+   "to": "ce-req/term-passkeys",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/doc",
+   "to": "ce-req/sec-c-backup",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-c-backup",
+   "to": "ce-req/guid-backup-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-c-backup",
+   "to": "ce-req/guid-backup-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-c-backup",
+   "to": "ce-req/guid-backup-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-c-backup",
+   "to": "ce-req/guid-backup-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/doc",
+   "to": "ce-req/sec-d-scope",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-d-scope",
+   "to": "ce-req/scope-overview",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-overview",
+   "to": "ce-req/scope-overview-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-overview",
+   "to": "ce-req/scope-overview-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-overview",
+   "to": "ce-req/scope-overview-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-overview",
+   "to": "ce-req/scope-overview-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-overview",
+   "to": "ce-req/scope-overview-05",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-overview-05",
+   "to": "ce-req/scope-overview-05-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-overview-05",
+   "to": "ce-req/scope-overview-05-01",
+   "relation": "in_scope_when"
+  },
+  {
+   "from": "ce-req/scope-overview-05",
+   "to": "ce-req/scope-overview-05-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-overview-05",
+   "to": "ce-req/scope-overview-05-02",
+   "relation": "in_scope_when"
+  },
+  {
+   "from": "ce-req/scope-overview-05",
+   "to": "ce-req/scope-overview-05-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-overview-05",
+   "to": "ce-req/scope-overview-05-03",
+   "relation": "in_scope_when"
+  },
+  {
+   "from": "ce-req/scope-overview",
+   "to": "ce-req/scope-overview-06",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-overview",
+   "to": "ce-req/scope-overview-07",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-d-scope",
+   "to": "ce-req/scope-asset-management",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-d-scope",
+   "to": "ce-req/scope-figure-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-d-scope",
+   "to": "ce-req/scope-byod",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-byod",
+   "to": "ce-req/scope-byod-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-byod",
+   "to": "ce-req/scope-byod-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-byod-02",
+   "to": "ce-req/scope-byod-02-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-byod-02",
+   "to": "ce-req/scope-byod-02-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-byod-02",
+   "to": "ce-req/scope-byod-02-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-byod-02",
+   "to": "ce-req/scope-byod-01",
+   "relation": "exempts"
+  },
+  {
+   "from": "ce-req/scope-byod",
+   "to": "ce-req/scope-byod-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-d-scope",
+   "to": "ce-req/scope-home-working",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-home-working",
+   "to": "ce-req/scope-home-working-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-home-working",
+   "to": "ce-req/scope-home-working-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-home-working",
+   "to": "ce-req/scope-home-working-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-home-working",
+   "to": "ce-req/scope-home-working-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-home-working-03",
+   "to": "ce-req/ctl-firewalls",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/sec-d-scope",
+   "to": "ce-req/scope-wireless",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-wireless",
+   "to": "ce-req/scope-wireless-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-wireless",
+   "to": "ce-req/scope-wireless-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-wireless",
+   "to": "ce-req/scope-wireless-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-wireless",
+   "to": "ce-req/scope-wireless-01",
+   "relation": "in_scope_when"
+  },
+  {
+   "from": "ce-req/scope-wireless-02",
+   "to": "ce-req/scope-wireless",
+   "relation": "exempts"
+  },
+  {
+   "from": "ce-req/scope-wireless-03",
+   "to": "ce-req/scope-wireless",
+   "relation": "exempts"
+  },
+  {
+   "from": "ce-req/sec-d-scope",
+   "to": "ce-req/scope-cloud",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/scope-cloud-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/scope-cloud-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/scope-cloud-iaas",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/scope-cloud-paas",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/scope-cloud-saas",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/scope-cloud-table-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01",
+   "to": "ce-req/scope-cloud-table-01-row-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01-row-01",
+   "to": "ce-req/ctl-firewalls",
+   "relation": "applies_to"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01",
+   "to": "ce-req/scope-cloud-table-01-row-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01-row-02",
+   "to": "ce-req/ctl-secure-configuration",
+   "relation": "applies_to"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01",
+   "to": "ce-req/scope-cloud-table-01-row-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01-row-03",
+   "to": "ce-req/ctl-security-update-mgmt",
+   "relation": "applies_to"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01",
+   "to": "ce-req/scope-cloud-table-01-row-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01-row-04",
+   "to": "ce-req/ctl-user-access-control",
+   "relation": "applies_to"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01",
+   "to": "ce-req/scope-cloud-table-01-row-05",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01-row-05",
+   "to": "ce-req/ctl-malware-protection",
+   "relation": "applies_to"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/scope-cloud-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-d-scope",
+   "to": "ce-req/scope-third-party-accounts",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-accounts",
+   "to": "ce-req/scope-third-party-accounts-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-accounts",
+   "to": "ce-req/scope-third-party-accounts-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-accounts-01",
+   "to": "ce-req/ctl-user-access-control",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/sec-d-scope",
+   "to": "ce-req/scope-third-party-devices",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices",
+   "to": "ce-req/scope-third-party-devices-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices",
+   "to": "ce-req/scope-third-party-devices-table-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-table-02",
+   "to": "ce-req/scope-third-party-devices-table-02-row-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-table-02",
+   "to": "ce-req/scope-third-party-devices-table-02-row-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-table-02",
+   "to": "ce-req/scope-third-party-devices-table-02-row-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-table-02",
+   "to": "ce-req/scope-third-party-devices-table-02-row-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-table-02",
+   "to": "ce-req/scope-third-party-devices-table-02-row-05",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-table-02",
+   "to": "ce-req/scope-third-party-devices-table-02-row-06",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-table-02",
+   "to": "ce-req/scope-third-party-devices-table-02-row-07",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-table-02",
+   "to": "ce-req/scope-third-party-devices-table-02-row-08",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices",
+   "to": "ce-req/scope-third-party-devices-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-table-02",
+   "to": "ce-req/scope-byod",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/sec-d-scope",
+   "to": "ce-req/scope-software-development",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-software-development",
+   "to": "ce-req/scope-software-development-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-software-development",
+   "to": "ce-req/scope-software-development-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-software-development-02",
+   "to": "ce-req/scope-software-development-01",
+   "relation": "exempts"
+  },
+  {
+   "from": "ce-req/scope-software-development",
+   "to": "ce-req/scope-software-development-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/doc",
+   "to": "ce-req/sec-e-controls",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-e-controls",
+   "to": "ce-req/ctl-firewalls",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls",
+   "to": "ce-req/ctl-firewalls-aim",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls",
+   "to": "ce-req/ctl-firewalls-intro",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls",
+   "to": "ce-req/ctl-firewalls-req-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls",
+   "to": "ce-req/ctl-firewalls-info-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls",
+   "to": "ce-req/ctl-firewalls-req-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02",
+   "to": "ce-req/ctl-firewalls-req-02-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02",
+   "to": "ce-req/ctl-firewalls-req-02-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02",
+   "to": "ce-req/ctl-firewalls-req-02-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02",
+   "to": "ce-req/ctl-firewalls-req-02-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02",
+   "to": "ce-req/ctl-firewalls-req-02-05",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02-01",
+   "to": "ce-req/uac-password-based",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02-02",
+   "to": "ce-req/ctl-firewalls-req-02-02-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02-02",
+   "to": "ce-req/ctl-firewalls-req-02-02-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02-02-01",
+   "to": "ce-req/uac-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02-02-02",
+   "to": "ce-req/uac-password-based",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls",
+   "to": "ce-req/ctl-firewalls-req-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-e-controls",
+   "to": "ce-req/ctl-secure-configuration",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration",
+   "to": "ce-req/ctl-secure-configuration-aim",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration",
+   "to": "ce-req/ctl-secure-configuration-intro",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration",
+   "to": "ce-req/ctl-secure-configuration-req-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01",
+   "to": "ce-req/ctl-secure-configuration-req-01-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01",
+   "to": "ce-req/ctl-secure-configuration-req-01-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01",
+   "to": "ce-req/ctl-secure-configuration-req-01-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01",
+   "to": "ce-req/ctl-secure-configuration-req-01-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01",
+   "to": "ce-req/ctl-secure-configuration-req-01-05",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01",
+   "to": "ce-req/ctl-secure-configuration-req-01-06",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01-02",
+   "to": "ce-req/uac-password-based",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01-06",
+   "to": "ce-req/sc-device-unlocking",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration",
+   "to": "ce-req/sc-device-unlocking",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sc-device-unlocking",
+   "to": "ce-req/ctl-secure-configuration-req-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sc-device-unlocking",
+   "to": "ce-req/ctl-secure-configuration-req-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-03",
+   "to": "ce-req/ctl-secure-configuration-req-03-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-03",
+   "to": "ce-req/ctl-secure-configuration-req-03-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sc-device-unlocking",
+   "to": "ce-req/ctl-secure-configuration-req-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sc-device-unlocking",
+   "to": "ce-req/ctl-secure-configuration-req-05",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-05",
+   "to": "ce-req/uac-password-based",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/sec-e-controls",
+   "to": "ce-req/ctl-security-update-mgmt",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt",
+   "to": "ce-req/ctl-security-update-mgmt-aim",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt",
+   "to": "ce-req/ctl-security-update-mgmt-intro",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt",
+   "to": "ce-req/ctl-security-update-mgmt-req-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-01",
+   "relation": "in_scope_when"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-02",
+   "relation": "in_scope_when"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04-03",
+   "relation": "in_scope_when"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt",
+   "to": "ce-req/ctl-security-update-mgmt-note-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt",
+   "to": "ce-req/ctl-security-update-mgmt-note-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-note-02",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt",
+   "to": "ce-req/ctl-security-update-mgmt-info-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-info-01",
+   "to": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt",
+   "to": "ce-req/ctl-security-update-mgmt-req-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-e-controls",
+   "to": "ce-req/ctl-user-access-control",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control",
+   "to": "ce-req/ctl-user-access-control-aim",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control",
+   "to": "ce-req/ctl-user-access-control-intro",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control",
+   "to": "ce-req/ctl-user-access-control-example",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control",
+   "to": "ce-req/ctl-user-access-control-req-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01",
+   "to": "ce-req/scope-third-party-accounts",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01",
+   "to": "ce-req/ctl-user-access-control-req-01-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01",
+   "to": "ce-req/ctl-user-access-control-req-01-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01",
+   "to": "ce-req/ctl-user-access-control-req-01-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01",
+   "to": "ce-req/ctl-user-access-control-req-01-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01",
+   "to": "ce-req/ctl-user-access-control-req-01-05",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01",
+   "to": "ce-req/ctl-user-access-control-req-01-06",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01-04",
+   "to": "ce-req/uac-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control",
+   "to": "ce-req/uac-passwordless",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-passwordless",
+   "to": "ce-req/uac-passwordless-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-passwordless",
+   "to": "ce-req/uac-passwordless-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-passwordless",
+   "to": "ce-req/uac-passwordless-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-passwordless",
+   "to": "ce-req/uac-passwordless-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-passwordless",
+   "to": "ce-req/uac-passwordless-05",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-passwordless",
+   "to": "ce-req/uac-passwordless-06",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control",
+   "to": "ce-req/uac-mfa",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-mfa",
+   "to": "ce-req/ctl-user-access-control-req-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-mfa",
+   "to": "ce-req/ctl-user-access-control-req-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-mfa",
+   "to": "ce-req/ctl-user-access-control-req-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-04",
+   "to": "ce-req/ctl-user-access-control-req-04-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-04",
+   "to": "ce-req/ctl-user-access-control-req-04-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-04",
+   "to": "ce-req/ctl-user-access-control-req-04-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-04",
+   "to": "ce-req/ctl-user-access-control-req-04-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-mfa",
+   "to": "ce-req/uac-mfa-usability",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-mfa",
+   "to": "ce-req/uac-mfa-info-sms",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control",
+   "to": "ce-req/uac-password-based",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-password-based",
+   "to": "ce-req/ctl-user-access-control-req-05",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-05",
+   "to": "ce-req/ctl-user-access-control-req-05-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-05",
+   "to": "ce-req/ctl-user-access-control-req-05-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-05",
+   "to": "ce-req/ctl-user-access-control-req-05-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-password-based",
+   "to": "ce-req/ctl-user-access-control-req-06",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-06",
+   "to": "ce-req/ctl-user-access-control-req-06-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-06",
+   "to": "ce-req/ctl-user-access-control-req-06-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-06",
+   "to": "ce-req/ctl-user-access-control-req-06-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-password-based",
+   "to": "ce-req/ctl-user-access-control-req-07",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-07",
+   "to": "ce-req/ctl-user-access-control-req-07-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-07",
+   "to": "ce-req/ctl-user-access-control-req-07-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-07",
+   "to": "ce-req/ctl-user-access-control-req-07-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-07",
+   "to": "ce-req/ctl-user-access-control-req-07-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-07",
+   "to": "ce-req/ctl-user-access-control-req-07-05",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-password-based",
+   "to": "ce-req/ctl-user-access-control-req-08",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-05-01",
+   "to": "ce-req/uac-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-06-01",
+   "to": "ce-req/uac-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/sec-e-controls",
+   "to": "ce-req/ctl-malware-protection",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection",
+   "to": "ce-req/ctl-malware-protection-aim",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection",
+   "to": "ce-req/ctl-malware-protection-intro",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection",
+   "to": "ce-req/ctl-malware-protection-example",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection",
+   "to": "ce-req/ctl-malware-protection-req-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-01",
+   "to": "ce-req/ctl-malware-protection-req-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-02",
+   "to": "ce-req/ctl-malware-protection-req-02-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-02",
+   "to": "ce-req/ctl-malware-protection-req-02-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-02",
+   "to": "ce-req/ctl-malware-protection-req-02-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-02",
+   "to": "ce-req/ctl-malware-protection-req-02-04",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-01",
+   "to": "ce-req/ctl-malware-protection-req-03",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-03",
+   "to": "ce-req/ctl-malware-protection-req-03-01",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-03",
+   "to": "ce-req/ctl-malware-protection-req-03-02",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/doc",
+   "to": "ce-req/sec-f-further-guidance",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-f-further-guidance",
+   "to": "ce-req/guid-zero-trust",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-c-backup",
+   "to": "ce-req/term-backing-up",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sec-c-backup",
+   "to": "ce-req/term-backing-up",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/term-iaas",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/term-iaas",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/term-paas",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/term-paas",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/term-saas",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/term-saas",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/ctl-firewalls",
+   "to": "ce-req/term-boundary-firewall",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls",
+   "to": "ce-req/term-boundary-firewall",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/ctl-firewalls",
+   "to": "ce-req/term-software-firewall",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-firewalls",
+   "to": "ce-req/term-software-firewall",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt",
+   "to": "ce-req/term-vulnerabilities",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt",
+   "to": "ce-req/term-vulnerabilities",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/uac-passwordless",
+   "to": "ce-req/term-passkeys",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-passwordless",
+   "to": "ce-req/term-passkeys",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/uac-passwordless",
+   "to": "ce-req/term-fido2",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-passwordless",
+   "to": "ce-req/term-fido2",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection",
+   "to": "ce-req/term-malware",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection",
+   "to": "ce-req/term-malware",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/guid-zero-trust",
+   "to": "ce-req/term-zero-trust-architecture",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/guid-zero-trust",
+   "to": "ce-req/term-zero-trust-architecture",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/sec-b-definitions",
+   "to": "ce-req/term-thin-client",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sc-device-unlocking",
+   "to": "ce-req/term-device-unlocking",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/uac-password-based",
+   "to": "ce-req/term-password-based-authentication",
+   "relation": "contains"
+  },
+  {
+   "from": "ce-req/sc-device-unlocking",
+   "to": "ce-req/term-device-unlocking",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/uac-password-based",
+   "to": "ce-req/term-password-based-authentication",
+   "relation": "defines"
+  },
+  {
+   "from": "ce-req/term-devices",
+   "to": "ce-req/term-thin-client",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/intro-responsibility",
+   "to": "ce-req/term-applicant",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/intro-first-steps-01",
+   "to": "ce-req/term-scope",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/intro-first-steps-03",
+   "to": "ce-req/term-scope",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/guid-backup-01",
+   "to": "ce-req/term-backing-up",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/guid-backup-02",
+   "to": "ce-req/term-backing-up",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/sec-d-scope",
+   "to": "ce-req/term-scope",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-01",
+   "to": "ce-req/term-sub-set",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-01",
+   "to": "ce-req/term-scope",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-02",
+   "to": "ce-req/term-sub-set",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-05",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-05",
+   "to": "ce-req/term-software",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-05",
+   "to": "ce-req/term-scope",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-05-01",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-05-02",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-05-03",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-06",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-06",
+   "to": "ce-req/term-scope",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-07",
+   "to": "ce-req/term-cloud-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-overview-07",
+   "to": "ce-req/term-scope",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-byod-01",
+   "to": "ce-req/term-organisational-data",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-byod-01",
+   "to": "ce-req/term-organisational-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-byod-01",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-byod-02",
+   "to": "ce-req/term-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-byod-03",
+   "to": "ce-req/term-organisational-data",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-byod-03",
+   "to": "ce-req/term-organisational-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-home-working-01",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-home-working-03",
+   "to": "ce-req/term-software-firewall",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-home-working-04",
+   "to": "ce-req/term-corporate-vpn",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-cloud",
+   "to": "ce-req/term-cloud-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-cloud-01",
+   "to": "ce-req/term-cloud-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-cloud-02",
+   "to": "ce-req/term-applicant",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-cloud-02",
+   "to": "ce-req/term-cloud-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-cloud-iaas",
+   "to": "ce-req/term-iaas",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-cloud-paas",
+   "to": "ce-req/term-paas",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-cloud-saas",
+   "to": "ce-req/term-saas",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01",
+   "to": "ce-req/term-iaas",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01",
+   "to": "ce-req/term-paas",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-cloud-table-01",
+   "to": "ce-req/term-saas",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-cloud-03",
+   "to": "ce-req/term-cloud-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-01",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-01",
+   "to": "ce-req/term-scope",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-02",
+   "to": "ce-req/term-organisational-data",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-third-party-devices-02",
+   "to": "ce-req/term-organisational-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/scope-software-development-03",
+   "to": "ce-req/term-vulnerabilities",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-intro",
+   "to": "ce-req/term-boundary-firewall",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-intro",
+   "to": "ce-req/term-software-firewall",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-intro",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-intro",
+   "to": "ce-req/term-cloud-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-01",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-01",
+   "to": "ce-req/term-scope",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-info-01",
+   "to": "ce-req/term-software-firewall",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02-01",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-02-02-01",
+   "to": "ce-req/term-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-03",
+   "to": "ce-req/term-software-firewall",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-firewalls-req-03",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-intro",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-intro",
+   "to": "ce-req/term-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01-01",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01-03",
+   "to": "ce-req/term-software",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01-05",
+   "to": "ce-req/term-organisational-data",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-01-05",
+   "to": "ce-req/term-organisational-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-secure-configuration-req-02",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-intro",
+   "to": "ce-req/term-vulnerabilities",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-intro",
+   "to": "ce-req/term-vulnerability-fixes",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01",
+   "to": "ce-req/term-software",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01",
+   "to": "ce-req/term-scope",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-01",
+   "to": "ce-req/term-licensed-and-supported",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-02",
+   "to": "ce-req/term-sub-set",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04",
+   "to": "ce-req/term-vulnerability-fixes",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04-01",
+   "to": "ce-req/term-vulnerabilities",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04-02",
+   "to": "ce-req/term-vulnerabilities",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-req-01-04-03",
+   "to": "ce-req/term-vulnerabilities",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-security-update-mgmt-info-01",
+   "to": "ce-req/term-vulnerabilities",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-intro",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-intro",
+   "to": "ce-req/term-malware",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-example",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-example",
+   "to": "ce-req/term-malware",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01",
+   "to": "ce-req/term-organisational-data",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01",
+   "to": "ce-req/term-organisational-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01-04",
+   "to": "ce-req/term-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01-04",
+   "to": "ce-req/term-cloud-service",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-01-05",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/uac-passwordless",
+   "to": "ce-req/term-passwordless-authentication",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/uac-passwordless-01",
+   "to": "ce-req/term-passkeys",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/uac-passwordless-01",
+   "to": "ce-req/term-fido2",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/uac-passwordless-01",
+   "to": "ce-req/term-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/uac-mfa",
+   "to": "ce-req/term-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-02",
+   "to": "ce-req/term-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-02",
+   "to": "ce-req/term-administrative-accounts",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-03",
+   "to": "ce-req/term-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-04",
+   "to": "ce-req/term-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/uac-mfa-info-sms",
+   "to": "ce-req/term-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-05-01",
+   "to": "ce-req/term-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-user-access-control-req-06-01",
+   "to": "ce-req/term-mfa",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-aim",
+   "to": "ce-req/term-malware",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-intro",
+   "to": "ce-req/term-malware",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-01",
+   "to": "ce-req/term-devices",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-01",
+   "to": "ce-req/term-scope",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-01",
+   "to": "ce-req/term-malware",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/ctl-malware-protection-req-02-02",
+   "to": "ce-req/term-malware",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/guid-zero-trust",
+   "to": "ce-req/term-zero-trust-architecture",
+   "relation": "references"
+  },
+  {
+   "from": "ce-req/guid-zero-trust",
+   "to": "ce-req/term-saas",
+   "relation": "references"
+  }
+ ]
+}

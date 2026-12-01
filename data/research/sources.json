@@ -1,0 +1,475 @@
+{
+ "contract_version": "cyber-essentials.cell/sources/v1",
+ "items": [
+  {
+   "id": "src-ncsc-overview",
+   "publisher": "NCSC",
+   "title": "Cyber Essentials (overview)",
+   "url": "https://www.ncsc.gov.uk/cyberessentials/overview",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "NCSC landing page: five controls, self-led versus supported routes, CE versus CE+ comparison, links to the Readiness Tool, Knowledge Hub, Cyber Advisor and certificate search. States self-assessment is tiered from £320 +VAT and free insurance for whole-organisation certificates under £20m turnover.",
+   "what_we_improve": "Render the same journey as linked data so each control, route and price links to the clause that backs it."
+  },
+  {
+   "id": "src-ncsc-resources",
+   "publisher": "NCSC",
+   "title": "Cyber Essentials: Help and resources",
+   "url": "https://www.ncsc.gov.uk/cyberessentials/resources",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Index of official downloads: Requirements v3.3 (English and Welsh), CE+ Test Specification v3.2, leaflets and supply chain material. Best single place to check the current document versions.",
+   "what_we_improve": "Track document versions and diffs automatically so a fork knows when a requirement changed."
+  },
+  {
+   "id": "src-ncsc-requirements-v3-3",
+   "publisher": "NCSC",
+   "title": "Cyber Essentials: Requirements for IT Infrastructure v3.3 (April 2026)",
+   "url": "https://www.ncsc.gov.uk/sites/default/files/2026-11/Cyber-Essentials-Requirements-for-IT-Infrastructure-v3-3.pdf",
+   "kind": "requirements",
+   "read_on": "2026-12-01",
+   "summary": "The normative standard: definitions, scope rules (BYOD, home working, wireless, cloud, third-party accounts and devices), and the five controls including 14-day patching for CVSS v3 7+ and mandatory MFA on cloud services. v3.3 adds a cloud service definition and states cloud services cannot be excluded.",
+   "what_we_improve": "Publish every requirement as an addressable, versioned record with stable IDs instead of a PDF."
+  },
+  {
+   "id": "src-ncsc-requirements-v3-3-welsh",
+   "publisher": "NCSC",
+   "title": "Cyber Essentials: Requirements for IT Infrastructure v3.3 (Welsh)",
+   "url": "https://www.ncsc.gov.uk/sites/default/files/2026-11/Cyber-Essentials-Requirements-for-IT-Infrastructure-v3-3-welsh.pdf",
+   "kind": "requirements",
+   "read_on": "2026-12-01",
+   "summary": "Welsh translation of the v3.3 requirements. Useful for bilingual organisations and public bodies in Wales.",
+   "what_we_improve": "Hold translations as parallel fields on the same record so languages never drift apart."
+  },
+  {
+   "id": "src-ncsc-ceplus-test-spec",
+   "publisher": "NCSC",
+   "title": "Cyber Essentials Plus Test Specification v3.2",
+   "url": "https://www.ncsc.gov.uk/sites/default/files/2026-05/cyber-essentials-plus-test-specification-v3-2%20english.pdf",
+   "kind": "test-spec",
+   "read_on": "2026-12-01",
+   "summary": "Assessor-facing tests for CE+: scope verification against the self-assessment certificate, sub-set segregation checks, sampling rules, vulnerability scanning, malware and MFA tests on all cloud services. Explains pass and fail criteria.",
+   "what_we_improve": "Turn each test case into a runnable checklist that an applicant can rehearse against before booking the audit."
+  },
+  {
+   "id": "src-ncsc-ceplus-translation-note",
+   "publisher": "NCSC",
+   "title": "Plus test translation update",
+   "url": "https://www.ncsc.gov.uk/sites/default/files/2026-05/Plus%20test%20translation%20update.pdf",
+   "kind": "test-spec",
+   "read_on": "2026-12-01",
+   "summary": "Short note accompanying the CE+ test specification translation update published May 2026. Listed on the NCSC resources page.",
+   "what_we_improve": "Record change notes as structured diffs linked to the clauses they touch."
+  },
+  {
+   "id": "src-ncsc-supply-chain-page",
+   "publisher": "NCSC",
+   "title": "Cyber Essentials: Secure your supply chain",
+   "url": "https://www.ncsc.gov.uk/cyberessentials/secure-supply-chain",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Calls on large organisations to require CE across supply chains and points to the IASME Supplier Check tool and a case study reporting about 80% fewer incidents.",
+   "what_we_improve": "Let a buyer map suppliers to required CE level by risk tier in a forkable data file."
+  },
+  {
+   "id": "src-ncsc-supply-chain-playbook",
+   "publisher": "NCSC",
+   "title": "Cyber Essentials Supply Chain Playbook (12 Dec 2025)",
+   "url": "https://www.ncsc.gov.uk/information/cyber-essentials-supply-chain-playbook",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Step-by-step playbook for embedding CE in procurement: audit suppliers, scope which need CE, incentivise, contract and monitor. Its FAQ says over 90% of organisations scope their full organisation and the customer must check scope covers the risk.",
+   "what_we_improve": "Ship the playbook steps as a template workflow with fields buyers fill in and share."
+  },
+  {
+   "id": "src-iasme-playbook-templates",
+   "publisher": "IASME",
+   "title": "Supply chain playbook templates (email, slides, webinar, social assets)",
+   "url": "https://web-assets.iasme.co.uk/supply-chain-playbook/email-template",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Downloadable email and slide templates linked from the NCSC playbook for asking suppliers to certify. Not inspected in detail (IASME assets host may block automated fetch).",
+   "what_we_improve": "Provide plain-text, editable templates in the repo rather than locked files."
+  },
+  {
+   "id": "src-ncsc-msp-guide",
+   "publisher": "NCSC",
+   "title": "Choosing a managed service provider (MSP): an SME's guide",
+   "url": "https://www.ncsc.gov.uk/guidance/choosing-a-managed-service-provider-msp",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Advises SMEs to prefer MSPs with CE+ or ISO 27001 and to check certification, while still configuring each service securely. Includes a due diligence checklist covering patching within 14 days, backups, logging, 2SV and incident response.",
+   "what_we_improve": "Link each checklist question to the CE requirement it evidences and to the MSP's certificate scope text."
+  },
+  {
+   "id": "src-ncsc-msp-guide-pdf",
+   "publisher": "NCSC",
+   "title": "Choosing a managed service provider (MSP) PDF (June 2026)",
+   "url": "https://www.ncsc.gov.uk/sites/default/files/2026-06/Choosing-a-managed-service-provider-MSP.pdf",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "PDF version of the SME MSP guide with the printable due diligence checklist. Notes larger organisations should use the NCSC Cloud Security Guidance.",
+   "what_we_improve": "Offer the checklist as a fillable, versioned questionnaire the customer can store with the contract."
+  },
+  {
+   "id": "src-ncsc-cyber-advisor",
+   "publisher": "NCSC",
+   "title": "Cyber Advisor scheme",
+   "url": "https://www.ncsc.gov.uk/schemes/cyber-advisor",
+   "kind": "scheme",
+   "read_on": "2026-12-01",
+   "summary": "NCSC assures Cyber Advisors who give SMEs practical help implementing the five CE controls. Advisors must work for an Assured Service Provider; complex or CNI needs go to the Assured Cyber Security Consultancy scheme.",
+   "what_we_improve": "Let an organisation export its gap data to an advisor in an open format instead of starting from scratch."
+  },
+  {
+   "id": "src-iasme-cyber-advisor-free",
+   "publisher": "IASME",
+   "title": "Cyber Advisor: 30 minutes free advice",
+   "url": "https://iasme.co.uk/cyber-advisor/free-advice/",
+   "kind": "scheme",
+   "read_on": "2026-12-01",
+   "summary": "Booking route for a free 30-minute consultation with an NCSC-assured Cyber Advisor for SMEs preparing for CE. Page returned HTTP 403 to automated fetch; described from the NCSC overview.",
+   "what_we_improve": "Prepare a structured pre-call summary so the 30 minutes go on decisions, not discovery."
+  },
+  {
+   "id": "src-iasme-readiness-tool",
+   "publisher": "IASME",
+   "title": "Cyber Essentials Readiness Tool",
+   "url": "https://getreadyforcyberessentials.iasme.co.uk/",
+   "kind": "tool",
+   "read_on": "2026-12-01",
+   "summary": "Free online questionnaire producing a tailored action plan before certification, promoted by NCSC. Returned HTTP 403 to automated fetch, so contents not verified here.",
+   "what_we_improve": "Make the readiness logic open and data-driven so answers can be saved, diffed year to year and reused in the real assessment."
+  },
+  {
+   "id": "src-iasme-question-set",
+   "publisher": "IASME",
+   "title": "Free download of self-assessment questions (Danzell question set)",
+   "url": "https://iasme.co.uk/cyber-essentials/free-download-of-self-assessment-questions/",
+   "kind": "question-set",
+   "read_on": "2026-12-01",
+   "summary": "The official question set applicants answer in the verified self-assessment; Danzell applies to accounts created after 26 April 2026. Page returned HTTP 403 to automated fetch; existence confirmed via NCSC links.",
+   "what_we_improve": "Map every question to its requirement clause and auto-fail status in a machine-readable file."
+  },
+  {
+   "id": "src-iasme-danzell-changes",
+   "publisher": "IASME",
+   "title": "Important Update: Changes to Cyber Essentials for April 2026 (12 Feb 2026)",
+   "url": "https://iasme.co.uk/articles/important-update-changes-to-cyber-essentials-for-april-2026/",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Change notes for Danzell: MFA and 14-day patching become auto-fail, detailed scope descriptions on digital certificates, required list of legal entities, private description of exclusions, point in time defined as certificate issue date, CE+ second-sample retest. Previous-version accounts get six months to finish.",
+   "what_we_improve": "Express each change as a dated diff against the previous question set so tools can migrate answers."
+  },
+  {
+   "id": "src-iasme-scope-article",
+   "publisher": "IASME",
+   "title": "Scope (IASME article)",
+   "url": "https://iasme.co.uk/articles/scope/",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Plain-English explanation of whole-organisation versus sub-set scope, guest network exception, boundary firewalls, home workers and cloud. Notes whole-organisation scope qualifies for included insurance.",
+   "what_we_improve": "Turn the prose into a guided scoping wizard that outputs a draft scope statement."
+  },
+  {
+   "id": "src-iasme-myth-busting",
+   "publisher": "IASME",
+   "title": "Cyber Essentials Myth Busting",
+   "url": "https://iasme.co.uk/articles/cyber-essentials-myth-busting/",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Clarifies older requirement updates: BYOD always in scope, sub-set definition, no scope without end user devices, cloud shared responsibility. Older (2022 era) but still consistent with v3.3.",
+   "what_we_improve": "Tag each myth with the requirement version it relates to so stale advice is visible."
+  },
+  {
+   "id": "src-iasme-knowledge-hub",
+   "publisher": "IASME",
+   "title": "Cyber Essentials Knowledge Hub",
+   "url": "https://ce-knowledge-hub.iasme.co.uk/",
+   "kind": "faq",
+   "read_on": "2026-12-01",
+   "summary": "Confluence-based hub of guidance, sector notes and FAQs; exposes markdown via llms.txt and .md URLs. Includes control FAQs, asset register guide, BYOD policy sample and CE+ pages.",
+   "what_we_improve": "Mirror the hub's FAQ into a searchable, cited dataset tied to requirement IDs."
+  },
+  {
+   "id": "src-iasme-kh-scope-faq",
+   "publisher": "IASME",
+   "title": "Scope FAQ Source (Knowledge Hub)",
+   "url": "https://ce-knowledge-hub.iasme.co.uk/space/CKHR/2669445263.md",
+   "kind": "faq",
+   "read_on": "2026-12-01",
+   "summary": "Large table of real scoping questions and IASME answers: outsourced Microsoft 365 stays in scope, scope wording 'Whole organisation excluding X network', VMs on in-scope hosts, third-party devices, home routers. Some answers cite the older v3.1 PDF.",
+   "what_we_improve": "Deduplicate and re-verify each answer against v3.3 with a 'still valid' flag."
+  },
+  {
+   "id": "src-iasme-kh-ceplus-timelines",
+   "publisher": "IASME",
+   "title": "CE Plus Timelines (Knowledge Hub)",
+   "url": "https://ce-knowledge-hub.iasme.co.uk/space/CKHR/4243128688.md",
+   "kind": "faq",
+   "read_on": "2026-12-01",
+   "summary": "CE+ must be completed within 90 days (three months) of the verified self-assessment with the same scope; one 30-day remediation window for sample 1; sample 2 failure can revoke the VSA. Audit data kept for the 12-month certificate lifetime.",
+   "what_we_improve": "Compute the applicant's actual deadlines from their VSA date and show them as a timeline."
+  },
+  {
+   "id": "src-iasme-kh-asset-register",
+   "publisher": "IASME",
+   "title": "How to create an asset register (Knowledge Hub)",
+   "url": "https://ce-knowledge-hub.iasme.co.uk/space/CKHR/2852126745.md",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Guidance on building an asset register to support the five controls. Asset management is not itself a CE control but the requirements recommend it.",
+   "what_we_improve": "Provide a schema-backed asset register that feeds scope and patch checks directly."
+  },
+  {
+   "id": "src-iasme-kh-byod-policy",
+   "publisher": "IASME",
+   "title": "Sample BYOD Policy (Knowledge Hub)",
+   "url": "https://ce-knowledge-hub.iasme.co.uk/space/CKHR/3459448848.md",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Sample BYOD policy text organisations can adapt. Supports the requirement that BYOD accessing organisational data is in scope.",
+   "what_we_improve": "Offer the policy as a parameterised template generated from the organisation's own scope data."
+  },
+  {
+   "id": "src-iasme-kh-cloud-mfa",
+   "publisher": "IASME",
+   "title": "Cloud Service MFA lists (Knowledge Hub)",
+   "url": "https://ce-knowledge-hub.iasme.co.uk/space/CKHR/4186832996.md",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "A to Z pages of common cloud services and how to enable MFA on each. Relevant because missing MFA where available is now auto-fail.",
+   "what_we_improve": "Keep the service list as community-maintained data with last-verified dates."
+  },
+  {
+   "id": "src-iasme-kh-blockmark",
+   "publisher": "IASME",
+   "title": "BlockMark Registry Certificates: a user's guide",
+   "url": "https://ce-knowledge-hub.iasme.co.uk/space/CKHR/3708682270.md",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Explains the digital certificate platform on which CE certificates, scope descriptions and legal entities are displayed.",
+   "what_we_improve": "Expose certificate data in an open, linkable format a customer can store as evidence."
+  },
+  {
+   "id": "src-iasme-certificate-search",
+   "publisher": "IASME",
+   "title": "NCSC certificate search",
+   "url": "https://iasme.co.uk/cyber-essentials/ncsc-certificate-search/",
+   "kind": "tool",
+   "read_on": "2026-12-01",
+   "summary": "Public search of current CE and CE+ certificates, linked from NCSC. Returned HTTP 403 to automated fetch on read_on date; NCSC playbook says it lets you check certificate scope.",
+   "what_we_improve": "Let a customer pin a supplier's certificate snapshot with its scope text and expiry alert."
+  },
+  {
+   "id": "src-iasme-supplier-check",
+   "publisher": "IASME",
+   "title": "Supplier Check tool",
+   "url": "https://supplier.iasme.co.uk/",
+   "kind": "tool",
+   "read_on": "2026-12-01",
+   "summary": "Bulk lookup of up to 5,000 suppliers for CE or CE+ status with CSV and Excel export; results retained up to 6 months. Pledge signatories commit to register within two months.",
+   "what_we_improve": "Join supplier results to contract risk tier and renewal dates in an open data file."
+  },
+  {
+   "id": "src-iasme-ce-pricing",
+   "publisher": "IASME",
+   "title": "Cyber Essentials: buy and pricing",
+   "url": "https://iasme.co.uk/cyber-essentials/",
+   "kind": "pricing",
+   "read_on": "2026-12-01",
+   "summary": "IASME self-assessment fees by size, ex VAT: micro 0-9 £320, small 10-49 £440, medium 50-249 £500, large 250+ £600; CE+ quoted by CBs. Page blocked automated fetch; £320 floor confirmed by NCSC and the £80 to £125 discounted range on GOV.UK matches £320 and £500, other bands from secondary sources.",
+   "what_we_improve": "Publish the fee table as dated data so calculators never quote stale prices."
+  },
+  {
+   "id": "src-iasme-insurance",
+   "publisher": "IASME",
+   "title": "Cyber Liability Insurance with Cyber Essentials",
+   "url": "https://iasme.co.uk/cyber-essentials/cyber-liability-insurance/",
+   "kind": "scheme",
+   "read_on": "2026-12-01",
+   "summary": "UK organisations under £20m turnover certifying their whole organisation get included cyber insurance with 24/7 incident response. GOV.UK cites up to £25,000 cover.",
+   "what_we_improve": "Flag in the scoping step when a partial scope would forfeit the insurance."
+  },
+  {
+   "id": "src-iasme-find-cb",
+   "publisher": "IASME",
+   "title": "Find a Certification Body",
+   "url": "https://iasme.co.uk/cyber-essentials/find-a-certification-body/",
+   "kind": "tool",
+   "read_on": "2026-12-01",
+   "summary": "Directory for the supported route via IASME-licensed Certification Bodies (400+ organisations per NCSC). Blocked automated fetch.",
+   "what_we_improve": "Let applicants export their prepared answers in a format any CB can import."
+  },
+  {
+   "id": "src-iasme-funded-programme",
+   "publisher": "IASME",
+   "title": "Funded Cyber Essentials Programme",
+   "url": "https://iasme.co.uk/cyber-essentials/funded-programme",
+   "kind": "scheme",
+   "read_on": "2026-12-01",
+   "summary": "NCSC-funded support (historically 20 hours of Cyber Advisor help towards CE+) for small organisations in targeted sectors such as charities and legal aid firms under 50 staff, first-time participants. Page blocked automated fetch; current 2026 eligibility not verified.",
+   "what_we_improve": "Show eligibility as explicit rules with source dates so users see when criteria change."
+  },
+  {
+   "id": "src-iasme-first-step",
+   "publisher": "IASME",
+   "title": "Cyber Essentials First Step Fund (application portal)",
+   "url": "https://firststep.iasme.co.uk",
+   "kind": "scheme",
+   "read_on": "2026-12-01",
+   "summary": "Portal for the 75% discount live from 3 November 2026 for micro, small and medium UK businesses not certified in the last four years, until March 2027 or funds run out. Linked from GOV.UK.",
+   "what_we_improve": "Pre-check eligibility locally before the user is sent to the portal."
+  },
+  {
+   "id": "src-govuk-funding-package",
+   "publisher": "GOV.UK",
+   "title": "Cyber Essentials funding package",
+   "url": "https://www.gov.uk/government/publications/cyber-essentials-funding-package",
+   "kind": "policy",
+   "read_on": "2026-12-01",
+   "summary": "Describes two offers: First Step Fund (75% off a first certificate for SMEs) and the Cyber Resilience Pledge Cyber Essentials for Suppliers Grant (100% off plus a Cyber Advisor for nominated suppliers, to March 2029).",
+   "what_we_improve": "Encode both offers as eligibility rules a tool can evaluate against the user's profile."
+  },
+  {
+   "id": "src-govuk-news-75pc",
+   "publisher": "GOV.UK",
+   "title": "Thousands of businesses can get a 75% discount on Government's certification (3 Nov 2026)",
+   "url": "https://gov.uk/government/news/new-government-backed-cyber-security-protections-could-save-uk-businesses-thousands",
+   "kind": "policy",
+   "read_on": "2026-12-01",
+   "summary": "Announces the 75% discount, so SMEs pay as little as £80 and no more than £125 +VAT, £2.4m for about 6,000 businesses, plus the £7m supplier grant for about 8,000. Over 230 Pledge signatories.",
+   "what_we_improve": "Keep funding announcements as dated events so expired offers drop out automatically."
+  },
+  {
+   "id": "src-govuk-pledge",
+   "publisher": "GOV.UK",
+   "title": "Cyber Resilience Pledge",
+   "url": "https://www.gov.uk/government/publications/cyber-resilience-pledge",
+   "kind": "policy",
+   "read_on": "2026-12-01",
+   "summary": "Voluntary pledge: board responsibility for cyber, NCSC Early Warning, and requiring CE across supply chains including registering on Supplier Check within two months and auditing coverage.",
+   "what_we_improve": "Give signatories a forkable tracker for each pledge commitment."
+  },
+  {
+   "id": "src-govuk-ppn-014",
+   "publisher": "GOV.UK",
+   "title": "PPN 014: Cyber Essentials scheme",
+   "url": "https://www.gov.uk/government/publications/ppn-014-cyber-essentials-scheme/ppn-014-cyber-essentials-scheme-html",
+   "kind": "policy",
+   "read_on": "2026-12-01",
+   "summary": "Central government and NHS bodies must require CE or CE+ (or equivalent) for contracts handling citizen or staff personal data or OFFICIAL data, renewed annually, evidenced before data passes. Replaces PPN 09/14 and 09/23 for procurements from 24 Feb 2025; warns CE does not assure products or services or third parties.",
+   "what_we_improve": "Turn the contract characteristics into a decision tree that records the audit trail the PPN asks for."
+  },
+  {
+   "id": "src-govuk-ppn-0923",
+   "publisher": "GOV.UK",
+   "title": "PPN 09/23: Updates to the Cyber Essentials Scheme",
+   "url": "https://www.gov.uk/government/publications/ppn-0923-updates-to-the-cyber-essentials-scheme",
+   "kind": "policy",
+   "read_on": "2026-12-01",
+   "summary": "Predecessor note that still governs procurements commenced before 24 February 2025 under PCR 2015.",
+   "what_we_improve": "Show which PPN applies from the procurement start date."
+  },
+  {
+   "id": "src-govuk-csbs-2025-26",
+   "publisher": "GOV.UK",
+   "title": "Cyber Security Breaches Survey 2025/2026 (30 Apr 2026)",
+   "url": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-20252026/cyber-security-breaches-survey-20252026",
+   "kind": "statistics",
+   "read_on": "2026-12-01",
+   "summary": "Prompted awareness of CE is 17% of businesses and 16% of charities; 5% of businesses hold CE (up from 3%), with large businesses at 35% and small at 12%. 24% of businesses report controls in all five CE areas.",
+   "what_we_improve": "Use these baselines to show users how their position compares with peers by size."
+  },
+  {
+   "id": "src-govuk-csbs-collection",
+   "publisher": "GOV.UK",
+   "title": "Cyber Security Breaches Survey collection",
+   "url": "https://www.gov.uk/government/collections/cyber-security-breaches-survey",
+   "kind": "statistics",
+   "read_on": "2026-12-01",
+   "summary": "Index of the annual survey editions from 2017 onwards. Useful for time series on CE awareness and adoption.",
+   "what_we_improve": "Extract CE indicators from each edition into one time-series dataset."
+  },
+  {
+   "id": "src-govuk-ce-impact-eval",
+   "publisher": "GOV.UK",
+   "title": "Cyber Essentials scheme: impact evaluation (Oct 2024)",
+   "url": "https://www.gov.uk/government/publications/cyber-essentials-scheme-impact-evaluation",
+   "kind": "statistics",
+   "read_on": "2026-12-01",
+   "summary": "DSIT-commissioned evaluation (Pye Tait) of outcomes for current and lapsed CE users, based on a 606-response survey, interviews and case studies. Supports claims about reduced incidents and insurance claims, though headline figures quoted elsewhere come from insurer data.",
+   "what_we_improve": "Cite each statistic with its primary source and method so 80% and 92% claims are not conflated."
+  },
+  {
+   "id": "src-govuk-ce-process-eval",
+   "publisher": "GOV.UK",
+   "title": "Cyber Essentials scheme process evaluation (22 Jun 2023)",
+   "url": "https://www.gov.uk/government/publications/cyber-essentials-scheme-process-evaluation",
+   "kind": "statistics",
+   "read_on": "2026-12-01",
+   "summary": "Research on how the scheme is implemented and operated, including barriers for applicants. Older but explains why scoping and question-set clarity changes followed.",
+   "what_we_improve": "Feed known applicant pain points into tool design and track whether they are solved."
+  },
+  {
+   "id": "src-govuk-msp-research",
+   "publisher": "GOV.UK",
+   "title": "Research on UK managed service providers",
+   "url": "https://www.gov.uk/government/publications/research-on-managed-service-providers/research-on-uk-managed-service-providers",
+   "kind": "statistics",
+   "read_on": "2026-12-01",
+   "summary": "DSIT research sizing the UK MSP market in the context of planned NIS regulation of MSPs. Not about CE directly but relevant to future MSP obligations.",
+   "what_we_improve": "Track MSP regulatory status alongside CE status for each supplier."
+  },
+  {
+   "id": "src-ncsc-small-orgs-guide",
+   "publisher": "NCSC",
+   "title": "Small organisations guide to cyber security",
+   "url": "https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Successor to the Small Business Guide: six pages on backups, devices, accounts and scams for organisations with 0 to 49 staff. Cites 1 in 2 small businesses suffering an incident a year.",
+   "what_we_improve": "Link each tip to the CE control it prepares for."
+  },
+  {
+   "id": "src-ncsc-cyber-action-toolkit",
+   "publisher": "NCSC",
+   "title": "Cyber Action Toolkit launch",
+   "url": "https://www.ncsc.gov.uk/news/small-businesses-receive-cyber-security-boost-with-new-toolkit-from-experts",
+   "kind": "tool",
+   "read_on": "2026-12-01",
+   "summary": "Free personalised toolkit for sole traders, micro and small organisations, launched at the NCSC Annual Review as the single starting point, effectively succeeding the older Cyber Action Plan. A stepping stone towards CE.",
+   "what_we_improve": "Let toolkit outputs carry forward into CE readiness data rather than ending in a PDF."
+  },
+  {
+   "id": "src-ncsc-byod-guidance",
+   "publisher": "NCSC",
+   "title": "Device security guidance: bring your own device",
+   "url": "https://www.ncsc.gov.uk/collection/device-security-guidance/bring-your-own-device",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "NCSC BYOD guidance referenced by the requirements for organisations allowing personal devices to access organisational data.",
+   "what_we_improve": "Generate BYOD policy and scope entries from the same device inventory."
+  },
+  {
+   "id": "src-ncsc-supply-chain-security",
+   "publisher": "NCSC",
+   "title": "Supply chain security guidance",
+   "url": "https://www.ncsc.gov.uk/collection/supply-chain-security",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Principles for understanding and controlling supply chain risk, beyond the CE baseline. Referenced by PPN 014.",
+   "what_we_improve": "Connect supplier CE status to the wider supply chain principles in one register."
+  },
+  {
+   "id": "src-ncsc-cloud-guidance",
+   "publisher": "NCSC",
+   "title": "Cloud security guidance",
+   "url": "https://www.ncsc.gov.uk/collection/cloud",
+   "kind": "guidance",
+   "read_on": "2026-12-01",
+   "summary": "Detailed cloud security principles for larger organisations, which the MSP guide refers to. Complements the CE shared responsibility table.",
+   "what_we_improve": "Cross-reference CE Table 1 rows to the relevant cloud principles."
+  }
+ ]
+}

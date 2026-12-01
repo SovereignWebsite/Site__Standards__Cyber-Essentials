@@ -1,0 +1,33 @@
+{
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "harbour-lane/guest-wifi",
+  "name": "Guest Wi-Fi",
+  "kind": "excluded",
+  "parent": "harbour-lane",
+  "owner_role": "Operations manager (IT lead)",
+  "scope": {
+    "status": "out-of-scope",
+    "certificate_scope": null,
+    "boundary": "Internet-only wireless for visitors.",
+    "separation": "Own VLAN; the boundary firewall blocks all traffic between it and the staff network.",
+    "reason": "Visitors' devices are not the organisation's and do not reach its data."
+  },
+  "controls": {
+    "firewalls": {
+      "status": "not-applicable"
+    },
+    "secure-configuration": {
+      "status": "not-applicable"
+    },
+    "security-update-management": {
+      "status": "not-applicable"
+    },
+    "user-access-control": {
+      "status": "not-applicable"
+    },
+    "malware-protection": {
+      "status": "not-applicable"
+    }
+  },
+  "synthetic": true
+}

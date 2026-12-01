@@ -1,0 +1,135 @@
+<script src="/assets/ce-model.js"></script>
+<style>
+/* Design 5, Brief. One column, plain, printable. */
+:root{
+  --bg:#ffffff;--card:#ffffff;--fg:#111111;--muted:#4a4a4a;--line:#cfcfcf;--accent:#0b4fa8;--rule:#111111;
+  --warn-bg:#fff3cd;--warn-fg:#3d2e00;--bad:#a3160d;
+  --serif:Charter,"Bitstream Charter","Iowan Old Style",Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#121212;--card:#1b1b1b;--fg:#ececec;--muted:#bdbdbd;--line:#3a3a3a;--accent:#8ab8ff;--rule:#ececec;
+  --warn-bg:#352b0c;--warn-fg:#ffe7a6;--bad:#ff8a80;
+}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 var(--serif)}
+a{color:var(--accent)}
+.col{max-width:42rem;margin:0 auto;padding:0 16px}
+.ind{border:2px solid var(--rule);background:var(--warn-bg);color:var(--warn-fg);padding:10px 12px;margin:14px 0 0;font:15px/1.45 var(--sans)}
+header.top{position:relative;border-bottom:3px double var(--rule);margin-top:10px}
+header.top .col{display:flex;align-items:center;gap:12px;min-height:56px}
+.brand{font:700 16px var(--sans);color:var(--fg);text-decoration:none;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pk>summary{color:var(--fg)}
+h1{font-size:clamp(32px,7vw,46px);line-height:1.1;margin:22px 0 6px}
+.dateline{font:14px var(--sans);color:var(--muted);margin:0 0 12px}
+.links{font:15px var(--sans);margin:0 0 6px}
+.links a{display:inline-block;margin-right:14px;padding:4px 0;font-weight:600}
+h2{font:700 15px var(--sans);text-transform:uppercase;letter-spacing:.12em;margin:34px 0 8px;padding-top:10px;border-top:1px solid var(--rule)}
+.bluf{border-left:4px solid var(--rule);padding:4px 0 4px 14px;margin:18px 0}
+.bluf p{margin:0 0 8px}
+ol,ul{padding-left:1.3em}
+li{margin:4px 0}
+dl{margin:8px 0;display:grid;grid-template-columns:5.5em 1fr;gap:6px 12px}
+dt{font-weight:700}
+dd{margin:0}
+table{border-collapse:collapse;width:100%;font:15px/1.4 var(--sans);margin:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{border-bottom:2px solid var(--rule)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.ok{font-weight:700}.no{font-weight:700;color:var(--bad)}
+.small{font:14px/1.5 var(--sans);color:var(--muted)}
+.doors{display:grid;gap:10px;margin:10px 0}
+.doors a{display:block;border:2px solid var(--rule);padding:12px 14px;text-decoration:none;color:var(--fg)}
+.doors a b{display:block;font:700 17px var(--sans);margin-bottom:2px}
+.doors a:hover{background:var(--warn-bg)}
+.print{font:600 15px var(--sans);background:var(--fg);color:var(--bg);border:0;padding:12px 16px;min-height:44px;cursor:pointer;margin:6px 0}
+footer{border-top:3px double var(--rule);margin:34px 0 0;padding:12px 0 40px;font:14px/1.5 var(--sans);color:var(--muted)}
+footer a{color:var(--muted)}
+@media print{
+  body{font-size:11pt;background:#fff;color:#000}
+  .print,.links{display:none}
+  a{color:#000}
+  main a[href^="/"]::after{content:" (cyber-essentials.standards.sovereignweb.site" attr(href) ")";font-size:9pt;color:#444}
+  h2{break-after:avoid}
+  .ind{background:#fff;color:#000}
+}
+</style>
+<!--BODY-->
+<body>
+{{SKIP}}
+<aside aria-label="Independence notice"><div class="col"><div class="ind" role="note"><strong>{{NOTICE}}</strong> Only a certification body can award Cyber Essentials.</div></div></aside>
+<header class="top"><div class="col"><a class="brand" href="/">Cyber Essentials, as data</a>{{CHOOSER}}</div></header>
+<main id="main" class="col">
+<h1>Cyber Essentials, on one page</h1>
+<p class="dateline">A brief for people in a hurry. Five minutes to read. Facts as read on 1 December 2026.</p>
+<nav class="links" aria-label="About this site"><a href="/start/">Start here</a><a href="/agents/">Use with your AI</a><a href="/admin/">How it was made</a></nav>
+
+<div class="bluf">
+<p><b>In short.</b> Cyber Essentials is a UK government-backed scheme with five technical controls. CE is a verified self-assessment; CE+ adds a hands-on audit. A certificate lasts 12 months.</p>
+<p>This tool turns the standard into data and treats an organisation as <b>units</b> that roll up by the weakest link.</p>
+<p>If your IT company holds CE+, ask whether its certificate covers the tools it uses on <i>your</i> systems. It may not.</p>
+</div>
+<button type="button" class="print" id="print">Print this page</button>
+
+<h2>1. What it is</h2>
+<p>The NCSC's <i>Requirements for IT Infrastructure</i> v3.3, effective 27 April 2026 (question set Danzell), set five controls:</p>
+<table><caption class="small" style="text-align:left;caption-side:bottom">Requirements counted from the standard's data, /data/standard/requirements.json.</caption>
+<thead><tr><th scope="col">Control</th><th scope="col" class="n">Requirements</th></tr></thead>
+<tbody>
+<tr><td>1. <a href="/standard/firewalls.html">Firewalls</a></td><td class="n">10</td></tr>
+<tr><td>2. <a href="/standard/secure-configuration.html">Secure configuration</a></td><td class="n">13</td></tr>
+<tr><td>3. <a href="/standard/security-update-management.html">Security update management</a></td><td class="n">9</td></tr>
+<tr><td>4. <a href="/standard/user-access-control.html">User access control</a></td><td class="n">24</td></tr>
+<tr><td>5. <a href="/standard/malware-protection.html">Malware protection</a></td><td class="n">9</td></tr>
+</tbody></table>
+<dl>
+<dt>CE</dt><dd>A verified self-assessment: you answer the question set for your declared scope, and a certification body reviews it.</dd>
+<dt>CE+</dt><dd>The same scope, plus a hands-on technical audit by an assessor (CE+ test specification v3.2).</dd>
+<dt>Validity</dt><dd>12 months. Recertify every year.</dd>
+<dt>Scope</dt><dd>The whole organisation, or a sub-set separated by firewall or VLAN. Cloud services holding your data cannot be excluded. <a href="/scope/">Scope rules</a>.</dd>
+</dl>
+
+<h2>2. The fractal model</h2>
+<p>An organisation is made of units: teams, sites, shared services, client environments, and for an MSP, its corporate IT and its service-delivery estate. Each unit holds its own scope and evidence. A parent takes the weakest status of what it holds. Two fictional examples, computed from their data:</p>
+<div style="overflow-x:auto"><table id="roll"><caption class="small" style="text-align:left;caption-side:bottom">"Ready" is a finding about the example's own data, not a pass. Certificate view counts only units inside a certificate; estate view counts every unit that can reach the data.</caption>
+<thead><tr><th scope="col">Organisation</th><th scope="col">Units</th><th scope="col">Certificate view</th><th scope="col">Estate view</th></tr></thead>
+<tbody><tr><td colspan="4">Loading the examples...</td></tr></tbody></table></div>
+<p><a href="/fractal/">The fractal model, with both examples drawn as trees</a>.</p>
+
+<h2>3. The MSP question</h2>
+<p>An MSP's CE+ certificate may cover only its corporate IT (staff laptops, office tenant), not the service-delivery estate (remote management, jump hosts, backup, technician accounts) that reaches every client. The public sources do not settle this for MSPs; our reading is marked as inference on the scope page. Ask your MSP:</p>
+<ol>
+<li>The certificate number and level, so you can check it and its 12-month expiry.</li>
+<li>Is the scope the whole organisation? If not, what is excluded? Exclusions are not published since April 2026.</li>
+<li>Are the remote management tools, admin accounts and engineers' devices used on your estate inside the scope?</li>
+<li>How do they meet the 14-day patching rule on your devices and their own platforms, with evidence?</li>
+</ol>
+<p><a href="/scope/">What the sources say, and the full list of questions</a>.</p>
+
+<h2>4. Where to go</h2>
+<p><b>Doing it for your own organisation?</b> Fork the repository privately, draw your units, answer per unit, roll up and fix the weakest first: <a href="/fork/">start your own</a>.</p>
+<p><b>Helping many organisations?</b> Each client keeps its own fork; with consent you see their roll-ups side by side: <a href="/consultants/">for consultants</a>.</p>
+<ul>
+<li><a href="/standard/">The standard, as data</a>: every requirement, scope rule and term, with its source.</li>
+<li><a href="/tools/">Tools</a>: readiness check, evidence tracker, renewal reminders.</li>
+<li><a href="/studio/">Film</a>: the short explainer.</li>
+<li><a href="/admin/">How it was made</a>: sources, decisions and spend.</li>
+</ul>
+</main>
+<footer><div class="col"><p><a href="/start/">Start here</a> · <a href="/agents/">Use with your AI</a> · <a href="/admin/">How it was made</a> · <a href="/designs/">Five designs</a></p><p><strong>{{NOTICE}}</strong> Harbour Lane Studio and Keystone Managed IT are fictional. Official text is quoted from NCSC publications under the Open Government Licence v3.0. No cookies, no tracking.</p></div></footer>
+<script>
+(function(){
+  document.getElementById("print").onclick=function(){window.print();};
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  CE.load(["/data/examples/harbour-lane/units.json","/data/examples/keystone-msp/units.json"]).then(function(r){
+    var sets=[CE.index(r[0]),CE.index(r[1])];
+    var ROOTS=[["harbour-lane",0],["keystone",1],["client-dental",1],["client-charity",1],["client-architects",1]];
+    function cell(n){var gaps=CE.CONTROLS.filter(function(c){return n.controls[c]!=="met";}).map(function(c){return CE.LABELS[c].toLowerCase()+" "+String(n.controls[c]).replace("-"," ");});
+      return n.ready?'<span class="ok">Ready</span>':'<span class="no">Not ready</span><br><span class="small">'+esc(gaps.join("; "))+'</span>';}
+    document.querySelector("#roll tbody").innerHTML=ROOTS.map(function(p){var u=sets[p[1]], c=CE.rollup(u,p[0],false), e=CE.rollup(u,p[0],true);
+      var cnt=Object.keys(u).filter(function(k){return k.indexOf(p[0]+"/")===0;}).length;
+      return "<tr><td>"+esc(c.name.replace(" (fictional client)","").replace(" (fictional)",""))+"</td><td class=\"n\">"+cnt+"</td><td>"+cell(c)+"</td><td>"+cell(e)+"</td></tr>";}).join("");
+  });
+})();
+</script>
+</body>
+</html>

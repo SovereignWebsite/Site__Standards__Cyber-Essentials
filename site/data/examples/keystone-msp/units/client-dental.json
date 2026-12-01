@@ -1,0 +1,15 @@
+{
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "client-dental",
+  "name": "A dental practice (fictional client)",
+  "kind": "organisation",
+  "parent": null,
+  "owner_role": "Practice owner",
+  "scope": {
+    "status": "in-scope",
+    "certificate_scope": "cert-client-dental",
+    "boundary": "Whole organisation."
+  },
+  "controls": {},
+  "synthetic": true
+}

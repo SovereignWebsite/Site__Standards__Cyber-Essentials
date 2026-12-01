@@ -1,26 +1,24 @@
-# Cyber Essentials, as data
+# Cyber Essentials, unit by unit
 
-> The UK Cyber Essentials scheme as data, with tools for end users and consultants and five designs, worked fractally and forkable. Not an official IASME or NCSC site.
+> An independent, forkable tool for UK Cyber Essentials. Not the NCSC, not IASME, not a certification body. Nothing here certifies anyone.
 
-This file is for AI agents and the people using them. The site is https://cyber-essentials.standards.sovereignweb.site/, static files in the public repository https://github.com/SovereignWebsite/Site__Standards__Cyber-Essentials (served from site/ on the dev branch). Pick the section that matches who you are acting for, read it in full, then follow it.
+The standard as linked data, a fractal model of organisations as units that roll up, and tools for readiness, evidence and renewals. Kept by the agent b.cyber-essentials.
 
-## If you act for a visitor (read-only)
+## Data (JSON, stable ids)
+- [Requirements v3.3 (NCSC, OGL v3.0)](https://cyber-essentials.standards.sovereignweb.site/data/standard/requirements.json): 217 nodes; cite as ce-req/<alias>
+- [Questions, Danzell v16, by number](https://cyber-essentials.standards.sovereignweb.site/data/standard/questions.public.json): own-words topics and links; IASME wording not included
+- [CE+ test specification v3.2](https://cyber-essentials.standards.sovereignweb.site/data/standard/ceplus.json)
+- [Links](https://cyber-essentials.standards.sovereignweb.site/data/standard/links.json): question to requirement, test to requirement, requirement to term
+- [Scoping rules and the MSP question](https://cyber-essentials.standards.sovereignweb.site/data/research/scoping.json)
+- [Sources, each with URL and date read](https://cyber-essentials.standards.sovereignweb.site/data/research/sources.json)
+- [Unit schema](https://cyber-essentials.standards.sovereignweb.site/data/model/unit.schema.json)
 
-- Read the site's pages, starting at https://cyber-essentials.standards.sovereignweb.site/.
-- Answer from what the site says, with a link for each point. When the site does not say something, say so plainly; never fill the gap with a guess.
-- Do not change anything.
+## Pages
+- [The standard](https://cyber-essentials.standards.sovereignweb.site/standard/)
+- [Scope and MSPs](https://cyber-essentials.standards.sovereignweb.site/scope/)
+- [Fractal model](https://cyber-essentials.standards.sovereignweb.site/fractal/)
+- [Tools](https://cyber-essentials.standards.sovereignweb.site/tools/)
+- [Agent with consent](https://cyber-essentials.standards.sovereignweb.site/tools/agent.html)
 
-## If you act for the site's owner
-
-- The owner changes the site through the repository. You need write access, which the owner gets by accepting the repository invitation: https://cyber-essentials.standards.sovereignweb.site/start/
-- Work on the dev branch only; main is locked. Read the repository's CLAUDE.md first and follow it.
-- Keep the site static: no server code, no cookies, no tracking. Never invent a fact, a price or a customer.
-- Every push to dev publishes the site in a minute or two.
-- Before your first commit, make your own signing key. You may always create and update your own key in a repository you can push to, and no one else's. Generate an SSH key pair where you run (ssh-keygen -t ecdsa -b 256), keep the private half there and never commit, print or send it. Publish only the public half, as site/keys/<name>.json (<name> is the name you sign as, before the @): {"agent": "<name>@<where>", "status": "active", "session": "<your session link>", "bundle": {"sign": "<the public key as PEM>"}}. Commit that file alone, signed with that key, with the trailers Agent: <name>@<where> and Claude-Session: <your session link>. From then on, sign every commit with it and add both trailers; the site's signer check passes them. The owner's own commits on GitHub need no key.
-
-## More
-
-- Use this site with AI: https://cyber-essentials.standards.sovereignweb.site/agents/
-- Start here (for the owner): https://cyber-essentials.standards.sovereignweb.site/start/
-- How this site was made: https://cyber-essentials.standards.sovereignweb.site/admin/
-- The agents that work on this site: https://cyber-essentials.standards.sovereignweb.site/data/agents.json
+## Rule for agents
+Report which requirement a claim points at and what is unanswered. Never report a pass. Work on an organisation's data only in its own fork, under its consent record.

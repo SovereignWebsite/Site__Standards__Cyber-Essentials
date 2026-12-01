@@ -1,0 +1,145 @@
+{
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "keystone/corporate",
+  "name": "Corporate IT",
+  "kind": "msp-corporate",
+  "parent": "keystone",
+  "owner_role": "Head of operations",
+  "scope": {
+    "status": "in-scope",
+    "certificate_scope": "cert-ks-corp",
+    "boundary": "Staff laptops and phones, the office network, the office suite tenant used for email and documents.",
+    "assets": {
+      "end_user_devices": [
+        {
+          "kind": "laptop",
+          "os": "Windows 11",
+          "count": 30,
+          "licensed_and_supported": true
+        }
+      ],
+      "cloud_services": [
+        {
+          "name": "Office suite and email (SaaS)",
+          "model": "SaaS",
+          "admin_mfa": true,
+          "user_mfa": true
+        }
+      ]
+    },
+    "accounts": {
+      "users": 30,
+      "administrators": 2
+    },
+    "home_workers": 20
+  },
+  "controls": {
+    "firewalls": {
+      "status": "met",
+      "evidence": [
+        {
+          "id": "ks-corp-1",
+          "title": "CE+ test evidence for firewalls",
+          "kind": "scan",
+          "location": "vault://evidence/ks-corp-1",
+          "collected_on": "2026-05-20",
+          "review_by": "2027-05-20",
+          "requirement_refs": [
+            "firewalls"
+          ],
+          "verified_by": "assessor",
+          "consent_ref": null
+        }
+      ]
+    },
+    "secure-configuration": {
+      "status": "met",
+      "evidence": [
+        {
+          "id": "ks-corp-2",
+          "title": "CE+ test evidence for secure-configuration",
+          "kind": "scan",
+          "location": "vault://evidence/ks-corp-2",
+          "collected_on": "2026-05-20",
+          "review_by": "2027-05-20",
+          "requirement_refs": [
+            "secure-configuration"
+          ],
+          "verified_by": "assessor",
+          "consent_ref": null
+        }
+      ]
+    },
+    "security-update-management": {
+      "status": "met",
+      "evidence": [
+        {
+          "id": "ks-corp-3",
+          "title": "CE+ test evidence for security-update-management",
+          "kind": "scan",
+          "location": "vault://evidence/ks-corp-3",
+          "collected_on": "2026-05-20",
+          "review_by": "2027-05-20",
+          "requirement_refs": [
+            "security-update-management"
+          ],
+          "verified_by": "assessor",
+          "consent_ref": null
+        }
+      ]
+    },
+    "user-access-control": {
+      "status": "met",
+      "evidence": [
+        {
+          "id": "ks-corp-4",
+          "title": "CE+ test evidence for user-access-control",
+          "kind": "scan",
+          "location": "vault://evidence/ks-corp-4",
+          "collected_on": "2026-05-20",
+          "review_by": "2027-05-20",
+          "requirement_refs": [
+            "user-access-control"
+          ],
+          "verified_by": "assessor",
+          "consent_ref": null
+        }
+      ]
+    },
+    "malware-protection": {
+      "status": "met",
+      "evidence": [
+        {
+          "id": "ks-corp-5",
+          "title": "CE+ test evidence for malware-protection",
+          "kind": "scan",
+          "location": "vault://evidence/ks-corp-5",
+          "collected_on": "2026-05-20",
+          "review_by": "2027-05-20",
+          "requirement_refs": [
+            "malware-protection"
+          ],
+          "verified_by": "assessor",
+          "consent_ref": null
+        }
+      ]
+    }
+  },
+  "synthetic": true,
+  "certification": {
+    "ce": {
+      "id": "cert-ks-corp",
+      "certificate_number": null,
+      "scope_statement": "Keystone Managed IT Ltd corporate IT (staff devices and office suite tenant)",
+      "issued_on": "2026-04-15",
+      "expires_on": "2027-04-15"
+    },
+    "ce_plus": {
+      "id": "cert-ks-corp-plus",
+      "certificate_number": null,
+      "scope_statement": "Keystone Managed IT Ltd corporate IT (staff devices and office suite tenant)",
+      "issued_on": "2026-06-01",
+      "expires_on": "2027-04-15"
+    }
+  }
+}

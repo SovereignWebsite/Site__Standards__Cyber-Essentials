@@ -1,1 +1,8 @@
 _site/
+# IASME question wording, imported locally with tools/import_questions.py. Never commit.
+data/standard/questions.local.json
+# IASME booklet copies and their verbatim text: not openly licensed, never published here
+research-raw/qs/
+# source PDFs are re-downloadable from their URLs; only their SHA-256 hashes are kept in the data
+research-raw/**/*.pdf
+research-raw/**/*.png

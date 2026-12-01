@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta property="og:site_name" content="Cyber Essentials, as data">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence tracker</title>
+<meta name="description" content="See every evidence item in a units file: what it proves, who verified it and when it needs review. Runs in your browser only.">
+<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/tools/evidence.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Evidence tracker">
+<meta property="og:description" content="See every evidence item in a units file: what it proves, who verified it and when it needs review. Runs in your browser only.">
+<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/tools/evidence.html">
+<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:alt" content="Cyber Essentials, unit by unit: an independent, forkable tool">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Evidence tracker">
+<meta name="twitter:description" content="See every evidence item in a units file: what it proves, who verified it and when it needs review. Runs in your browser only.">
+<meta name="twitter:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/base.css">
+<script src="/assets/ce-model.js"></script>
+</head>
+<body>
+<!--chrome:top-->
+<nav class="wayfinder" aria-label="Sovereign Website network"><div class="wrap"><a href="https://sovereignweb.site/">Sovereign Website</a> › <a href="/">Cyber Essentials cell</a> › <span aria-current="page">tools › evidence</span><span class="wf-r"><a href="/tools/">‹ up</a> · <a href="/agents/">Agent</a> · <a href="/start/#get-one">Connect</a> · <a href="/start/">Start</a> · <a href="/admin/">Admin</a></span></div></nav>
+<aside class="indep" aria-label="Independence notice"><div class="wrap"><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</div></aside>
+<header class="site"><div class="wrap"><a class="brand" href="/">Cyber Essentials <span>as data, for every unit</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/standard/">The standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/" aria-current="page">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">For consultants</a><a href="/studio/">Film</a><a href="/admin/">How it was made</a><a href="/start/">Start</a></nav></div></header>
+<!--/chrome:top-->
+<main><div class="wrap">
+
+<h1>Evidence tracker</h1>
+<p class="lede">Open your own units file, or look at an example. The file stays on your device.</p>
+<p><label>Example: <select id="ex"><option value="harbour-lane">Harbour Lane Studio (fictional)</option><option value="keystone-msp">Keystone Managed IT (fictional)</option></select></label>
+ or <label class="btn ghost">Open your own units.json <input type="file" id="file" accept=".json,application/json" hidden></label></p>
+<div class="grid" id="kpi"></div>
+<div class="tablewrap"><table><thead><tr><th>Unit</th><th>Control</th><th>Evidence</th><th>Verified by</th><th>Collected</th><th>Review by</th></tr></thead><tbody id="rows"></tbody></table></div>
+<h2>Gaps: controls with no evidence of their own</h2>
+<ul id="gaps"></ul>
+<script>
+(function () {
+  var today = new Date().toISOString().slice(0, 10);
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function show(list) {
+    var rows = [], gaps = [], n = 0, due = 0, agent = 0;
+    list.forEach(function (u) {
+      Object.keys(u.controls || {}).forEach(function (c) {
+        var v = u.controls[c];
+        (v.evidence || []).forEach(function (e) {
+          n++; var late = e.review_by && e.review_by < today; if (late) due++; if (e.verified_by === "agent-with-consent") agent++;
+          rows.push("<tr><td><code>" + esc(u.id) + "</code></td><td>" + esc(CE.LABELS[c]) + "</td><td>" + esc(e.title) + '<br><span class="src">' + esc(e.location || "") + "</span></td><td>" + esc(e.verified_by) + (e.consent_ref ? '<br><span class="src">consent ' + esc(e.consent_ref) + "</span>" : "") + "</td><td>" + esc(e.collected_on) + "</td><td" + (late ? ' class="s-not-met"' : "") + ">" + esc(e.review_by || "") + (late ? " (overdue)" : "") + "</td></tr>");
+        });
+        if (!v.inherits_from && v.status !== "not-applicable" && !(v.evidence || []).length)
+          gaps.push("<li><code>" + esc(u.id) + "</code>: " + esc(CE.LABELS[c]) + ' <span class="pill s-' + v.status + '">' + esc(v.status) + "</span></li>");
+      });
+    });
+    document.getElementById("rows").innerHTML = rows.join("") || '<tr><td colspan="6">No evidence items.</td></tr>';
+    document.getElementById("gaps").innerHTML = gaps.join("") || "<li>None.</li>";
+    document.getElementById("kpi").innerHTML = [["Units", list.length], ["Evidence items", n], ["Overdue for review", due], ["Verified by an agent with consent", agent]]
+      .map(function (k) { return '<div class="card"><div class="src">' + k[0] + '</div><div style="font-size:30px;font-weight:700">' + k[1] + "</div></div>"; }).join("");
+  }
+  function ex() { CE.load(["/data/examples/" + document.getElementById("ex").value + "/units.json"]).then(function (r) { show(r[0]); }); }
+  document.getElementById("ex").onchange = ex;
+  document.getElementById("file").onchange = function (e) {
+    var f = e.target.files[0]; if (!f) return;
+    f.text().then(function (t) { var d = JSON.parse(t); show(Array.isArray(d) ? d : [d]); });
+  };
+  ex();
+})();
+</script>
+
+</div></main>
+<!--chrome:foot-->
+<footer class="site"><div class="wrap"><p><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</p><p>Built in the open by an Agile Cell of AI agents for Dinis Cruz. Official text is quoted from NCSC publications under the Open Government Licence v3.0, with each source and the date it was read. <a href="/admin/sources.html">Sources</a> · <a href="/admin/">How it was made</a> · <a href="/design-maturity/">Design maturity</a> · <a href="/start/">Start</a> · <a href="/agents/">Agents</a> · <a href="/llms.txt">llms.txt</a> · No cookies, no tracking.</p></div></footer>
+<!--/chrome:foot-->
+</body>
+</html>

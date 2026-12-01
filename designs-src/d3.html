@@ -1,0 +1,239 @@
+<script src="/assets/ce-model.js"></script>
+<style>
+/* Design 3, Ledger. The exercise as the spreadsheet it really is. */
+:root{
+  --bg:#e9ece9;--card:#ffffff;--sheet:#ffffff;--hdr:#f1f3f1;--hdr-fg:#4a524d;--grid:#d5dad6;--fg:#1a1f1c;--muted:#4f5853;--line:#c3cac5;
+  --accent:#0d6b4f;--accent-fg:#ffffff;--sel:#0d6b4f;--sel-bg:rgba(13,107,79,.08);
+  --met-bg:#d8f0e2;--met-fg:#0b5232;--partial-bg:#fde9c4;--partial-fg:#6b4200;--notmet-bg:#fbd5d1;--notmet-fg:#8a1c13;--unknown-bg:#e4e6e8;--unknown-fg:#3f454b;
+  --note-bg:#fff6bf;--note-fg:#3d3300;--note-edge:#d9b300;--warn-bg:#fff1c7;--warn-fg:#4a3700;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#141816;--card:#1c211e;--sheet:#1a1e1c;--hdr:#232925;--hdr-fg:#b4bdb7;--grid:#323a35;--fg:#e8ede9;--muted:#aab4ad;--line:#3a443e;
+  --accent:#5fd3a6;--accent-fg:#06140e;--sel:#5fd3a6;--sel-bg:rgba(95,211,166,.1);
+  --met-bg:#173d2a;--met-fg:#9ff0c4;--partial-bg:#46340f;--partial-fg:#ffd98f;--notmet-bg:#4a1d19;--notmet-fg:#ffb3aa;--unknown-bg:#2d3236;--unknown-fg:#cfd5da;
+  --note-bg:#3d3511;--note-fg:#fff0b0;--note-edge:#c9a800;--warn-bg:#3a2f0d;--warn-fg:#ffe3a3;
+}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 var(--sans)}
+a{color:var(--accent)}
+.app{max-width:1180px;margin:0 auto;background:var(--sheet);border-left:1px solid var(--line);border-right:1px solid var(--line);min-height:100vh}
+.ind{background:var(--warn-bg);color:var(--warn-fg);font-size:14px;padding:8px 16px;border-bottom:1px solid var(--line)}
+.titlebar{position:relative;display:flex;align-items:center;gap:10px;padding:8px 12px 8px 16px;background:var(--card);border-bottom:1px solid var(--line);min-height:60px}
+.file{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);margin-right:auto;min-width:0}
+.file i{flex:none;width:28px;height:32px;border-radius:4px;background:var(--accent);position:relative}
+.file i::before{content:"";position:absolute;inset:7px 6px;background:linear-gradient(var(--accent-fg) 0 0) 0 0/100% 2px,linear-gradient(var(--accent-fg) 0 0) 0 50%/100% 2px,linear-gradient(var(--accent-fg) 0 0) 0 100%/100% 2px,linear-gradient(var(--accent-fg) 0 0) 45% 0/2px 100%;background-repeat:no-repeat}
+.file b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.file small{display:block;color:var(--muted);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.file span{min-width:0}
+.pk>summary{border-radius:6px!important;color:var(--accent)}
+.menu{display:flex;gap:0;overflow-x:auto;white-space:nowrap;border-bottom:1px solid var(--line);background:var(--card);padding:0 8px;scrollbar-width:none}
+.menu a{color:var(--fg);text-decoration:none;font-size:14px;padding:10px 10px;display:inline-block}
+.menu a:hover,.menu a:focus-visible{background:var(--sel-bg);text-decoration:underline}
+.fx{display:flex;align-items:stretch;border-bottom:1px solid var(--line);background:var(--card);font:14px var(--mono)}
+.fx .ref{flex:none;width:76px;border-right:1px solid var(--line);padding:8px;color:var(--fg);font-weight:700;text-align:center}
+.fx .f{flex:none;padding:8px 10px;color:var(--muted);font-style:italic;border-right:1px solid var(--line)}
+.fx output{flex:1;padding:8px 10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;color:var(--fg)}
+.tabs{display:flex;gap:2px;overflow-x:auto;background:var(--hdr);border-bottom:1px solid var(--line);padding:4px 8px 0;scrollbar-width:none}
+.tabs a{font-size:14px;padding:8px 14px;border:1px solid var(--line);border-bottom:0;border-radius:6px 6px 0 0;background:var(--bg);color:var(--fg);text-decoration:none;white-space:nowrap}
+.tabs a.on{background:var(--sheet);font-weight:700;color:var(--accent);box-shadow:inset 0 3px 0 var(--accent)}
+.sheet{padding:0 0 18px;scroll-margin-top:10px}
+.sheet h2{font-size:15px;font-family:var(--mono);margin:0;padding:10px 16px;background:var(--hdr);color:var(--hdr-fg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);letter-spacing:.02em}
+.sheet h2 b{color:var(--accent)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.g{border-collapse:collapse;font-size:14px;width:100%;min-width:var(--min,0)}
+.g th,.g td{border:1px solid var(--grid);padding:6px 8px;text-align:left;vertical-align:top}
+.g thead th{background:var(--hdr);color:var(--hdr-fg);font:600 14px var(--mono);text-align:center;padding:4px}
+.g thead tr.names th{font:600 14px var(--sans);text-align:left;padding:6px 8px;color:var(--fg)}
+.g th.rn{background:var(--hdr);color:var(--hdr-fg);font:14px var(--mono);text-align:center;width:34px;padding:6px 2px}
+.g td{cursor:cell;position:relative}
+.g th.rn{position:sticky;left:0;z-index:2}
+.g td.stick{position:sticky;left:34px;z-index:1;background:var(--sheet);box-shadow:2px 0 0 var(--grid);min-width:120px}
+.g td.stick.sel{background:var(--sheet)}
+.g td:focus,.g td.sel{outline:2px solid var(--sel);outline-offset:-2px;background:var(--sel-bg)}
+.g td.num{text-align:right;font-family:var(--mono)}
+.g td.st{font:600 14px var(--mono);text-align:center;white-space:nowrap}
+.st.met{background:var(--met-bg);color:var(--met-fg)}.st.partial{background:var(--partial-bg);color:var(--partial-fg)}.st.not-met{background:var(--notmet-bg);color:var(--notmet-fg)}.st.unknown{background:var(--unknown-bg);color:var(--unknown-fg)}.st.na{color:var(--muted)}
+.g td.inh::after{content:"";position:absolute;left:0;top:0;border:5px solid transparent;border-left-color:var(--accent);border-top-color:var(--accent)}
+.g td.cm::after{content:"";position:absolute;right:0;top:0;border:5px solid transparent;border-right-color:var(--note-edge);border-top-color:var(--note-edge)}
+.g tr.tot td{font-weight:700;border-top:2px solid var(--fg)}
+.g td.h1cell{padding:16px 12px 10px}
+.g td.h1cell h1{font-size:clamp(28px,6vw,46px);line-height:1.08;margin:0 0 8px;letter-spacing:-.01em}
+.g td.h1cell p{margin:0;font-size:17px;max-width:62ch}
+.g td.txt{font-size:15px;line-height:1.5}
+.g button.sort{all:unset;cursor:pointer;display:block;width:100%;min-height:24px}
+.g button.sort:focus-visible{outline:3px solid var(--accent)}
+.g th[aria-sort] button.sort::after{content:" \25B2"}
+.bar{display:inline-block;height:12px;background:var(--accent);vertical-align:-1px;border-radius:2px;margin-right:6px}
+select.dv{font:600 14px var(--mono);color:var(--fg);background:var(--card);border:1.5px solid var(--accent);border-radius:4px;padding:6px 8px;min-height:36px}
+.notes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));padding:14px 16px 0}
+.note{background:var(--note-bg);color:var(--note-fg);border:1px solid var(--note-edge);border-radius:2px;padding:12px 14px;box-shadow:2px 3px 0 rgba(0,0,0,.12);position:relative;font-size:15px}
+.note h3{margin:0 0 6px;font-size:16px}
+.note .who{font:600 14px var(--mono);display:block;margin-bottom:4px}
+.note a{color:inherit;font-weight:700}
+.ways{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px}
+.ways a{font:600 14px var(--mono);border:1.5px solid var(--accent);border-radius:4px;padding:11px 12px;text-decoration:none;color:var(--accent);min-height:44px}
+.ways a:hover{background:var(--accent);color:var(--accent-fg)}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0;margin:0 16px;border:1px solid var(--grid)}
+.door{display:block;padding:14px;border:1px solid var(--grid);text-decoration:none;color:var(--fg)}
+.door:hover{background:var(--sel-bg)}
+.door code{font:600 14px var(--mono);color:var(--accent);display:block;margin-bottom:4px}
+.door b{font-size:19px;display:block;margin-bottom:4px}
+.hint{font-size:14px;color:var(--muted);padding:8px 16px 0;margin:0}
+.wbh{font:600 14px var(--mono);margin:18px 16px 8px;color:var(--hdr-fg)}
+.wb{list-style:none;margin:0 16px;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.wb a{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--fg);font:600 14px var(--mono);background:var(--card)}
+.wb a:hover{border-color:var(--accent);background:var(--sel-bg)}
+.wb .ic{grid-row:1/3;width:22px;height:26px;border-radius:3px;background:var(--accent);box-shadow:inset 0 -8px 0 rgba(255,255,255,.35)}
+.wb small{font:14px var(--sans);color:var(--muted);font-weight:400}
+footer{border-top:1px solid var(--line);padding:14px 16px 30px;font-size:14px;color:var(--muted)}
+footer a{color:var(--muted)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media print{.tabs,.menu,.fx{display:none}}
+</style>
+<!--BODY-->
+<body>
+{{SKIP}}
+<div class="app">
+<aside aria-label="Independence notice"><div class="ind" role="note"><strong>{{NOTICE}}</strong> Only a certification body can award Cyber Essentials.</div></aside>
+<header>
+<div class="titlebar"><a class="file" href="/"><i aria-hidden="true"></i><span><b>cyber-essentials.ledger</b><small>v3.3 · Danzell · as data, per unit</small></span></a>{{CHOOSER}}</div>
+<nav class="menu" aria-label="Main"><a href="/standard/">Standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">Consultants</a></nav>
+</header>
+<section class="fx" aria-label="Formula bar"><span class="ref" id="ref">A1</span><span class="f" aria-hidden="true">fx</span><output id="formula" aria-live="polite">Choose any cell to see where its value comes from.</output></section>
+<nav class="tabs" aria-label="Sheets"><a href="#summary" class="on">Summary</a><a href="#units">Units</a><a href="#rollup">Roll-up</a><a href="#standard">Standard</a><a href="#links">Links</a></nav>
+<main id="main">
+
+<section class="sheet" id="summary" aria-labelledby="h1">
+<div class="scroll"><table class="g" id="g-sum">
+<thead><tr><th class="rn" aria-hidden="true"></th><th>A</th><th>B</th></tr></thead>
+<tbody>
+<tr><th class="rn" scope="row">1</th><td class="h1cell" colspan="2" data-f='="Cyber Essentials, as the spreadsheet it really is"'><h1 id="h1">Cyber Essentials is a spreadsheet. Here it is.</h1><p>Every unit of your organisation against five controls, rolled up by the weakest link. This independent tool keeps the rows as data, so you can see every formula. Choose a cell.</p></td></tr>
+<tr><th class="rn" scope="row">2</th><td tabindex="0" data-f='="What"'>What</td><td class="txt" tabindex="0" data-f="NCSC Requirements for IT Infrastructure v3.3, effective 27 April 2026, question set Danzell">A UK government-backed scheme: five technical controls for the IT you use to run your business.</td></tr>
+<tr><th class="rn" scope="row">3</th><td tabindex="0" data-f='="CE"'>CE</td><td class="txt" tabindex="0" data-f='="verified self-assessment"'>A verified self-assessment of your declared scope, reviewed by a certification body.</td></tr>
+<tr><th class="rn" scope="row">4</th><td tabindex="0" data-f='="CE+"'>CE+</td><td class="txt" tabindex="0" data-f='=CE + TECHNICAL_AUDIT(same_scope, "test spec v3.2")'>The same scope, plus a hands-on technical audit by an assessor (CE+ test specification v3.2).</td></tr>
+<tr><th class="rn" scope="row">5</th><td tabindex="0" data-f='="Valid for"'>Valid for</td><td class="txt cm" tabindex="0" data-f='=EDATE(issued_on, 12)'>12 months. Recertify every year to keep it. In between, it is a habit, not an event.</td></tr>
+<tr><th class="rn" scope="row">6</th><td tabindex="0" data-f='="Status"'>Status</td><td class="txt" tabindex="0" data-f='="finding, not a pass"'>"Ready to apply" is a finding about your own data. Only a certification body certifies.</td></tr>
+</tbody></table></div>
+<nav class="ways" aria-label="About this site"><a href="/start/">Start here</a><a href="/agents/">Use with your AI</a><a href="/admin/">How it was made</a></nav>
+</section>
+
+<section class="sheet" id="units" aria-labelledby="h-units">
+<h2 id="h-units"><b>Units</b> · every unit in both fictional examples</h2>
+<p class="hint">Sort by any column. A green corner means the value is inherited from another unit; the formula bar shows which.</p>
+<div class="scroll" style="--min:560px"><table class="g" id="g-units" style="--min:560px"><caption class="vh">Units against the five controls</caption><thead></thead><tbody><tr><td>Loading /data/examples/...</td></tr></tbody></table></div>
+</section>
+
+<section class="sheet" id="rollup" aria-labelledby="h-roll">
+<h2 id="h-roll"><b>Roll-up</b> · one row per organisation</h2>
+<p class="hint"><label for="view">Scenario cell B1, view: </label><select id="view" class="dv"><option value="cert">certificate</option><option value="estate">estate</option></select></p>
+<div class="scroll" style="--min:520px"><table class="g" id="g-roll" style="--min:520px"><caption class="vh">Roll-up of each organisation</caption><thead></thead><tbody></tbody></table></div>
+<div class="notes">
+<div class="note"><span class="who">Note on column D to H</span><h3>The fractal rule</h3>A parent takes the weakest status of the units it holds: not met, then unknown, then partial, then met. A forty-person firm is nine rows; a large company is the same shape, repeated. <a href="/fractal/">Fractal model</a>.</div>
+<div class="note"><span class="who">Note on row Keystone</span><h3>The MSP question</h3>Keystone's certificate covers its corporate IT. Its service-delivery estate, which patches and signs in to every client, sits in no certificate. Switch B1 to "estate" and watch the row change. <a href="/scope/">What the sources say, and what to ask</a>.</div>
+</div>
+</section>
+
+<section class="sheet" id="standard" aria-labelledby="h-std">
+<h2 id="h-std"><b>Standard</b> · requirements per control, counted from requirements.json</h2>
+<div class="scroll"><table class="g" id="g-std"><caption class="vh">Requirements per control</caption><thead><tr><th class="rn" aria-hidden="true"></th><th>A</th><th>B</th><th>C</th></tr><tr class="names"><th class="rn" aria-hidden="true">1</th><th scope="col">Control</th><th scope="col">Requirements</th><th scope="col">Data bar</th></tr></thead><tbody><tr><td colspan="4">Counting...</td></tr></tbody></table></div>
+</section>
+
+<section class="sheet" id="links" aria-labelledby="h-links">
+<h2 id="h-links"><b>Links</b> · two doors, then every sheet of the site</h2>
+<div class="doors" style="margin-top:14px">
+<a class="door" href="/fork/"><code>=HYPERLINK("/fork/")</code><b>Door 1: our own organisation</b>Fork the repository privately, put your units in the rows, roll up, fix the weakest first. Your data stays in your fork.</a>
+<a class="door" href="/consultants/"><code>=HYPERLINK("/consultants/")</code><b>Door 2: I help many organisations</b>Each client keeps their own fork. With consent, their roll-ups as rows of one portfolio: a portfolio is just more roots.</a>
+</div>
+<h3 class="wbh">Other workbooks in this site</h3>
+<ul class="wb">
+<li><a href="/standard/"><span class="ic" aria-hidden="true"></span>standard.data<small>every requirement, scope rule and term</small></a></li>
+<li><a href="/scope/"><span class="ic" aria-hidden="true"></span>scope-and-msps<small>what a certificate covers, what to ask</small></a></li>
+<li><a href="/fractal/"><span class="ic" aria-hidden="true"></span>fractal-model<small>units, inheritance, roll-up</small></a></li>
+<li><a href="/tools/"><span class="ic" aria-hidden="true"></span>tools<small>readiness, evidence, renewals</small></a></li>
+<li><a href="/fork/"><span class="ic" aria-hidden="true"></span>start-your-own<small>fork it, keep it private</small></a></li>
+<li><a href="/consultants/"><span class="ic" aria-hidden="true"></span>consultants<small>many clients, one view</small></a></li>
+<li><a href="/studio/"><span class="ic" aria-hidden="true"></span>film<small>the explainer</small></a></li>
+<li><a href="/admin/"><span class="ic" aria-hidden="true"></span>how-it-was-made<small>sources, decisions, spend</small></a></li>
+</ul>
+</section>
+</main>
+<footer><p><a href="/start/">Start here</a> · <a href="/agents/">Use with your AI</a> · <a href="/admin/">How it was made</a> · <a href="/designs/">Five designs</a></p><p><strong>{{NOTICE}}</strong> Harbour Lane Studio and Keystone Managed IT are fictional. Official text is quoted from NCSC publications under the Open Government Licence v3.0. No cookies, no tracking.</p></footer>
+</div>
+<script>
+(function(){
+  var SHORT={"firewalls":"FW","secure-configuration":"SC","security-update-management":"SU","user-access-control":"UA","malware-protection":"MP"};
+  var COLS="DEFGH".split("");
+  var ORG={"harbour-lane":"Harbour Lane","keystone":"Keystone","client-dental":"Dental","client-charity":"Charity","client-architects":"Architects"};
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function word(s){return s?s.replace("-"," "):"n/a";}
+  var ref=document.getElementById("ref"), out=document.getElementById("formula"), lastSel=null;
+  function select(td){ if(lastSel) lastSel.classList.remove("sel"); lastSel=td; td.classList.add("sel");
+    ref.textContent=td.getAttribute("data-ref")||("ABCDEFGHI".charAt(td.cellIndex-1)+td.parentNode.rowIndex); out.textContent=td.getAttribute("data-f")||td.textContent; }
+  document.addEventListener("click",function(e){var td=e.target.closest&&e.target.closest("td[data-f]"); if(td) select(td);});
+  document.addEventListener("focusin",function(e){var td=e.target.closest&&e.target.closest("td[data-f]"); if(td) select(td);});
+  // tabs highlight
+  var tabs=document.querySelectorAll(".tabs a");
+  if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){tabs.forEach(function(t){t.classList.toggle("on",t.getAttribute("href")==="#"+en.target.id);});}});},{rootMargin:"-40% 0px -55% 0px"});
+    document.querySelectorAll(".sheet").forEach(function(s){io.observe(s);});}
+  CE.load(["/data/examples/harbour-lane/units.json","/data/examples/keystone-msp/units.json","/data/standard/requirements.json"]).then(function(r){
+    var sets=[CE.index(r[0]),CE.index(r[1])];
+    // ---- Units sheet
+    var rows=[];
+    sets.forEach(function(u){Object.keys(u).forEach(function(k){if(!u[k].parent)return;var n=CE.rollup(u,k,true), root=k.split("/")[0];
+      rows.push({id:k,u:u,name:u[k].name,root:root,scope:u[k].kind==="excluded"?"excluded":u[k].scope.status==="in-scope"?"in":"out",n:n,weak:u[k].kind==="excluded"?null:CE.CONTROLS.reduce(function(a,c){var s=n.controls[c];return (s&&(a==null||CE.RANK[s]<CE.RANK[a]))?s:a;},null)});});});
+    var sortKey=null;
+    function drawUnits(){
+      var t=document.getElementById("g-units");
+      var cols=[["unit","Unit"],["root","Organisation"],["scope","Scope"]].concat(CE.CONTROLS.map(function(c){return [c,SHORT[c]];})).concat([["weak","Weakest"]]);
+      var letters="ABCDEFGHI".split("");
+      t.tHead.innerHTML='<tr><th class="rn" aria-hidden="true"></th>'+letters.map(function(l){return "<th>"+l+"</th>";}).join("")+'</tr><tr class="names"><th class="rn" aria-hidden="true">1</th>'+cols.map(function(c){return '<th scope="col"'+(sortKey===c[0]?' aria-sort="ascending"':"")+'><button type="button" class="sort" data-k="'+c[0]+'" title="Sort by '+esc(c[1])+'">'+esc(c[1])+'</button></th>';}).join("")+"</tr>";
+      var list=rows.slice();
+      if(sortKey){list.sort(function(a,b){var va,vb;
+        if(sortKey==="unit"){va=a.name;vb=b.name;return va<vb?-1:1;}
+        if(sortKey==="root"){va=ORG[a.root];vb=ORG[b.root];return va<vb?-1:va>vb?1:0;}
+        if(sortKey==="scope"){va=a.scope;vb=b.scope;return va<vb?-1:va>vb?1:0;}
+        va=sortKey==="weak"?a.weak:a.n.controls[sortKey]; vb=sortKey==="weak"?b.weak:b.n.controls[sortKey];
+        return (va==null?9:CE.RANK[va])-(vb==null?9:CE.RANK[vb]);});}
+      var html=list.map(function(x,i){var R=i+2;
+        var cells='<td class="stick" tabindex="0" data-ref="A'+R+'" data-f="'+esc(x.id)+'">'+esc(x.name)+'</td><td tabindex="0" data-ref="B'+R+'" data-f="=PARENT(&quot;'+esc(x.id)+'&quot;)">'+esc(ORG[x.root])+'</td><td tabindex="0" data-ref="C'+R+'" data-f="'+esc(x.u[x.id].scope.status+(x.u[x.id].scope.separation?": "+x.u[x.id].scope.separation:x.u[x.id].scope.reason?": "+x.u[x.id].scope.reason:""))+'">'+x.scope+'</td>';
+        cells+=CE.CONTROLS.map(function(c,j){var v=(x.u[x.id].controls||{})[c]||{}, s=x.scope==="excluded"?null:x.n.controls[c];
+          var f=v.inherits_from?"='"+v.inherits_from+"'!"+SHORT[c]+"   (inherited: "+word(s)+")":(x.scope==="excluded"?"not counted: excluded sub-set":word(v.status)+"   (held here"+((v.findings||[]).length?"; finding: "+v.findings[0]:"")+")");
+          return '<td tabindex="0" class="st '+(s||"na")+(v.inherits_from?" inh":"")+'" data-ref="'+COLS[j]+R+'" data-f="'+esc(f)+'">'+word(s)+'</td>';}).join("");
+        cells+='<td tabindex="0" class="st '+(x.weak||"na")+'" data-ref="I'+R+'" data-f="=WEAKEST(D'+R+':H'+R+')">'+word(x.weak)+'</td>';
+        return '<tr><th class="rn" scope="row">'+R+'</th>'+cells+'</tr>';}).join("");
+      var N=list.length+1, T=N+1;
+      html+='<tr class="tot"><th class="rn" scope="row">'+T+'</th><td colspan="3" data-ref="A'+T+'" data-f="=COUNTIF(range, &quot;met&quot;)" tabindex="0">Units at "met"</td>'+CE.CONTROLS.map(function(c,j){var k=list.filter(function(x){return x.n.controls[c]==="met"&&x.scope!=="excluded";}).length;
+        return '<td class="num" tabindex="0" data-ref="'+COLS[j]+T+'" data-f="=COUNTIF('+COLS[j]+'2:'+COLS[j]+N+', &quot;met&quot;)">'+k+'</td>';}).join("")+'<td class="num" tabindex="0" data-ref="I'+T+'" data-f="=COUNTIF(I2:I'+N+', &quot;met&quot;)">'+list.filter(function(x){return x.weak==="met";}).length+'</td></tr>';
+      t.tBodies[0].innerHTML=html;
+      t.querySelectorAll("button.sort").forEach(function(b){b.onclick=function(){sortKey=b.getAttribute("data-k");drawUnits();var nb=t.querySelector('button[data-k="'+sortKey+'"]');if(nb)nb.focus();};});
+    }
+    drawUnits();
+    // ---- Roll-up sheet
+    var ROOTS=[["harbour-lane",0],["keystone",1],["client-dental",1],["client-charity",1],["client-architects",1]];
+    function drawRoll(estate){
+      var t=document.getElementById("g-roll");
+      t.tHead.innerHTML='<tr><th class="rn" aria-hidden="true"></th>'+"ABCDEFGH".split("").map(function(l){return "<th>"+l+"</th>";}).join("")+'</tr><tr class="names"><th class="rn" aria-hidden="true">1</th><th scope="col">Organisation</th><th scope="col">Units</th>'+CE.CONTROLS.map(function(c){return '<th scope="col">'+SHORT[c]+"</th>";}).join("")+'<th scope="col">Ready?</th></tr>';
+      t.tBodies[0].innerHTML=ROOTS.map(function(p,i){var u=sets[p[1]], n=CE.rollup(u,p[0],estate), R=i+2;
+        var cnt=Object.keys(u).filter(function(k){return k.indexOf(p[0]+"/")===0;}).length;
+        var rng=estate?'FILTER(Units!D:H, B="'+p[0]+'")':'FILTER(Units!D:H, B="'+p[0]+'", C="in")';
+        return '<tr><th class="rn" scope="row">'+R+'</th><td class="stick" tabindex="0" data-ref="A'+R+'" data-f="'+esc(p[0])+'">'+esc(n.name.replace(" (fictional client)","").replace(" (fictional)",""))+'</td><td class="num" tabindex="0" data-ref="B'+R+'" data-f="=COUNTA(units under '+esc(p[0])+')">'+cnt+'</td>'+
+          CE.CONTROLS.map(function(c,j){var s=n.controls[c];return '<td tabindex="0" class="st '+(s||"na")+'" data-ref="'+"CDEFG"[j]+R+'" data-f="'+esc("=WEAKEST("+rng.replace("D:H",COLS[j]+":"+COLS[j])+")")+'">'+word(s)+'</td>';}).join("")+
+          '<td tabindex="0" class="st '+(n.ready?"met":"not-met")+'" data-ref="H'+R+'" data-f="=AND(C'+R+':G'+R+'=&quot;met&quot;)   (a finding, not a pass)">'+(n.ready?"TRUE":"FALSE")+'</td></tr>';}).join("");
+    }
+    var sel=document.getElementById("view"); sel.onchange=function(){drawRoll(sel.value==="estate");}; drawRoll(false);
+    // ---- Standard sheet
+    var nodes=r[2].nodes, byId={}; nodes.forEach(function(x){byId[x.id]=x;});
+    var count={}; nodes.forEach(function(x){if(x.type!=="Requirement")return;var p=x.parent;while(p&&byId[p]&&byId[p].type!=="Control")p=byId[p].parent;if(p&&byId[p])count[p]=(count[p]||0)+1;});
+    var ctl=nodes.filter(function(x){return x.type==="Control";}), max=Math.max.apply(null,ctl.map(function(c){return count[c.id]||0;})), tot=0;
+    var slug={"ce-req/ctl-firewalls":"firewalls"};
+    document.querySelector("#g-std tbody").innerHTML=ctl.map(function(c,i){var k=count[c.id]||0,R=i+2;tot+=k;
+      var href="/standard/"+CE.CONTROLS[i]+".html";
+      return '<tr><th class="rn" scope="row">'+R+'</th><td tabindex="0" data-ref="A'+R+'" data-f="'+esc(c.id)+'"><a data-to="'+href+'">'+esc(c.title)+'</a></td><td class="num" tabindex="0" data-ref="B'+R+'" data-f="=COUNTIFS(nodes.type, &quot;Requirement&quot;, nodes.control, &quot;'+esc(c.alias)+'&quot;)">'+k+'</td><td tabindex="0" data-ref="C'+R+'" data-f="=SPARKLINE(B'+R+')"><span class="bar" style="width:'+Math.round(140*k/max)+'px" aria-hidden="true"></span><span class="vh">'+k+' requirements</span></td></tr>';}).join("")+
+      '<tr class="tot"><th class="rn" scope="row">'+(ctl.length+2)+'</th><td tabindex="0" data-ref="A7" data-f="Total">Total in the five controls</td><td class="num" tabindex="0" data-ref="B7" data-f="=SUM(B2:B6)">'+tot+'</td><td></td></tr>';
+    document.querySelectorAll("#g-std a[data-to]").forEach(function(a){a.setAttribute("href",a.getAttribute("data-to"));});
+  }).catch(function(){document.querySelector("#g-units tbody").innerHTML="<tr><td>The example data did not load.</td></tr>";});
+})();
+</script>
+</body>
+</html>

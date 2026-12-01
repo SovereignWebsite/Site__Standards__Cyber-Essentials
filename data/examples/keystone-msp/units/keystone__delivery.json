@@ -1,0 +1,86 @@
+{
+  "contract_version": "cyber-essentials.cell/unit/v1",
+  "id": "keystone/delivery",
+  "name": "Service-delivery estate",
+  "kind": "msp-delivery",
+  "parent": "keystone",
+  "owner_role": "Head of service delivery",
+  "scope": {
+    "status": "out-of-scope",
+    "certificate_scope": null,
+    "boundary": "Remote monitoring and management platform, ticketing, privileged access jump hosts in cloud hosting, backup platform, and the technician accounts that sign in to client environments.",
+    "separation": "Separate cloud subscription and admin identities; not described on the corporate certificate.",
+    "reason": "Not included when the corporate certificate was scoped. This is the gap a customer should ask about.",
+    "assets": {
+      "servers": [
+        {
+          "kind": "jump host (virtual)",
+          "os": "Windows Server 2022",
+          "count": 4,
+          "licensed_and_supported": true
+        }
+      ],
+      "cloud_services": [
+        {
+          "name": "Remote monitoring and management (SaaS)",
+          "model": "SaaS",
+          "admin_mfa": true,
+          "user_mfa": true
+        },
+        {
+          "name": "Ticketing (SaaS)",
+          "model": "SaaS",
+          "admin_mfa": true,
+          "user_mfa": false
+        },
+        {
+          "name": "Jump host hosting (IaaS)",
+          "model": "IaaS",
+          "admin_mfa": true,
+          "user_mfa": true
+        },
+        {
+          "name": "Backup platform (SaaS)",
+          "model": "SaaS",
+          "admin_mfa": false,
+          "user_mfa": false
+        }
+      ]
+    },
+    "accounts": {
+      "users": 12,
+      "administrators": 12,
+      "third_party_accounts": 36
+    }
+  },
+  "controls": {
+    "firewalls": {
+      "status": "met"
+    },
+    "secure-configuration": {
+      "status": "partial",
+      "findings": [
+        "Jump host baseline exists but is not exported as evidence."
+      ]
+    },
+    "security-update-management": {
+      "status": "met"
+    },
+    "user-access-control": {
+      "status": "not-met",
+      "findings": [
+        "Backup platform admin console has no multi-factor authentication.",
+        "Technician accounts in client tenants are shared per client, not per person."
+      ]
+    },
+    "malware-protection": {
+      "status": "unknown"
+    }
+  },
+  "synthetic": true,
+  "delivers_to": [
+    "client-dental/practice",
+    "client-charity/office",
+    "client-architects/office"
+  ]
+}

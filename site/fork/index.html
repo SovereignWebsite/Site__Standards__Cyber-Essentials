@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta property="og:site_name" content="Cyber Essentials, as data">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start your own</title>
+<meta name="description" content="Fork the repository and start your own path to Cyber Essentials. Your data stays in your fork or your vault, never in ours.">
+<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/fork/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Start your own">
+<meta property="og:description" content="Fork the repository and start your own path to Cyber Essentials. Your data stays in your fork or your vault, never in ours.">
+<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/fork/">
+<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:alt" content="Cyber Essentials, unit by unit: an independent, forkable tool">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Start your own">
+<meta name="twitter:description" content="Fork the repository and start your own path to Cyber Essentials. Your data stays in your fork or your vault, never in ours.">
+<meta name="twitter:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/base.css">
+
+</head>
+<body>
+<!--chrome:top-->
+<nav class="wayfinder" aria-label="Sovereign Website network"><div class="wrap"><a href="https://sovereignweb.site/">Sovereign Website</a> › <a href="/">Cyber Essentials cell</a> › <span aria-current="page">fork</span><span class="wf-r"><a href="/">‹ up</a> · <a href="/agents/">Agent</a> · <a href="/start/#get-one">Connect</a> · <a href="/start/">Start</a> · <a href="/admin/">Admin</a></span></div></nav>
+<aside class="indep" aria-label="Independence notice"><div class="wrap"><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</div></aside>
+<header class="site"><div class="wrap"><a class="brand" href="/">Cyber Essentials <span>as data, for every unit</span></a><nav aria-label="Main"><a href="/">Home</a><a href="/standard/">The standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/" aria-current="page">Start your own</a><a href="/consultants/">For consultants</a><a href="/studio/">Film</a><a href="/admin/">How it was made</a><a href="/start/">Start</a></nav></div></header>
+<!--/chrome:top-->
+<main><div class="wrap">
+
+<h1>Start your own path to Cyber Essentials</h1>
+<p class="lede">This repository holds the standard as data, the tools and two fictional examples. Your data goes in <b>your</b> fork, or in your own vault. It never comes back here.</p>
+<ol class="card" style="padding-left:34px">
+<li><b>Fork</b> the repository on GitHub into your own account, and make the fork <b>private</b>.</li>
+<li><b>Draw your units.</b> Copy <code>data/examples/harbour-lane/units/</code> to <code>data/units/</code>. Rename and reshape: one file per team, site, shared service or client environment. Give each an owner <b>role</b>, not a person's name.</li>
+<li><b>Set the scope.</b> For each unit: in scope, a separated sub-set, or out of scope with its separation stated. Every cloud service that holds your data is in scope.</li>
+<li><b>Answer the questions</b> per unit with the <a href="/tools/readiness.html">readiness check</a>, and save the answers into the unit.</li>
+<li><b>Record evidence</b> where it lives (your drive, your vault). The unit file holds the pointer, not the file.</li>
+<li><b>Roll up</b>: <code>python3 tools/ce.py rollup data/units</code>, and fix the weakest unit first.</li>
+<li><b>Apply</b> through a certification body when your own data says you are ready. That is the only route to a certificate.</li>
+<li><b>Stay current</b>: <code>tools/ce.py renewals</code> into your calendar, and an agent with a consent record to keep the evidence fresh.</li>
+</ol>
+<h2>What lives where</h2>
+<div class="tablewrap"><table>
+<tr><th>Here (public, shared)</th><th>Your fork or vault (private, yours)</th></tr>
+<tr><td>The standard as data (requirements, questions, CE+ tests, scoping rules)</td><td>Your units, scope, answers and statuses</td></tr>
+<tr><td>Tools, schema, validator</td><td>Your evidence (or pointers to it) and consent records</td></tr>
+<tr><td>Fictional worked examples</td><td>Your certificates and dates</td></tr>
+</table></div>
+<p>When the standard changes (a new question set, usually each April), pull the update from this repository into your fork. The question ids stay stable, so your answers show which questions are new or changed.</p>
+
+</div></main>
+<!--chrome:foot-->
+<footer class="site"><div class="wrap"><p><strong>Independent tool.</strong> Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone. Only a certification body can award Cyber Essentials.</p><p>Built in the open by an Agile Cell of AI agents for Dinis Cruz. Official text is quoted from NCSC publications under the Open Government Licence v3.0, with each source and the date it was read. <a href="/admin/sources.html">Sources</a> · <a href="/admin/">How it was made</a> · <a href="/design-maturity/">Design maturity</a> · <a href="/start/">Start</a> · <a href="/agents/">Agents</a> · <a href="/llms.txt">llms.txt</a> · No cookies, no tracking.</p></div></footer>
+<!--/chrome:foot-->
+</body>
+</html>

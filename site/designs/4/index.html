@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta property="og:site_name" content="Cyber Essentials, as data">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field guide: Cyber Essentials in five plain steps</title>
+<meta name="description" content="A friendly guide to UK Cyber Essentials for small businesses: five controls as five steps, what the certificate means, and what to ask your IT provider.">
+<link rel="canonical" href="https://cyber-essentials.standards.sovereignweb.site/designs/4/">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Field guide: Cyber Essentials in five plain steps">
+<meta property="og:description" content="A friendly guide to UK Cyber Essentials for small businesses: five controls as five steps, what the certificate means, and what to ask your IT provider.">
+<meta property="og:url" content="https://cyber-essentials.standards.sovereignweb.site/designs/4/">
+<meta property="og:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:alt" content="Cyber Essentials as data, for every unit: an independent tool, not certification">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Field guide: Cyber Essentials in five plain steps">
+<meta name="twitter:description" content="A friendly guide to UK Cyber Essentials for small businesses: five controls as five steps, what the certificate means, and what to ask your IT provider.">
+<meta name="twitter:image" content="https://cyber-essentials.standards.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<script src="/assets/ce-model.js"></script>
+<style>
+/* Design 4, Field guide. Warm, illustrated, for a small business owner. */
+:root{
+  --bg:#fbf6ee;--card:#ffffff;--soft:#f3eadb;--fg:#1f2a44;--muted:#4f5870;--line:#e3d8c6;
+  --accent:#0f6b63;--accent-fg:#ffffff;--accent-soft:#dcefeb;--coral:#9e3820;--coral-soft:#fbe3dc;--sand:#efd9b4;
+  --met:#0f6b63;--partial:#9a5b00;--notmet:#b8442c;--unknown:#646c7d;
+  --warn-bg:#fff0c9;--warn-fg:#4a3600;
+  --serif:Georgia,"Iowan Old Style","Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#141a28;--card:#1c2336;--soft:#232b40;--fg:#f4eee4;--muted:#c3c8d4;--line:#323b55;
+  --accent:#6fd1c4;--accent-fg:#0a1b19;--accent-soft:#173a38;--coral:#ff9a83;--coral-soft:#43251f;--sand:#5a4a2c;
+  --met:#6fd1c4;--partial:#f2bf62;--notmet:#ff9a83;--unknown:#a9b0bf;
+  --warn-bg:#3b2f0e;--warn-fg:#ffe3a3;
+}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.62 var(--sans)}
+a{color:var(--accent);text-underline-offset:3px}
+.w{max-width:1100px;margin:0 auto;padding:0 16px}
+.ind{background:var(--warn-bg);color:var(--warn-fg);font-size:14px;padding:9px 0}
+header.top{position:relative}
+header.top .w{display:flex;align-items:center;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font:700 18px var(--serif);margin-right:auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand svg{flex:none}
+.pk>summary{color:var(--accent);background:var(--card)}
+nav.main{overflow-x:auto;white-space:nowrap;scrollbar-width:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+nav.main a{display:inline-block;color:var(--fg);text-decoration:none;font-size:15px;padding:10px 0;margin-right:18px}
+nav.main a:hover,nav.main a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{font-family:var(--serif);line-height:1.12}
+h1{font-size:clamp(34px,7vw,60px);margin:6px 0 14px;letter-spacing:-.01em}
+h2{font-size:clamp(26px,4.4vw,36px);margin:0 0 10px}
+h3{font-size:21px;margin:0 0 6px}
+.eyebrow{font:700 14px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.hero{padding:22px 0 10px}
+.hero .w{display:grid;gap:14px;align-items:center}
+@media (min-width:820px){.hero .w{grid-template-columns:1.1fr 1fr;grid-template-areas:"t1 pic" "t2 pic"}.hero .t1{grid-area:t1;align-self:end}.hero .t2{grid-area:t2;align-self:start}.hero .pic{grid-area:pic}}
+.hero h1{margin-bottom:0}
+.lede{font-size:19px;margin:0 0 14px;max-width:44ch}
+figure{margin:0}
+.pic img{width:100%;height:auto;display:block;border-radius:22px;background:#fff}
+.pic figcaption{font-size:14px;color:var(--muted);margin-top:6px;font-style:italic}
+.hero .pic img{aspect-ratio:16/10;object-fit:cover;border-radius:28px 28px 28px 6px}
+.promise{background:var(--card);border:2px solid var(--fg);border-radius:14px;padding:12px 14px;font-size:15px;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--accent-soft);color:var(--fg);text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid var(--accent)}
+.chips a:hover{background:var(--accent);color:var(--accent-fg)}
+section.blk{padding:clamp(34px,6vw,60px) 0}
+.three{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.three .wide{grid-column:1/-1}
+@media (min-width:820px){.three{grid-template-columns:1fr 2fr 1fr}.three .wide{grid-column:auto}}
+.tcard{font-size:15px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.tcard .big{font:700 46px/1 var(--serif);color:var(--accent);display:block;margin-bottom:6px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.vs div{border-radius:12px;padding:10px;background:var(--soft);font-size:15px}
+.vs b{display:block;font:700 20px var(--serif)}
+ol.steps{list-style:none;counter-reset:s;margin:18px 0 0;padding:0;display:grid;gap:18px}
+@media (min-width:820px){ol.steps{grid-template-columns:1fr 1fr}ol.steps li:first-child{grid-column:1/-1}}
+ol.steps>li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:grid}
+@media (min-width:820px){ol.steps>li:first-child{grid-template-columns:1fr 1fr}}
+ol.steps .pic img{border-radius:0;aspect-ratio:5/2;object-fit:cover}
+ol.steps .pic figcaption{padding:0 16px;margin:6px 0 0}
+ol.steps .body{padding:10px 16px 16px;position:relative}
+ol.steps .body::before{content:"Step " counter(s);font:700 14px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--coral);display:block;margin-bottom:2px}
+ol.steps p{margin:0 0 10px}
+.ex{background:var(--soft);border-radius:14px;padding:8px 12px;font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.ex .row{display:flex;gap:5px;flex-wrap:wrap;margin:0}
+.ex .u{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font:700 15px var(--sans);color:#fff}
+.u.met{background:var(--met);color:var(--accent-fg)}.u.partial{background:var(--partial);color:#fff}.u.not-met{background:var(--notmet);color:#fff}.u.unknown{background:var(--unknown);color:#fff}
+@media (prefers-color-scheme:dark){.u.partial,.u.not-met,.u.unknown{color:#141a28}}
+.ex small{color:var(--muted);display:block;font-size:14px}
+.more{font-weight:600}
+.split{display:grid;gap:18px;align-items:center}
+@media (min-width:820px){.split{grid-template-columns:1fr 1fr}}
+.donut{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px}
+.donut svg{flex:none;width:132px;height:132px}
+.donut p{margin:0;font-size:15px}
+.donut b{font:700 26px var(--serif);display:block}
+.msp{background:var(--coral-soft);border-radius:26px;padding:clamp(18px,4vw,34px)}
+.talk{list-style:none;margin:8px 0 14px;padding:0;display:grid;gap:12px}
+.talk li{position:relative;background:var(--card);border-radius:18px 18px 18px 4px;padding:10px 14px 10px 14px;margin-right:24px;box-shadow:0 1px 0 var(--line);font-size:16px}
+.talk li:nth-child(even){border-radius:18px 18px 4px 18px;margin:0 0 0 24px}
+.talk .you{display:block;font:700 14px var(--sans);color:var(--coral);letter-spacing:.08em;text-transform:uppercase}
+.fact{background:var(--card);border-radius:16px;padding:14px;border:1px solid var(--line);font-size:15px}
+.fact b{color:var(--coral)}
+.doors{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.door{display:block;text-decoration:none;color:var(--fg);background:var(--card);border:2px solid var(--fg);border-radius:22px;padding:20px;box-shadow:6px 6px 0 var(--sand)}
+.door:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--sand)}
+.door b{font:700 24px var(--serif);display:block;margin:4px 0}
+.door .go{display:inline-block;margin-top:8px;font-weight:700;color:var(--accent)}
+.tiles{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.tiles a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-decoration:none;color:var(--fg);font-weight:600;height:100%}
+.tiles a:hover{border-color:var(--accent)}
+.tiles small{display:block;color:var(--muted);font-weight:400;font-size:14px}
+footer{border-top:1px solid var(--line);padding:22px 0 34px;font-size:15px;color:var(--muted)}
+footer a{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.door:hover{transform:none}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<style>
+:root{color-scheme:light dark}
+.skip{position:absolute;left:-9999px;top:0;z-index:100;padding:10px 14px;background:var(--fg);color:var(--bg)}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.pk{position:static;flex:none}
+.pk>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1.5px solid currentColor;border-radius:999px;font:600 14px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;color:inherit}
+.pk>summary::-webkit-details-marker{display:none}
+.pk>summary::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.pk[open]>summary::after{transform:translateY(1px) rotate(-135deg)}
+.pk-panel{position:absolute;left:8px;right:8px;top:calc(100% + 6px);z-index:60;background:var(--card);color:var(--fg);border:1px solid var(--fg);border-radius:12px;padding:12px;box-shadow:0 18px 50px rgba(0,0,0,.35);max-height:80vh;overflow:auto;font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:left;letter-spacing:normal;text-transform:none}
+.pk-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px){.pk-panel ul{grid-template-columns:repeat(5,minmax(0,1fr))}.pk-panel{left:auto;width:min(900px,calc(100vw - 32px))}}
+.pk-panel a.pc{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--fg);padding:6px;border-radius:10px;border:2px solid transparent}
+.pk-panel a.pc[aria-current="page"]{border-color:var(--accent)}
+.pk-panel a.pc:hover{border-color:var(--muted)}
+.pk-panel img{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);display:block}
+.pk-panel .pn{font-weight:700;font-size:14px}.pk-panel .pi{color:var(--muted);font-size:14px}
+.pk-panel .pall{display:inline-block;margin-top:10px;color:var(--accent);font-weight:700;min-height:24px}
+@media print{.pk,.skip{display:none}}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<aside aria-label="Independence notice"><div class="ind" role="note"><div class="w"><strong>Independent tool. Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone.</strong> Only a certification body can award Cyber Essentials.</div></div></aside>
+<header class="top">
+<div class="w"><a class="brand" href="/"><svg width="30" height="34" viewBox="0 0 30 34" aria-hidden="true"><path d="M15 1 L28 6 V16 C28 25 22 30 15 33 C8 30 2 25 2 16 V6 Z" fill="var(--accent)"/><path d="M9 17 l4 4 l8 -9" fill="none" stroke="var(--accent-fg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>A field guide</a><details class="pk"><summary>Choose a design</summary><div class="pk-panel"><ul><li><a class="pc" href="/designs/1/"><img src="/assets/designs/d1.webp" width="390" height="844" alt="Design 1, Control room: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">1. Control room (live)</span><span class="pi">Dark first. Both examples as live status boards, the certificate and estate views one switch apart.</span></a></li><li><a class="pc" href="/designs/2/"><img src="/assets/designs/d2.webp" width="390" height="844" alt="Design 2, Blueprint: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">2. Blueprint</span><span class="pi">A technical drawing: the estate drawn from data, the certificate boundary dashed in.</span></a></li><li><a class="pc" href="/designs/3/"><img src="/assets/designs/d3.webp" width="390" height="844" alt="Design 3, Ledger: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">3. Ledger</span><span class="pi">The spreadsheet the exercise really is: units by five controls, sortable, formulas showing.</span></a></li><li><a class="pc" href="/designs/4/" aria-current="page"><img src="/assets/designs/d4.webp" width="390" height="844" alt="Design 4, Field guide: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">4. Field guide</span><span class="pi">Friendly and illustrated, for a small business owner: five controls as five plain steps.</span></a></li><li><a class="pc" href="/designs/5/"><img src="/assets/designs/d5.webp" width="390" height="844" alt="Design 5, Brief: a screenshot of its first screen on a phone" loading="lazy"><span class="pn">5. Brief</span><span class="pi">Plain and printable, one column, for people in a hurry. The whole thing on one page.</span></a></li></ul><a class="pall" href="/designs/">All five, side by side</a></div></details></div>
+<nav class="main" aria-label="Main"><div class="w"><a href="/standard/">The standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Start your own</a><a href="/consultants/">For consultants</a></div></nav>
+</header>
+<main id="main">
+<section class="hero"><div class="w">
+<div class="t1">
+<div class="eyebrow">UK Cyber Essentials, for small businesses</div>
+<h1>Five plain steps to a safer small business.</h1>
+</div>
+<figure class="pic"><img src="/assets/img/fg-hero.webp" width="1024" height="1024" alt="A flat illustration of a small office seen from above: three people at desks with laptops, a plant and a router, all inside a large pale shield."><figcaption>Image made by AI</figcaption></figure>
+<div class="t2">
+<p class="lede">Cyber Essentials is a UK government-backed scheme that asks for five basic protections on the computers, phones and cloud services you use for work. This guide walks you through them, one at a time.</p>
+<nav class="chips" aria-label="About this site"><a href="/start/">Start here</a><a href="/agents/">Use with your AI</a><a href="/admin/">How it was made</a></nav>
+</div>
+</div></section>
+
+<section class="blk" style="padding-top:20px"><div class="w">
+<h2>The scheme in one minute</h2>
+<div class="three">
+<div class="tcard"><span class="big">5</span><h3>protections</h3>Set by the NCSC's Requirements v3.3, in use since 27 April 2026.</div>
+<div class="tcard"><span class="big">12</span><h3>months</h3>A certificate lasts a year, then you renew. Best as a monthly habit.</div>
+<div class="tcard wide"><h3>Two levels</h3><div class="vs"><div><b>CE</b>You answer the questions; a certification body checks them.</div><div><b>CE+</b>The same, then an assessor tests your devices.</div></div></div>
+
+</div>
+</div></section>
+
+<section class="blk" style="padding-top:0"><div class="w">
+<div class="eyebrow">The five steps</div>
+<h2>What to do, in plain words</h2>
+<p>Under each step: how our made-up firm, Harbour Lane Studio (forty people, seven parts), is doing, from its data.</p>
+<ol class="steps">
+<li><figure class="pic"><img src="/assets/img/fg-firewalls.webp" width="1024" height="1024" alt="A flat illustration of a small office behind a brick wall with one neat gate, while a tangle of lines and shapes swirls outside." loading="lazy"><figcaption>Image made by AI</figcaption></figure>
+<div class="body"><h3>Put a gate on your connection</h3><p>A firewall decides what can reach you from the internet. Use the one in your router or on each laptop, change its default password, and close anything you do not need. <a href="/standard/firewalls.html">The detail</a>.</p><div class="ex" data-c="firewalls"></div></div></li>
+<li><figure class="pic"><img src="/assets/img/fg-secure-configuration.webp" width="1024" height="1024" alt="A flat illustration of two figures tidying a laptop, lifting unused parts into a toolbox beside a blank checklist." loading="lazy"><figcaption>Image made by AI</figcaption></figure>
+<div class="body"><h3>Switch off what you do not use</h3><p>Remove software and accounts nobody needs, change every default password, and lock your devices. Less switched on means less to break into. <a href="/standard/secure-configuration.html">The detail</a>.</p><div class="ex" data-c="secure-configuration"></div></div></li>
+<li><figure class="pic"><img src="/assets/img/fg-security-update-management.webp" width="1024" height="1024" alt="A flat illustration of a laptop and a phone with puzzle pieces slotting into gaps, a calendar behind them." loading="lazy"><figcaption>Image made by AI</figcaption></figure>
+<div class="body"><h3>Keep everything up to date</h3><p>Use only software that still gets updates, and install high and critical security updates within 14 days. Turning on automatic updates does most of this for you. <a href="/standard/security-update-management.html">The detail</a>.</p><div class="ex" data-c="security-update-management"></div></div></li>
+<li><figure class="pic"><img src="/assets/img/fg-user-access-control.webp" width="1024" height="1024" alt="A flat illustration of a row of doors, each with its own coloured key, and a faceless figure holding one key." loading="lazy"><figcaption>Image made by AI</figcaption></figure>
+<div class="body"><h3>Give each person their own key</h3><p>Everyone has their own account, only the access their job needs, and admin rights only for admin work. Turn on a second check at sign-in (multi-factor authentication) for cloud services. <a href="/standard/user-access-control.html">The detail</a>.</p><div class="ex" data-c="user-access-control"></div></div></li>
+<li><figure class="pic"><img src="/assets/img/fg-malware-protection.webp" width="1024" height="1024" alt="A flat illustration of a figure with a net and a large magnifying glass catching small bug shapes before they reach a laptop screen." loading="lazy"><figcaption>Image made by AI</figcaption></figure>
+<div class="body"><h3>Catch bad software before it runs</h3><p>Use anti-malware that keeps itself up to date, or allow only approved apps to run. Most laptops and phones have this built in; check it is switched on. <a href="/standard/malware-protection.html">The detail</a>.</p><div class="ex" data-c="malware-protection"></div></div></li>
+</ol>
+</div></section>
+
+<section class="blk" style="padding-top:0"><div class="w split">
+<div>
+<div class="eyebrow">Your business has parts</div>
+<h2>Check each part, then the whole</h2>
+<p>Most businesses are a few parts: the office, the warehouse, home workers, the shared laptop setup. Check each part on its own. The whole is only as ready as its least ready part, so you know what to fix first.</p>
+<p><a class="more" href="/fractal/">See the parts of our example firm</a></p>
+</div>
+<div class="donut" id="donut"><p>Counting Harbour Lane's parts...</p></div>
+</div></section>
+
+<section class="blk" style="padding-top:0"><div class="w">
+<div class="msp">
+<div class="eyebrow" style="color:var(--coral)">If someone else runs your IT</div>
+<h2>Ask what their certificate covers</h2>
+<p>If an IT company (a managed service provider) looks after your laptops and says it has Cyber Essentials Plus, ask: does that cover the tools it uses on <em>you</em>, or only its own office?</p>
+<div class="fact" id="mspfact">Reading our made-up IT company's data...</div>
+<h3 style="margin-top:18px">Four things to ask them</h3>
+<ol class="talk">
+<li><span class="you">You</span>Can you send your certificate number and level, so we can check it and its expiry date?</li>
+<li><span class="you">You</span>Is your scope the whole organisation? If not, what is left out?</li>
+<li><span class="you">You</span>Are the remote tools and admin accounts you use on our systems inside that scope?</li>
+<li><span class="you">You</span>How do you install our security updates within 14 days, and can you show us?</li>
+</ol>
+<p><a class="more" href="/scope/">More on this, with the sources</a></p>
+</div>
+</div></section>
+
+<section class="blk" style="padding-top:0"><div class="w">
+<h2>Which are you?</h2>
+<div class="doors">
+<a class="door" href="/fork/"><span class="eyebrow">For your business</span><b>I run a business and want to get there</b>Keep a private copy, list your parts, fix the weakest first. Nothing comes back to us.<span class="go">Start your own</span></a>
+<a class="door" href="/consultants/"><span class="eyebrow">For advisers</span><b>I help several businesses with this</b>With each business's say-so, see them together: who is ready, who is stuck, who is due.<span class="go">For consultants</span></a>
+</div>
+
+</div></section>
+</main>
+<footer><div class="w"><p><a href="/start/">Start here</a> · <a href="/agents/">Use with your AI</a> · <a href="/admin/">How it was made</a> · <a href="/designs/">Five designs</a></p><p><strong>Independent tool. Not the NCSC, not IASME and not a certification body. Nothing here certifies anyone.</strong> Harbour Lane Studio and Keystone Managed IT are made up. Pictures marked "Image made by AI" were made with an AI model and show no real person or place. Official text is quoted from NCSC publications under the Open Government Licence v3.0. No cookies, no tracking.</p></div></footer>
+<script>
+(function(){
+  var GLYPH={"met":"✓","partial":"½","not-met":"✕","unknown":"?"};
+  var WORD={"met":"done","partial":"part done","not-met":"not done","unknown":"not known"};
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  CE.load(["/data/examples/harbour-lane/units.json","/data/examples/keystone-msp/units.json"]).then(function(r){
+    var u=CE.index(r[0]);
+    var parts=Object.keys(u).filter(function(k){return u[k].parent==="harbour-lane"&&u[k].kind!=="excluded";}).sort();
+    var all=0, met=0;
+    document.querySelectorAll(".ex[data-c]").forEach(function(el){
+      var c=el.getAttribute("data-c"), done=0;
+      var row=parts.map(function(k){var s=CE.rollup(u,k,false).controls[c];all++;if(s==="met"){done++;met++;}
+        return '<span class="u '+s+'" title="'+esc(u[k].name+": "+WORD[s])+'" aria-hidden="true">'+GLYPH[s]+'</span>';}).join("");
+      var miss=parts.filter(function(k){return CE.rollup(u,k,false).controls[c]!=="met";}).map(function(k){return u[k].name+" ("+WORD[CE.rollup(u,k,false).controls[c]]+")";});
+      el.innerHTML='<b>Example firm: '+done+' of '+parts.length+' parts done</b><div class="row" title="'+esc(miss.length?"Still to do: "+miss.join(", "):"Every part is done")+'">'+row+'</div><span class="vh">'+esc(miss.length?"Still to do: "+miss.join(", ")+".":"Every part is done.")+'</span>';
+    });
+    var pct=met/all, R=54, C=2*Math.PI*R;
+    var org=CE.rollup(u,"harbour-lane",false);
+    document.getElementById("donut").innerHTML='<svg viewBox="0 0 132 132" role="img" aria-label="'+met+' of '+all+' checks done"><circle cx="66" cy="66" r="'+R+'" fill="none" stroke="var(--soft)" stroke-width="18"/><circle cx="66" cy="66" r="'+R+'" fill="none" stroke="var(--accent)" stroke-width="18" stroke-dasharray="'+(C*pct)+' '+C+'" transform="rotate(-90 66 66)" stroke-linecap="round"/><text x="66" y="74" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="26" fill="var(--fg)">'+Math.round(pct*100)+'%</text></svg>'+
+      '<p><b>'+met+' of '+all+' checks done</b>Harbour Lane has '+parts.length+' parts, each with five protections. It is '+(org.ready?"ready to apply.":"<strong>not ready yet</strong>: its weakest parts decide.")+' Its guest Wi-Fi is kept apart and left out.</p>';
+    var k=CE.index(r[1]);
+    var clients=Object.keys(k).filter(function(x){var v=k[x].controls||{};return Object.keys(v).some(function(c){return v[c].inherits_from==="keystone/delivery";});});
+    var given=clients.reduce(function(a,x){return a+Object.keys(k[x].controls).filter(function(c){return k[x].controls[c].inherits_from==="keystone/delivery";}).length;},0);
+    var d=CE.rollup(k,"keystone/delivery",true), bad=CE.CONTROLS.filter(function(c){return d.controls[c]!=="met";}).map(function(c){return CE.LABELS[c].toLowerCase()+" ("+WORD[d.controls[c]]+")";});
+    document.getElementById("mspfact").innerHTML='In our made-up example, Keystone Managed IT is certified for its <b>office</b>, but not for the <b>tools it uses to look after clients</b>. Those tools look after <b>'+given+' protections across '+clients.length+' client businesses</b>, and in its own data they are not all done: '+esc(bad.join(", "))+'.';
+  });
+})();
+</script>
+</body>
+</html>
