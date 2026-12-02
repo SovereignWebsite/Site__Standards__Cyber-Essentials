@@ -5,7 +5,21 @@
 #                whose container must be position:relative)
 #   {{NOTICE}}   the independence sentence
 #   {{SKIP}}     the skip link
-import html, os
+import html, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools'))
+from sourceline import HTML as SOURCES_LINE
+
+
+def with_sources(doc):
+    """Every design names where its facts come from, and when they were read."""
+    if 'sources-line' in doc:
+        return doc
+    if '</div></footer>' in doc:
+        return doc.replace('</div></footer>', SOURCES_LINE + '</div></footer>', 1)
+    if '</footer>' in doc:
+        return doc.replace('</footer>', SOURCES_LINE + '</footer>', 1)
+    return doc.replace('</main>', '<div class="note">' + SOURCES_LINE + '</div></main>', 1)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "..", "site")
 BASE = "https://cyber-essentials.standards.sovereignweb.site"
@@ -108,7 +122,7 @@ def build(n, path, out):
     rest = rest.replace("{{CHOOSER}}", chooser(n)).replace("{{NOTICE}}", NOTICE).replace("{{SKIP}}", SKIP)
     doc = head(title, desc, path) + style + "<style>" + CHOOSER_CSS + "</style>\n</head>\n" + rest
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    open(out, "w").write(doc)
+    open(out, "w").write(with_sources(doc))
 
 
 for n in range(1, 6):
@@ -155,5 +169,5 @@ footer a{color:var(--muted)}
 </body>
 </html>
 """
-open(os.path.join(SITE, "designs/index.html"), "w").write(side)
+open(os.path.join(SITE, "designs/index.html"), "w").write(with_sources(side))
 print("built")

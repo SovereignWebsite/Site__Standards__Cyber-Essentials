@@ -115,7 +115,8 @@ CSS = """<style>
 </style>"""
 
 INST = REQ["instrument"]
-CITE = (f'<p class="src">Quoted from <b>{E(INST["title"])}</b> (NCSC), version {E(INST["version"])}, effective from '
+_SRC0 = REQ["sources"][0]
+CITE = (f'<p class="src">Quoted from <b><a href="{E(_SRC0["url"])}">{E(INST["title"])}</a></b> (NCSC), version {E(INST["version"])}, effective from '
         f'{E(INST["effective_from"])}. Read on 2026-12-01. Crown copyright, reused under the '
         '<a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. '
         'This page is an independent projection of that text, not an NCSC publication.</p>')

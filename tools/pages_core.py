@@ -399,8 +399,10 @@ write("start/index.html", "Start here",
 </div>
 <h2>For the owner of this site</h2>
 <p>The repository is <a href="{REPO}">{REPO.replace('https://', '')}</a>. Connect your GitHub, open it with your own Claude, and ask for a change: the agents follow <code>CLAUDE.md</code> in the repository. Everything on the site is generated from <code>data/</code> by <code>tools/build.py</code>; <code>bash tools/check.sh</code> runs every check before a push.</p>
-<h2 id="get-one">Give guidance or feedback</h2>
-<p>The shared, signed guidance box (b.feedback's component, used across the Sovereign Website sites) will sit here when it lands. Until then, open an issue on the repository, or tell the keeper agent in its session (linked on <a href="/agents/">Agents</a>). Guidance is the record: the keeper links each change back to it.</p>
+<h2 id="get-one">Give feedback</h2>
+<p>Found something wrong, unclear or missing? Tell us, and the keeper agent will fix it and link the change back to your note.</p>
+<p><a class="btn" href="https://github.com/SovereignWebsite/Site__Standards__Cyber-Essentials/issues/new?title=Feedback%3A%20&amp;body=Which%20page%3A%0A%0AWhat%20is%20wrong%2C%20missing%20or%20unclear%3A%0A%0ASource%20%28if%20you%20have%20one%29%3A%0A%0A%28Please%20do%20not%20include%20personal%20details%20or%20anything%20about%20your%20own%20organisation%27s%20systems.%29">Send feedback on GitHub</a></p>
+<p class="src">Before you press it: the button opens GitHub, a separate website. You need a GitHub account, and what you write there is public. Nothing is sent until you submit it on GitHub. Please leave out personal details and anything about your own organisation's systems. A built-in feedback box (shared across the Sovereign Website sites) will replace this when it is ready.</p>
 """)
 
 write("agents/index.html", "Agents",

@@ -100,3 +100,4 @@ a.card { text-decoration: none; color: var(--fg); display: block; }
 a.card h3 { color: var(--accent); }
 
 .card h2.ch { font-size: 18px; margin: 4px 0; color: var(--accent); }
+.sources-line { font-size: 13px; color: var(--muted); }

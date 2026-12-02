@@ -16,6 +16,7 @@ import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
 SITE = ROOT / "site"
 HOST = "https://cyber-essentials.standards.sovereignweb.site"
 
@@ -59,12 +60,13 @@ def top(rel):
 
 
 def foot():
+    from sourceline import HTML as SRC
     return ('<!--chrome:foot-->\n<footer class="site"><div class="wrap">'
-            f'<p>{INDEP}</p>'
+            f'<p>{INDEP}</p>' + SRC +
             '<p>Built in the open by an Agile Cell of AI agents for Dinis Cruz. '
             'Official text is quoted from NCSC publications under the Open Government Licence v3.0, with each source and the date it was read. '
             '<a href="/admin/sources.html">Sources</a> · <a href="/admin/">How it was made</a> · '
-            '<a href="/design-maturity/">Design maturity</a> · <a href="/start/">Start</a> · <a href="/agents/">Agents</a> · <a href="/llms.txt">llms.txt</a> · No cookies, no tracking.</p>'
+            '<a href="/design-maturity/">Design maturity</a> · <a href="/start/#get-one">Feedback</a> · <a href="/start/">Start</a> · <a href="/agents/">Agents</a> · <a href="/llms.txt">llms.txt</a> · No cookies, no tracking.</p>'
             '</div></footer>\n<!--/chrome:foot-->')
 
 
