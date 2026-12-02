@@ -27,14 +27,15 @@ a{color:var(--accent)}
 .file small{display:block;color:var(--muted);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .file span{min-width:0}
 .pk>summary{border-radius:6px!important;color:var(--accent)}
-.menu{display:flex;gap:0;overflow-x:auto;white-space:nowrap;border-bottom:1px solid var(--line);background:var(--card);padding:0 8px;scrollbar-width:none}
+.menu{display:flex;gap:0;overflow-x:auto;white-space:nowrap;border-bottom:1px solid var(--line);background:var(--card);padding:0 8px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent)}
+.menu::after,.tabs::after{content:"";flex:none;width:36px}
 .menu a{color:var(--fg);text-decoration:none;font-size:14px;padding:10px 10px;display:inline-block}
 .menu a:hover,.menu a:focus-visible{background:var(--sel-bg);text-decoration:underline}
 .fx{display:flex;align-items:stretch;border-bottom:1px solid var(--line);background:var(--card);font:14px var(--mono)}
 .fx .ref{flex:none;width:76px;border-right:1px solid var(--line);padding:8px;color:var(--fg);font-weight:700;text-align:center}
 .fx .f{flex:none;padding:8px 10px;color:var(--muted);font-style:italic;border-right:1px solid var(--line)}
 .fx output{flex:1;padding:8px 10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;color:var(--fg)}
-.tabs{display:flex;gap:2px;overflow-x:auto;background:var(--hdr);border-bottom:1px solid var(--line);padding:4px 8px 0;scrollbar-width:none}
+.tabs{display:flex;gap:2px;overflow-x:auto;background:var(--hdr);border-bottom:1px solid var(--line);padding:4px 8px 0;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent)}
 .tabs a{font-size:14px;padding:8px 14px;border:1px solid var(--line);border-bottom:0;border-radius:6px 6px 0 0;background:var(--bg);color:var(--fg);text-decoration:none;white-space:nowrap}
 .tabs a.on{background:var(--sheet);font-weight:700;color:var(--accent);box-shadow:inset 0 3px 0 var(--accent)}
 .sheet{padding:0 0 18px;scroll-margin-top:10px}
@@ -85,6 +86,7 @@ select.dv{font:600 14px var(--mono);color:var(--fg);background:var(--card);borde
 .which .doors{margin:0;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .which .door{padding:10px 12px}
 .which .door b{font-size:18px;margin:0}
+.which .door .nx{display:block;font-size:14px;line-height:1.4;color:var(--muted);margin-top:2px}
 .scroll:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
 .wbh{font:600 14px var(--mono);margin:18px 16px 8px;color:var(--hdr-fg)}
 .wb{list-style:none;margin:0 16px;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
@@ -118,8 +120,8 @@ footer a{color:var(--muted)}
 </tbody></table></div>
 <section class="which" aria-labelledby="which-h"><h2 id="which-h">Which are you?</h2>
 <div class="doors">
-<a class="door" href="/fork/"><code>Own organisation</code><b>We are doing it ourselves</b></a>
-<a class="door" href="/consultants/"><code>Many organisations</code><b>I help many organisations</b></a>
+<a class="door" href="/fork/"><code>Own organisation</code><b>We are doing it ourselves</b><span class="nx">Next: a short guide to keeping your own private copy and drawing your units.</span></a>
+<a class="door" href="/consultants/"><code>Many organisations</code><b>I help many organisations</b><span class="nx">Next: how to see many clients side by side, with their consent.</span></a>
 </div></section>
 <div class="scroll" tabindex="0" role="region" aria-label="Summary sheet, rows 2 to 6"><table class="g" id="g-sum2">
 <thead><tr><th class="rn" aria-hidden="true"></th><th>A</th><th>B</th></tr></thead>

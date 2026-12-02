@@ -24,7 +24,8 @@ header.top .w{display:flex;align-items:center;gap:12px;min-height:64px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font:700 18px var(--serif);margin-right:auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brand svg{flex:none}
 .pk>summary{color:var(--accent);background:var(--card)}
-nav.main{overflow-x:auto;white-space:nowrap;scrollbar-width:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+nav.main{overflow-x:auto;white-space:nowrap;scrollbar-width:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line);-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent)}
+nav.main .w{padding-right:52px}
 nav.main a{display:inline-block;color:var(--fg);text-decoration:none;font-size:15px;padding:10px 0;margin-right:18px}
 nav.main a:hover,nav.main a:focus-visible{color:var(--accent);text-decoration:underline}
 h1,h2,h3{font-family:var(--serif);line-height:1.12}
@@ -42,10 +43,12 @@ h3{font-size:21px;margin:0 0 6px}
 .which .door{padding:10px 14px;border-radius:16px;box-shadow:4px 4px 0 var(--sand)}
 .which .door b{font-size:20px;margin:0}
 .which .door .eyebrow{font-size:14px}
+.which .door .nx{display:block;font-size:14px;line-height:1.4;color:var(--muted);margin-top:2px}
 .lede{font-size:19px;margin:0 0 14px;max-width:44ch}
 figure{margin:0}
 .pic img{width:100%;height:auto;display:block;border-radius:22px;background:#fff}
 .pic figcaption{font-size:14px;color:var(--muted);margin-top:6px;font-style:italic}
+.pic figcaption .deco{font-style:normal;display:block}
 .hero .pic img{aspect-ratio:16/10;object-fit:cover;border-radius:28px 28px 28px 6px}
 .promise{background:var(--card);border:2px solid var(--fg);border-radius:14px;padding:12px 14px;font-size:15px;margin:0 0 14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -65,14 +68,16 @@ ol.steps{list-style:none;counter-reset:s;margin:18px 0 0;padding:0;display:grid;
 @media (min-width:820px){ol.steps{grid-template-columns:1fr 1fr}ol.steps li:first-child{grid-column:1/-1}}
 ol.steps>li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:grid}
 @media (min-width:820px){ol.steps>li:first-child{grid-template-columns:1fr 1fr}}
+ol.steps .pic{position:relative}
 ol.steps .pic img{border-radius:0;aspect-ratio:5/2;object-fit:cover}
-ol.steps .pic figcaption{padding:0 16px;margin:6px 0 0}
+ol.steps .pic figcaption{position:absolute;left:8px;bottom:8px;margin:0;padding:2px 8px;border-radius:8px;background:var(--card);color:var(--fg)}
+@media (max-width:560px){ol.steps .pic img{aspect-ratio:3/1}.donut{flex-direction:column;align-items:flex-start}.donut svg{width:104px;height:104px}}
 ol.steps .body{padding:10px 16px 16px;position:relative}
 ol.steps .body::before{content:"Step " counter(s);font:700 14px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--coral);display:block;margin-bottom:2px}
 ol.steps p{margin:0 0 10px}
-.ex{background:var(--soft);border-radius:14px;padding:8px 12px;font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
-.ex .row{display:flex;gap:5px;flex-wrap:wrap;margin:0}
-.ex .u{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font:700 15px var(--sans);color:#fff}
+.ex{background:var(--soft);border-radius:14px;padding:8px 12px;font-size:15px;display:grid;gap:4px}
+.ex .grp{display:flex;gap:8px;align-items:flex-start;margin:0;font-size:14px;line-height:1.45}
+.ex .u{flex:none;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;font:700 14px/1 var(--sans);color:#fff;margin-top:-1px}
 .u.met{background:var(--met);color:var(--accent-fg)}.u.partial{background:var(--partial);color:#fff}.u.not-met{background:var(--notmet);color:#fff}.u.unknown{background:var(--unknown);color:#fff}
 @media (prefers-color-scheme:dark){.u.partial,.u.not-met,.u.unknown{color:#141a28}}
 .ex small{color:var(--muted);display:block;font-size:14px}
@@ -104,6 +109,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 34px;font-size:15px;color
 footer a{color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.door:hover{transform:none}}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:360px){body{font-size:16px;line-height:1.55}.lede{font-size:17px}.tcard{padding:14px}.talk li{margin-right:12px;font-size:15px}.talk li:nth-child(even){margin:0 0 0 12px}.door{padding:16px}}
 </style>
 <!--BODY-->
 <body>
@@ -120,11 +126,11 @@ footer a{color:var(--muted)}
 <h1>Five plain steps to a safer small business.</h1>
 <section class="which" aria-labelledby="which-h"><h2 id="which-h">Which are you?</h2>
 <div class="doors">
-<a class="door" href="/fork/"><span class="eyebrow">For your business</span> <b>We are doing it ourselves</b></a>
-<a class="door" href="/consultants/"><span class="eyebrow">For advisers</span> <b>I help many organisations</b></a>
+<a class="door" href="/fork/"><span class="eyebrow">For your business</span> <b>We are doing it ourselves</b><span class="nx">Next: a short guide to keeping your own private copy and drawing your units.</span></a>
+<a class="door" href="/consultants/"><span class="eyebrow">For advisers</span> <b>I help many organisations</b><span class="nx">Next: how to see many clients side by side, with their consent.</span></a>
 </div></section>
 </div>
-<figure class="pic"><img src="/assets/img/fg-hero.webp" width="1024" height="1024" alt="A flat illustration of a small office seen from above: three people at desks with laptops, a plant and a router, all inside a large pale shield."><figcaption>Image made by AI</figcaption></figure>
+<figure class="pic"><img src="/assets/img/fg-hero.webp" width="1024" height="1024" alt="A flat illustration of a small office seen from above: three people at desks with laptops, a plant and a router, all inside a large pale shield."><figcaption>Image made by AI<span class="deco">The pictures are decoration only and carry no facts.</span></figcaption></figure>
 <div class="t2">
 <p class="lede">Cyber Essentials is a UK government-backed scheme that asks for five basic protections on the computers, phones and cloud services you use for work. This guide walks you through them, one at a time.</p>
 <nav class="chips" aria-label="About this site"><a href="/start/">Start here</a><a href="/agents/">Use with your AI</a><a href="/admin/">How it was made</a></nav>
@@ -208,10 +214,12 @@ footer a{color:var(--muted)}
     var all=0, met=0;
     document.querySelectorAll(".ex[data-c]").forEach(function(el){
       var c=el.getAttribute("data-c"), done=0;
-      var row=parts.map(function(k){var s=CE.rollup(u,k,false).controls[c];all++;if(s==="met"){done++;met++;}
-        return '<span class="u '+s+'" title="'+esc(u[k].name+": "+WORD[s])+'" aria-hidden="true">'+GLYPH[s]+'</span>';}).join("");
-      var miss=parts.filter(function(k){return CE.rollup(u,k,false).controls[c]!=="met";}).map(function(k){return u[k].name+" ("+WORD[CE.rollup(u,k,false).controls[c]]+")";});
-      el.innerHTML='<b>Example firm: '+done+' of '+parts.length+' parts in scope done</b><div class="row" title="'+esc(miss.length?"Still to do: "+miss.join(", "):"Every part is done")+'">'+row+'</div><span class="vh">'+esc(miss.length?"Still to do: "+miss.join(", ")+".":"Every part is done.")+'</span>';
+      var by={};
+      parts.forEach(function(k){var s=CE.rollup(u,k,false).controls[c];all++;if(s==="met"){done++;met++;}(by[s]=by[s]||[]).push(u[k].name);});
+      // Name the parts, grouped by how far each has got with this step.
+      var grp=["met","partial","not-met","unknown"].filter(function(s){return by[s];}).map(function(s){
+        var w=WORD[s]; return '<p class="grp"><span class="u '+s+'" aria-hidden="true">'+GLYPH[s]+'</span><span><b>'+w.charAt(0).toUpperCase()+w.slice(1)+':</b> '+esc(by[s].join(", "))+'</span></p>';}).join("");
+      el.innerHTML='<b>Example firm: '+done+' of '+parts.length+' parts in scope done</b>'+grp;
     });
     var pct=met/all, R=54, C=2*Math.PI*R;
     var org=CE.rollup(u,"harbour-lane",false);

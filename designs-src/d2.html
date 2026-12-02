@@ -28,7 +28,8 @@ header.tb{border-bottom:2px solid var(--ink);padding-bottom:6px;position:relativ
 .tbrow{display:flex;gap:10px;align-items:center;min-height:52px}
 .brand{font:600 14px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .pk>summary{color:var(--ink);border-radius:0!important;font-family:var(--mono)!important;text-transform:uppercase;letter-spacing:.06em}
-header.tb nav{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:0 16px;font:14px var(--mono);white-space:nowrap;scrollbar-width:none}
+header.tb nav{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:0 16px;font:14px var(--mono);white-space:nowrap;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent)}
+header.tb nav::after{content:"";flex:none;width:30px}
 header.tb nav a{text-decoration:none;color:var(--muted);padding:8px 0;display:inline-block} header.tb nav a:hover{color:var(--ink);text-decoration:underline}
 .dwg{font:14px var(--mono);color:var(--muted);margin:14px 0 0}
 .which{margin:4px 0 0}
@@ -36,6 +37,7 @@ header.tb nav a{text-decoration:none;color:var(--muted);padding:8px 0;display:in
 .which .doors{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px;margin-top:0}
 .which .door{padding:10px 12px}
 .which .door b{font-size:18px;margin:0}
+.which .door .nx{display:block;font:14px/1.4 var(--sans);color:var(--muted);margin-top:2px}
 .key{font:14px/1.5 var(--mono);color:var(--muted);margin:6px 0 0}
 .ways{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
 .ways a{font:600 14px var(--mono);text-transform:uppercase;letter-spacing:.06em;border:1.5px solid var(--ink);padding:12px 12px;text-decoration:none;color:var(--ink);background:var(--paper);min-height:44px}
@@ -108,8 +110,8 @@ section{margin-top:34px}
 <h1>The estate,<br>drawn to scope.</h1>
 <section class="which" aria-labelledby="which-h" style="margin-top:0"><h2 id="which-h">Which are you?</h2>
 <div class="doors">
-<a class="door" href="/fork/"><small>Own organisation</small><b>We are doing it ourselves</b></a>
-<a class="door" href="/consultants/"><small>Consultant or assessor</small><b>I help many organisations</b></a>
+<a class="door" href="/fork/"><small>Own organisation</small><b>We are doing it ourselves</b><span class="nx">Next: a short guide to keeping your own private copy and drawing your units.</span></a>
+<a class="door" href="/consultants/"><small>Consultant or assessor</small><b>I help many organisations</b><span class="nx">Next: how to see many clients side by side, with their consent.</span></a>
 </div></section>
 <p class="lede" style="margin-top:14px">Cyber Essentials sets five controls. This tool draws your organisation as units, dashes in each certificate's boundary, and carries every status up the lines.</p>
 
@@ -119,7 +121,7 @@ section{margin-top:34px}
 <div class="view" role="group" aria-label="Boundary"><button type="button" id="b-cert" aria-pressed="true">Certificate boundary</button><button type="button" id="b-estate" aria-pressed="false">Estate boundary</button></div>
 <div class="view motion"><button type="button" id="b-motion" aria-pressed="false">Pause the moving lines</button></div>
 <figure class="drawing" id="fig-a"><div id="svg-a" aria-live="polite"><p class="note" style="padding:12px">Drawing from /data/examples/keystone-msp/units.json...</p></div>
-<figcaption><span><b>KEYSTONE</b><i id="a-state">certificate view</i></span><span><b>SCALE</b>1 box : 1 part</span><span><b>SOURCE</b>keystone-msp/units.json</span><span><b>DRAWN</b>as code, not AI-made</span></figcaption></figure>
+<figcaption><span><b>KEYSTONE</b><i id="a-state">certificate view</i></span><span><b>SCALE</b>1 box : 1 part</span><span><b>SOURCE</b>keystone-msp/units.json</span><span><b>DRAWN BY</b>this independent tool, as code; not an official document</span></figcaption></figure>
 <p class="key">Each box: five squares for firewalls, secure configuration, security updates, user access control and malware protection. <span class="sym f"></span>met <span class="sym h"></span>partial <span class="sym x"></span>not met <span class="sym q"></span>unknown. Red dotted ring: a finding to fix.</p>
 </section>
 

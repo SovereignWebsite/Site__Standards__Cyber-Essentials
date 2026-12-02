@@ -68,6 +68,13 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 .doors a{display:block;border:2px solid var(--rule);padding:12px 14px;text-decoration:none;color:var(--fg)}
 .doors a b{display:block;font:700 17px var(--sans);margin-bottom:2px}
 .doors a:hover{background:var(--warn-bg)}
+@media (max-width:559px){
+  #roll thead{position:absolute;left:-9999px}
+  #roll tbody tr{display:block;border:1px solid var(--line);border-left:4px solid var(--rule);padding:8px 10px;margin:0 0 10px}
+  #roll tbody td{display:block;border:0;padding:2px 0}
+  #roll tbody td:first-child{font-weight:700;font-size:16px}
+  #roll tbody td[data-l]::before{content:attr(data-l) ": ";font-weight:600;color:var(--muted)}
+}
 .print{font:600 15px var(--sans);background:var(--fg);color:var(--bg);border:0;padding:12px 16px;min-height:44px;cursor:pointer;margin:6px 0}
 footer{border-top:3px double var(--rule);margin:34px 0 0;padding:12px 0 40px;font:14px/1.5 var(--sans);color:var(--muted)}
 footer a{color:var(--muted)}
@@ -113,8 +120,8 @@ footer a{color:var(--muted)}
 <nav class="links" aria-label="About this site"><a href="/start/">Start here</a><a href="/agents/">Use with your AI</a><a href="/admin/">How it was made</a></nav>
 <section class="which" aria-labelledby="which-h"><h2 id="which-h">Which are you?</h2>
 <div class="doors">
-<a href="/fork/"><b>We are doing it ourselves</b>Keep a private copy for your own organisation.</a>
-<a href="/consultants/"><b>I help many organisations</b>For consultants and assessors, with each client's consent.</a>
+<a href="/fork/"><b>We are doing it ourselves</b>For your own organisation. Next: a short guide to keeping your own private copy and drawing your units.</a>
+<a href="/consultants/"><b>I help many organisations</b>For consultants and assessors. Next: how to see many clients side by side, with their consent.</a>
 </div></section>
 
 <div class="bluf">
@@ -182,7 +189,7 @@ footer a{color:var(--muted)}
     document.querySelector("#roll tbody").innerHTML=ROOTS.map(function(p){var u=sets[p[1]], c=CE.rollup(u,p[0],false), e=CE.rollup(u,p[0],true);
       var ks=Object.keys(u).filter(function(k){return k.indexOf(p[0]+"/")===0;}), ex=ks.filter(function(k){return u[k].kind==="excluded";}).length;
       var cnt=ks.length+(ex?" ("+(ks.length-ex)+" in scope, "+ex+" excluded)":"");
-      return "<tr><td>"+esc(c.name.replace(" (fictional client)","").replace(" (fictional)",""))+"</td><td>"+cnt+"</td><td>"+cell(c)+"</td><td>"+cell(e)+"</td></tr>";}).join("");
+      return "<tr><td>"+esc(c.name.replace(" (fictional client)","").replace(" (fictional)",""))+'</td><td data-l="Parts">'+cnt+'</td><td data-l="Certificate view">'+cell(c)+'</td><td data-l="Estate view">'+cell(e)+"</td></tr>";}).join("");
   });
 })();
 </script>

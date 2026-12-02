@@ -25,7 +25,8 @@ header.top .bar{display:flex;gap:12px;align-items:center;min-height:60px}
 .brand{font:700 15px var(--mono);color:var(--fg);text-decoration:none;margin-right:auto;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .brand i{font-style:normal;color:var(--accent)}
 .brand span{color:var(--muted);font-weight:400}
-header nav{border-top:1px solid var(--line);overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+header nav{border-top:1px solid var(--line);overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent)}
+header nav .w{padding-right:52px}
 header nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-right:16px;display:inline-block;padding:10px 0;min-height:24px}
 header nav a:hover,header nav a:focus-visible{color:var(--fg);text-decoration:underline}
 .ways{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0 0 16px}
@@ -52,7 +53,7 @@ header nav a:hover,header nav a:focus-visible{color:var(--fg);text-decoration:un
 .mode{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center;text-decoration:none;color:var(--fg);background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--glow)}
 .mode:hover,.mode:focus-visible{border-color:var(--accent)}
 .mode .led{grid-row:1/5;width:18px;height:18px;border-radius:50%;background:var(--met);box-shadow:0 0 12px var(--met)}
-.mode .k{font:700 14px var(--mono);letter-spacing:.12em;color:var(--muted)}
+.mode .k{font:700 14px var(--mono);letter-spacing:.04em;color:var(--muted)}
 .mode strong{font-size:22px}
 .mode .r{font:600 14px var(--mono);color:var(--accent)}
 .mode .d{font-size:15px;color:var(--muted)}
@@ -62,6 +63,7 @@ header nav a:hover,header nav a:focus-visible{color:var(--fg);text-decoration:un
 .route th{color:var(--muted);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 .route td:first-child{white-space:nowrap;font-weight:700}
 .route td:last-child{font-family:var(--sans);font-size:15px}
+@media (max-width:560px){.route thead{position:absolute;left:-9999px}.route tr{display:block;padding:9px 12px;border-bottom:1px solid var(--line)}.route tr:last-child{border-bottom:0}.route td{display:block;padding:0;border:0}.route td:last-child{color:var(--muted);font-size:14px}}
 .ways a{font:600 14px var(--mono);color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:12px 14px;text-decoration:none;min-height:44px}
 .ways a:hover{background:var(--accent);color:var(--accent-fg)}
 .hero{padding:20px 0 8px}
@@ -71,6 +73,7 @@ header nav a:hover,header nav a:focus-visible{color:var(--fg);text-decoration:un
 .which .mode{padding:12px 14px;border-radius:12px}
 .which .mode strong{font-size:19px}
 .key{font:14px/1.5 var(--mono);color:var(--muted);margin:10px 0 0}
+.key.first{margin:12px 0 0}
 .key b{color:var(--fg)}
 .counted{font-size:14px;color:var(--muted);margin:10px 0 0}
 .kicker{font:600 14px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
@@ -182,12 +185,12 @@ footer a{color:var(--muted)}
 <nav aria-label="Main"><div class="w"><a href="/standard/">Standard</a><a href="/scope/">Scope and MSPs</a><a href="/fractal/">Fractal model</a><a href="/tools/">Tools</a><a href="/fork/">Keep a private copy</a><a href="/consultants/">Consultants</a></div></nav></header>
 <main id="main">
 <section class="hero"><div class="w">
-<div class="kicker">UK Cyber Essentials v3.3 · question set Danzell · from 27 April 2026</div>
+<div class="kicker">UK Cyber Essentials, as data</div>
 <h1>Every unit you run, on one status board.</h1>
 <section class="which" aria-labelledby="which-h"><h2 id="which-h">Which are you?</h2>
 <div class="modes">
-<a class="mode" href="/fork/"><span class="led" aria-hidden="true"></span><span class="k">MODE 1 · OWN ORGANISATION</span><strong>We are doing it ourselves</strong><span class="d">Keep your own private copy, list your units, fix the weakest first.</span></a>
-<a class="mode" href="/consultants/"><span class="led" aria-hidden="true"></span><span class="k">MODE 2 · PORTFOLIO</span><strong>I help many organisations</strong><span class="d">Each client keeps its own copy; with consent, see them side by side.</span></a>
+<a class="mode" href="/fork/"><span class="led" aria-hidden="true"></span><span class="k">For your own organisation</span><strong>We are doing it ourselves</strong><span class="d">Next: a short guide to keeping your own private copy and drawing your units.</span></a>
+<a class="mode" href="/consultants/"><span class="led" aria-hidden="true"></span><span class="k">For consultants and assessors</span><strong>I help many organisations</strong><span class="d">Next: how to see many clients side by side, with their consent.</span></a>
 </div></section>
 <p class="lede">Cyber Essentials, turned into data. Every team, site, shared service and client environment is a unit, and units roll up by the weakest link. Flip the switch: where does a certificate stop?</p>
 <nav class="ways" aria-label="About this site"><a href="/start/">Start here</a><a href="/agents/">Use with your AI</a><a href="/admin/">How it was made</a></nav>
@@ -196,8 +199,8 @@ footer a{color:var(--muted)}
 <p id="v-note"><b>Certificate view.</b> Only units inside a certificate's scope count.</p>
 </div>
 <h2 class="vh">Status boards</h2>
+<p class="key first"><b>Key:</b> FW firewalls · SC secure configuration · SU security update management · UA user access control · MP malware protection. ✓ met · ◐ partial · ✕ not met · ? unknown · - not applicable.</p>
 <div class="boards" id="boards" aria-live="polite"><p class="sub">Loading the two fictional examples...</p></div>
-<p class="key"><b>Key:</b> FW firewalls · SC secure configuration · SU security update management · UA user access control · MP malware protection. ✓ met · ◐ partial · ✕ not met · ? unknown · - not applicable.</p>
 <p class="counted">What is counted: a "part" is a unit under an organisation, not the organisation itself. Harbour Lane is 8 parts (7 in scope, 1 excluded); Keystone is 2 parts, plus 3 clients with 1 environment each. Numbers are computed from the example files.</p>
 <p class="delta" id="delta" role="status"></p>
 </div></section>
@@ -235,7 +238,7 @@ footer a{color:var(--muted)}
 <h3>Scheme readout</h3>
 <dl class="readout">
 <dt>STANDARD</dt><dd>NCSC Requirements for IT Infrastructure v3.3</dd>
-<dt>QUESTIONS</dt><dd>Danzell, in use from 27 April 2026</dd>
+<dt>QUESTIONS</dt><dd>Current question set: Danzell, used since 27 April 2026</dd>
 <dt>LEVEL CE</dt><dd>verified self-assessment of a declared scope, reviewed by a certification body</dd>
 <dt>LEVEL CE+</dt><dd>same scope, plus a hands-on technical audit by an assessor (test spec v3.2)</dd>
 <dt>VALIDITY</dt><dd>12 months, then recertify</dd>
@@ -306,7 +309,7 @@ footer a{color:var(--muted)}
       document.getElementById("boards").innerHTML=b.map(function(x,i){
         var n=x.n, changed=prev&&JSON.stringify(prev[i].n.controls)!==JSON.stringify(n.controls);
         return '<article class="board'+(changed?" flip":"")+'"><h3>'+esc(n.name)+'</h3><div class="meta">'+esc(x.meta)+'</div>'+
-          '<div class="lamp '+(n.ready?"c-met":"c-not-met")+'">'+(n.ready?"Ready to apply? Yes, by its own data <small>(a finding, not a pass)</small>":"Ready to apply? Not yet, by its own data <small>(a finding, not a pass)</small>")+'</div>'+
+          '<div class="lamp '+(n.ready?"c-met":"c-not-met")+'">'+"<span>Ready to apply? "+(n.ready?"Yes":"Not yet")+", in the "+(estate?"estate":"certificate")+" view <small>(by its own data: a finding, not a pass)</small></span>"+'</div>'+
           '<div class="tiles">'+CE.CONTROLS.map(function(c){var s=n.controls[c];return '<div class="tile '+cls(s)+'" title="'+esc(CE.LABELS[c]+": "+(s||"n/a"))+'"><b>'+SHORT[c]+'</b><span aria-hidden="true">'+(WORD[s]||"-")+'</span><span class="vh">'+(s?s.replace("-"," "):"not applicable")+'</span></div>';}).join("")+'</div>'+
           (n.warnings.length?'<p class="warn">'+n.warnings.length+' warning'+(n.warnings.length>1?"s":"")+': '+esc(n.warnings[0])+'</p>':"")+'</article>';
       }).join("");

@@ -77,6 +77,7 @@ def head(title, desc, path):
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
+<meta property="og:image:type" content="image/jpeg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t}</title>
 <meta name="description" content="{d}">
